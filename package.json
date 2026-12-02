@@ -13,7 +13,7 @@
     "fetch-ips": "node scripts/fetch-ip-ranges.mjs",
     "build": "node scripts/build.mjs",
     "build:check": "node scripts/build.mjs --check",
-    "test": "node --test packages/js/test/",
+    "test": "node --test packages/js/test/index.test.js",
     "test:python": "cd packages/python && python -m unittest discover -s tests -v",
     "ci": "npm run validate && npm run build:check && npm test"
   }

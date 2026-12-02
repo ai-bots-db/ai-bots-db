@@ -2,7 +2,7 @@
 
 Detect and verify AI bots (GPTBot, ClaudeBot, PerplexityBot…) by user-agent and official IP ranges.
 
-The Python package for [ai-bots-db](https://github.com/ai-bots-db/ai-bots-db), the open database of AI crawlers, fetchers and agents. Standard library only, Python 3.9+.
+The Python package for [ai-bots-db](https://github.com/ai-bots-db/ai-bots-db), the open database of AI crawlers, fetchers and agents. Standard library only, Python 3.10+.
 
 ```sh
 pip install ai-bots-db
