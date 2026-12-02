@@ -12,7 +12,7 @@ Every AI crawler, fetcher and agent in one community-maintained JSON file, with 
 [![Data: CC0](https://img.shields.io/badge/data-CC0--1.0-blue.svg)](LICENSE-DATA)
 [![Code: MIT](https://img.shields.io/badge/code-MIT-green.svg)](LICENSE)
 
-[Browse the bots](https://ai-bots-db.github.io/ai-bots-db/) · [Download the data](#get-the-data) · [Block AI bots](#block-ai-bots-in-60-seconds) · [Contribute](CONTRIBUTING.md)
+[Browse the bots](#the-bots) · [Download the data](#get-the-data) · [Block AI bots](#block-ai-bots-in-60-seconds) · [Contribute](CONTRIBUTING.md)
 
 </div>
 
@@ -211,7 +211,7 @@ Load [`dist/bots.json`](dist/bots.json) and do a case-insensitive substring matc
 | [YouBot](https://about.you.com/youbot/) | You.com | search | ✅ | – |
 <!-- BOTS:END -->
 
-robots.txt column: ✅ respects it · ❌ does not · ❔ unknown · – not applicable. Full details are in [`dist/bots.json`](dist/bots.json) and on the [website](https://ai-bots-db.github.io/ai-bots-db/).
+robots.txt column: ✅ respects it · ❌ does not · ❔ unknown · – not applicable. Full details are in [`dist/bots.json`](dist/bots.json).
 
 ## How the data stays accurate
 

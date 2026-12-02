@@ -66,7 +66,7 @@ dist/            generated outputs for every language and tool (don't edit by ha
 packages/js/     npm package "ai-bots-db"
 packages/python/ PyPI package "ai-bots-db"
 scripts/         validate, fetch-ip-ranges and build scripts
-site/            the website (GitHub Pages)
+site/            static website (directory of all bots)
 ```
 
 ## Releasing (maintainers)
