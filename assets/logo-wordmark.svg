@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 64" width="360" height="64" role="img" aria-label="AI Bots DB">
+  <title>AI Bots DB</title>
+  <defs>
+    <mask id="eyes">
+      <rect x="0" y="0" width="64" height="64" fill="#fff"/>
+      <circle cx="26" cy="17" r="3.4" fill="#000"/>
+      <circle cx="38" cy="17" r="3.4" fill="#000"/>
+    </mask>
+  </defs>
+  <g fill="#6d28d9" transform="translate(-6 -6) scale(1.1875)">
+    <rect x="8" y="8" width="48" height="18" rx="9" mask="url(#eyes)"/>
+    <rect x="8" y="31" width="48" height="10" rx="5" opacity=".55"/>
+    <rect x="8" y="46" width="48" height="10" rx="5" opacity=".28"/>
+  </g>
+  <text x="76" y="46" font-family="Figtree, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="40" letter-spacing="-0.8" fill="#15131c">AI Bots <tspan fill="#6d28d9">DB</tspan></text>
+</svg>

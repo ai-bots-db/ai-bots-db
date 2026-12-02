@@ -1,5 +1,10 @@
 <div align="center">
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.svg">
+  <img src="assets/logo.svg" alt="AI Bots DB logo" width="96" height="96">
+</picture>
+
 # AI Bots DB
 
 ### Every AI bot on the web, in one open list.

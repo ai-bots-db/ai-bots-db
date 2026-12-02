@@ -1,3 +1,5 @@
+<img src="https://raw.githubusercontent.com/ai-bots-db/ai-bots-db/main/assets/logo.svg" alt="AI Bots DB logo" width="64" height="64">
+
 # AI Bots DB for Python
 
 Every AI bot on the web, in one open list. Detect and verify AI crawlers (GPTBot, ClaudeBot, PerplexityBot…) by user-agent and official IP ranges.
