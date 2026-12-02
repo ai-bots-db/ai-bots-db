@@ -1,4 +1,4 @@
-# Contributing to ai-bots-db
+# Contributing to AI Bots DB
 
 Thanks for helping! The database is only as good as its contributors. Most contributions are a single small JSON file.
 

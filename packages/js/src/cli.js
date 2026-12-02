@@ -5,7 +5,7 @@ import { GENERATORS } from './generate.js';
 const GENERATORS_LIST = Object.keys(GENERATORS);
 const generate = (format, purposes) => GENERATORS[format](bots, purposes);
 
-const HELP = `ai-bots-db: the open database of AI bots
+const HELP = `AI Bots DB: the open database of AI bots
 
 Usage:
   ai-bots-db check <user-agent> [ip]       Identify a user-agent and verify its IP

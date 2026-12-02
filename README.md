@@ -1,6 +1,6 @@
 <div align="center">
 
-# ai-bots-db
+# AI Bots DB
 
 **The open database of AI bots: who they are, where they come from, and what they want.**
 
@@ -18,11 +18,11 @@ Every AI crawler, fetcher and agent in one community-maintained JSON file, with 
 
 ---
 
-## Why ai-bots-db?
+## Why AI Bots DB?
 
 AI companies run dozens of bots. Some train models, some power AI search, some fetch pages live for a user, and some resell your content. Site owners need to tell them apart, and user-agents are easy to fake.
 
-ai-bots-db gives you:
+AI Bots DB gives you:
 
 - **<!-- COUNT -->44<!-- /COUNT --> AI bots**, each with its operator, purpose, user-agent pattern and robots.txt token.
 - **Clear purpose labels**, so you can block training while still appearing in AI search.
@@ -234,4 +234,4 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full guide.
 - **Data** (`bots/`, `data/`, `dist/`): [CC0 1.0](LICENSE-DATA). Use it for anything, no attribution required (though it's appreciated).
 - **Code**: [MIT](LICENSE).
 
-ai-bots-db is a community project and is not affiliated with any of the companies listed. Trademarks belong to their owners.
+AI Bots DB is a community project and is not affiliated with any of the companies listed. Trademarks belong to their owners.

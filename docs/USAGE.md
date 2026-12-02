@@ -1,4 +1,4 @@
-# Using ai-bots-db from any language
+# Using AI Bots DB from any language
 
 The database is plain JSON, so any language can use it. The algorithm:
 

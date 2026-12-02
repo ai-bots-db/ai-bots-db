@@ -1,4 +1,4 @@
-// ai-bots-db: detect and verify AI crawlers, fetchers and agents.
+// AI Bots DB: detect and verify AI crawlers, fetchers and agents.
 // Works in Node.js, Deno, Bun, browsers and edge runtimes (no Node APIs used).
 import BOTS from '../data/bots.js';
 import IP_RANGES from '../data/ip-ranges.js';

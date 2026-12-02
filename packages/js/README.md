@@ -1,8 +1,8 @@
-# ai-bots-db
+# AI Bots DB
 
 Detect and verify AI bots (GPTBot, ClaudeBot, PerplexityBot…) by user-agent and official IP ranges.
 
-The JavaScript package for [ai-bots-db](https://github.com/ai-bots-db/ai-bots-db), the open database of AI crawlers, fetchers and agents. Zero dependencies. Works in Node.js 18+, Deno, Bun, browsers and edge runtimes.
+The JavaScript package for [AI Bots DB](https://github.com/ai-bots-db/ai-bots-db), the open database of AI crawlers, fetchers and agents. Zero dependencies. Works in Node.js 18+, Deno, Bun, browsers and edge runtimes.
 
 ```sh
 npm install ai-bots-db
