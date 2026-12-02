@@ -1,6 +1,6 @@
 {
     "name": "ai-bots-db/ai-bots-db",
-    "description": "Every AI bot on the web, in one open list. Detect and verify AI crawlers (GPTBot, ClaudeBot, PerplexityBot…) by user-agent and official IP ranges.",
+    "description": "Open database of AI crawlers & bots. Detect and verify AI bots (GPTBot, ClaudeBot, PerplexityBot…) by user-agent and official IP ranges.",
     "type": "library",
     "keywords": ["ai-bots", "ai-crawlers", "bot-detection", "user-agent", "robots-txt", "gptbot", "claudebot", "llm"],
     "homepage": "https://aibotsdb.com",

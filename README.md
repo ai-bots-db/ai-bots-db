@@ -7,10 +7,10 @@
 
 # AI Bots DB
 
-### Every AI bot on the web, in one open list.
+### Open database of AI crawlers & bots
 
-Free and community-built. See who runs each bot and what it wants.<br>
-Block AI training, keep AI search, and catch fake bots.
+Free, open database of AI crawlers and bots like GPTBot, ClaudeBot and PerplexityBot.<br>
+See who runs each one, how to block it, and catch fake bots.
 
 [![CI](https://github.com/ai-bots-db/ai-bots-db/actions/workflows/ci.yml/badge.svg)](https://github.com/ai-bots-db/ai-bots-db/actions/workflows/ci.yml)
 [![IP ranges sync](https://github.com/ai-bots-db/ai-bots-db/actions/workflows/update-ip-ranges.yml/badge.svg)](https://github.com/ai-bots-db/ai-bots-db/actions/workflows/update-ip-ranges.yml)
@@ -27,6 +27,10 @@ Block AI training, keep AI search, and catch fake bots.
 </div>
 
 ---
+
+## What is AI Bots DB?
+
+AI Bots DB is a free, open database of AI crawlers and bots, the automated visitors that AI companies send to websites. For every bot it records who runs it, what it does with your content, how to recognize it by its user-agent, which official IP addresses it uses, and how to block or allow it. The data is public domain, updated every day, and available as a [website](https://aibotsdb.com), downloadable files, a free API and packages for JavaScript, Python, Go and PHP.
 
 ## Why AI Bots DB?
 
@@ -445,12 +449,13 @@ Thanks to everyone who makes AI Bots DB better:
 
 AI Bots DB is free and always will be. Sponsorship pays for keeping it accurate: daily verification, IP range syncs, new packages, and a free public API.
 
-| Tier | Per month | You get |
-|---|:-:|---|
-| ☕ Supporter | $5 | Our thanks and a sponsor badge on your GitHub profile |
-| 🌱 Backer | $50 | Your name in this README |
-| 🚀 Sponsor | $250 | Your logo in this README and on the website |
-| 🏛️ Founding sponsor | $1,000 | Large logo at the top of this README and website, plus a say in the roadmap |
+| | Who | You get |
+|---|---|---|
+| ☕ **Individuals** | Any amount, monthly or one-time | Our thanks, a sponsor badge on your GitHub profile, and your name in this README |
+| 🚀 **Companies** | Teams whose products rely on AI bot data | Your logo in this README and on [aibotsdb.com](https://aibotsdb.com), with a link to your website |
+| 🏛️ **Founding sponsors** | The first companies to back the project | A large logo at the top of this README and the website, and a say in the roadmap |
+
+Sponsorships are handled by **[GitHub Sponsors](https://github.com/sponsors/ai-bots-db)**: choose any amount, monthly or one-time.
 
 **Especially valuable for:** hosting and CDN providers, bot-protection and security companies, SEO tools, publishers and media companies. If your product or customers benefit from knowing which AI bots are real, [become a sponsor](https://github.com/sponsors/ai-bots-db).
 
