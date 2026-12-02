@@ -1,5 +1,5 @@
 // Package aibotsdb detects and verifies AI crawlers, fetchers and agents
-// using the AI Bots DB data set (https://github.com/ai-bots-db/ai-bots-db).
+// using the AI Bots DB data set (https://aibotsdb.com).
 //
 // The data is embedded in the package, so there is nothing to download at runtime.
 // It uses only the standard library.

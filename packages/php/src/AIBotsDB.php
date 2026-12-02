@@ -7,6 +7,7 @@ namespace AIBotsDB;
 /**
  * Detect and verify AI crawlers, fetchers and agents using the AI Bots DB data set.
  *
+ * @see https://aibotsdb.com
  * @see https://github.com/ai-bots-db/ai-bots-db
  */
 final class AIBotsDB

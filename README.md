@@ -20,7 +20,7 @@ Block AI training, keep AI search, and catch fake bots.
 
 **<!-- COUNT -->175<!-- /COUNT --> bots** · **<!-- OPERATORS -->95<!-- /OPERATORS --> companies** · **9 server configs** · **4 languages** · **updated daily**
 
-[Browse the bots](#the-bots) · [Download](#-download) · [Block AI bots](#block-ai-bots-in-60-seconds) · [Contribute](#-join-the-bot-hunters) · [Sponsor](#-sponsors)
+🌐 [aibotsdb.com](https://aibotsdb.com) · [Browse the bots](#the-bots) · [Download](#-download) · [Block AI bots](#block-ai-bots-in-60-seconds) · [Contribute](#-join-the-bot-hunters) · [Sponsor](#-sponsors)
 
 ⭐ **Star this repo** to follow new AI bots &nbsp;·&nbsp; 🕵️ **[Spotted a new bot?](https://github.com/ai-bots-db/ai-bots-db/issues/new?template=new-bot.yml)** &nbsp;·&nbsp; 💖 **[Sponsor the project](#-sponsors)**
 
@@ -461,10 +461,10 @@ AI Bots DB is free and always will be. Sponsorship pays for keeping it accurate:
 
 Using AI Bots DB on your site or in your product? Add the badge:
 
-[![Protected by AI Bots DB](https://img.shields.io/badge/protected%20by-AI%20Bots%20DB-blueviolet)](https://github.com/ai-bots-db/ai-bots-db)
+[![Protected by AI Bots DB](https://img.shields.io/badge/protected%20by-AI%20Bots%20DB-blueviolet)](https://aibotsdb.com)
 
 ```md
-[![Protected by AI Bots DB](https://img.shields.io/badge/protected%20by-AI%20Bots%20DB-blueviolet)](https://github.com/ai-bots-db/ai-bots-db)
+[![Protected by AI Bots DB](https://img.shields.io/badge/protected%20by-AI%20Bots%20DB-blueviolet)](https://aibotsdb.com)
 ```
 
 Building a plugin, integration or product on top of the data? Tell us in [Discussions](https://github.com/ai-bots-db/ai-bots-db/discussions) and we'll list it here under **Built with AI Bots DB**.

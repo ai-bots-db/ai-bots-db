@@ -3,7 +3,7 @@
     "description": "Every AI bot on the web, in one open list. Detect and verify AI crawlers (GPTBot, ClaudeBot, PerplexityBot…) by user-agent and official IP ranges.",
     "type": "library",
     "keywords": ["ai-bots", "ai-crawlers", "bot-detection", "user-agent", "robots-txt", "gptbot", "claudebot", "llm"],
-    "homepage": "https://github.com/ai-bots-db/ai-bots-db",
+    "homepage": "https://aibotsdb.com",
     "license": "MIT",
     "authors": [
         {

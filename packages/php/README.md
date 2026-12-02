@@ -4,7 +4,7 @@
 
 Every AI bot on the web, in one open list. Detect and verify AI crawlers (GPTBot, ClaudeBot, PerplexityBot…) by user-agent and official IP ranges.
 
-The PHP package for [AI Bots DB](https://github.com/ai-bots-db/ai-bots-db). PHP 8.1+, no dependencies.
+The PHP package for [AI Bots DB](https://aibotsdb.com) ([GitHub](https://github.com/ai-bots-db/ai-bots-db)). PHP 8.1+, no dependencies.
 
 ```sh
 composer require ai-bots-db/ai-bots-db

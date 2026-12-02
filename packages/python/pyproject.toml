@@ -21,7 +21,8 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/ai-bots-db/ai-bots-db"
+Homepage = "https://aibotsdb.com"
+Repository = "https://github.com/ai-bots-db/ai-bots-db"
 Issues = "https://github.com/ai-bots-db/ai-bots-db/issues"
 Source = "https://github.com/ai-bots-db/ai-bots-db/tree/main/packages/python"
 

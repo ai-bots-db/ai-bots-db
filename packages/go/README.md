@@ -4,7 +4,7 @@
 
 Every AI bot on the web, in one open list. Detect and verify AI crawlers (GPTBot, ClaudeBot, PerplexityBot…) by user-agent and official IP ranges.
 
-The Go package for [AI Bots DB](https://github.com/ai-bots-db/ai-bots-db). The data is embedded; standard library only.
+The Go package for [AI Bots DB](https://aibotsdb.com) ([GitHub](https://github.com/ai-bots-db/ai-bots-db)). The data is embedded; standard library only.
 
 ```sh
 go get github.com/ai-bots-db/ai-bots-db/packages/go

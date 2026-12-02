@@ -1,5 +1,6 @@
 """AI Bots DB: detect and verify AI crawlers, fetchers and agents.
 
+Website: https://aibotsdb.com
 The data ships with the package (generated from https://github.com/ai-bots-db/ai-bots-db).
 No dependencies; standard library only.
 """
