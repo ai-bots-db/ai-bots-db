@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema/bot.schema.json",
+  "id": "cloudflare-autorag",
+  "name": "Cloudflare-AutoRAG",
+  "operator": {
+    "name": "Cloudflare",
+    "url": "https://developers.cloudflare.com/autorag"
+  },
+  "purpose": "search",
+  "description": "Indexes web content for AI-powered search and answers. Operated by Cloudflare.",
+  "userAgent": {
+    "pattern": "Cloudflare-AutoRAG",
+    "examples": []
+  },
+  "robotsTxt": {
+    "token": "Cloudflare-AutoRAG",
+    "respects": "yes"
+  },
+  "verification": {
+    "ipRangesUrl": null,
+    "reverseDns": [],
+    "webBotAuth": false
+  },
+  "docsUrl": null,
+  "sources": [
+    "https://github.com/ai-robots-txt/ai.robots.txt"
+  ],
+  "status": "active",
+  "notes": "Details come from community sources and are not yet confirmed by the operator.",
+  "contributors": [],
+  "addedAt": "2026-12-02",
+  "lastVerifiedAt": "2026-12-02"
+}

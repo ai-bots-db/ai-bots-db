@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/bot.schema.json",
+  "id": "meta-externalagent",
+  "name": "Meta-ExternalAgent",
+  "operator": {
+    "name": "Meta",
+    "url": "https://about.meta.com"
+  },
+  "purpose": "training",
+  "description": "Crawls the web for use cases such as training AI models and improving Meta products.",
+  "userAgent": {
+    "pattern": "Meta-ExternalAgent",
+    "examples": [
+      "meta-externalagent/1.1 (+https://developers.facebook.com/docs/sharing/webmasters/crawler)"
+    ]
+  },
+  "robotsTxt": {
+    "token": "meta-externalagent",
+    "respects": "yes"
+  },
+  "verification": {
+    "ipRangesUrl": null,
+    "reverseDns": [],
+    "webBotAuth": false
+  },
+  "docsUrl": "https://developers.facebook.com/docs/sharing/webmasters/web-crawlers/",
+  "sources": [
+    "https://developers.facebook.com/docs/sharing/webmasters/web-crawlers/"
+  ],
+  "status": "active",
+  "notes": null,
+  "contributors": [],
+  "addedAt": "2026-12-02",
+  "lastVerifiedAt": "2026-12-02"
+}

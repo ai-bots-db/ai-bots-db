@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema/bot.schema.json",
+  "id": "img2dataset",
+  "name": "img2dataset",
+  "operator": {
+    "name": "img2dataset",
+    "url": "https://github.com/rom1504/img2dataset"
+  },
+  "purpose": "training",
+  "description": "Crawls web content that is collected for training AI models. Operated by img2dataset.",
+  "userAgent": {
+    "pattern": "img2dataset",
+    "examples": []
+  },
+  "robotsTxt": {
+    "token": "img2dataset",
+    "respects": "unknown"
+  },
+  "verification": {
+    "ipRangesUrl": null,
+    "reverseDns": [],
+    "webBotAuth": false
+  },
+  "docsUrl": null,
+  "sources": [
+    "https://github.com/ai-robots-txt/ai.robots.txt"
+  ],
+  "status": "active",
+  "notes": "Details come from community sources and are not yet confirmed by the operator.",
+  "contributors": [],
+  "addedAt": "2026-12-02",
+  "lastVerifiedAt": "2026-12-02"
+}

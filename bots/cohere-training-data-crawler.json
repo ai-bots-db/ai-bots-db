@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema/bot.schema.json",
+  "id": "cohere-training-data-crawler",
+  "name": "cohere-training-data-crawler",
+  "operator": {
+    "name": "Cohere",
+    "url": "https://cohere.com"
+  },
+  "purpose": "training",
+  "description": "Downloads training data for the LLMs that power Cohere enterprise AI products.",
+  "userAgent": {
+    "pattern": "cohere-training-data-crawler",
+    "examples": []
+  },
+  "robotsTxt": {
+    "token": "cohere-training-data-crawler",
+    "respects": "unknown"
+  },
+  "verification": {
+    "ipRangesUrl": null,
+    "reverseDns": [],
+    "webBotAuth": false
+  },
+  "docsUrl": null,
+  "sources": [
+    "https://github.com/ai-robots-txt/ai.robots.txt"
+  ],
+  "status": "active",
+  "notes": null,
+  "contributors": [],
+  "addedAt": "2026-12-02",
+  "lastVerifiedAt": "2026-12-02"
+}

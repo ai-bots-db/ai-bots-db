@@ -1,0 +1,34 @@
+{
+  "$schema": "../schema/bot.schema.json",
+  "id": "laiondownloader",
+  "name": "LAIONDownloader",
+  "operator": {
+    "name": "LAION",
+    "url": "https://laion.ai"
+  },
+  "purpose": "training",
+  "description": "Crawls web content that is collected for training AI models. Operated by LAION.",
+  "userAgent": {
+    "pattern": "LAIONDownloader",
+    "examples": []
+  },
+  "robotsTxt": {
+    "token": "LAIONDownloader",
+    "respects": "no"
+  },
+  "verification": {
+    "ipRangesUrl": null,
+    "reverseDns": [],
+    "webBotAuth": false
+  },
+  "docsUrl": "https://laion.ai/faq/",
+  "sources": [
+    "https://laion.ai/faq/",
+    "https://github.com/ai-robots-txt/ai.robots.txt"
+  ],
+  "status": "active",
+  "notes": null,
+  "contributors": [],
+  "addedAt": "2026-12-02",
+  "lastVerifiedAt": "2026-12-02"
+}

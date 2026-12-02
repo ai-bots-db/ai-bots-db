@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/bot.schema.json",
+  "id": "shapbot",
+  "name": "ShapBot",
+  "operator": {
+    "name": "Parallel",
+    "url": "https://parallel.ai"
+  },
+  "purpose": "data-provider",
+  "description": "Collects web content and provides it to third parties, including for AI use. Operated by Parallel.",
+  "userAgent": {
+    "pattern": "ShapBot",
+    "examples": []
+  },
+  "robotsTxt": {
+    "token": "ShapBot",
+    "respects": "yes"
+  },
+  "verification": {
+    "ipRangesUrl": null,
+    "reverseDns": [],
+    "webBotAuth": false
+  },
+  "docsUrl": "https://docs.parallel.ai/features/crawler",
+  "sources": [
+    "https://docs.parallel.ai/features/crawler",
+    "https://knownagents.com/agents/shapbot",
+    "https://github.com/ai-robots-txt/ai.robots.txt"
+  ],
+  "status": "active",
+  "notes": null,
+  "contributors": [],
+  "addedAt": "2026-12-02",
+  "lastVerifiedAt": "2026-12-02"
+}

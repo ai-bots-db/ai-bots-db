@@ -1,0 +1,34 @@
+{
+  "$schema": "../schema/bot.schema.json",
+  "id": "manus-user",
+  "name": "Manus-User",
+  "operator": {
+    "name": "Manus",
+    "url": "https://manus.im"
+  },
+  "purpose": "agent",
+  "description": "AI agent that browses websites and performs tasks on behalf of users. Operated by Manus.",
+  "userAgent": {
+    "pattern": "Manus-User",
+    "examples": []
+  },
+  "robotsTxt": {
+    "token": "Manus-User",
+    "respects": "unknown"
+  },
+  "verification": {
+    "ipRangesUrl": null,
+    "reverseDns": [],
+    "webBotAuth": false
+  },
+  "docsUrl": null,
+  "sources": [
+    "https://knownagents.com/agents/manus-user",
+    "https://github.com/ai-robots-txt/ai.robots.txt"
+  ],
+  "status": "active",
+  "notes": "Details come from community sources and are not yet confirmed by the operator.",
+  "contributors": [],
+  "addedAt": "2026-12-02",
+  "lastVerifiedAt": "2026-12-02"
+}

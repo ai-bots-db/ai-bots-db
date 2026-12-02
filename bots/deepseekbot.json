@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema/bot.schema.json",
+  "id": "deepseekbot",
+  "name": "DeepSeekBot",
+  "operator": {
+    "name": "DeepSeek",
+    "url": "https://www.deepseek.com"
+  },
+  "purpose": "training",
+  "description": "Crawler reported to collect data for training DeepSeek language models.",
+  "userAgent": {
+    "pattern": "DeepSeekBot",
+    "examples": []
+  },
+  "robotsTxt": {
+    "token": "DeepSeekBot",
+    "respects": "unknown"
+  },
+  "verification": {
+    "ipRangesUrl": null,
+    "reverseDns": [],
+    "webBotAuth": false
+  },
+  "docsUrl": null,
+  "sources": [
+    "https://github.com/ai-robots-txt/ai.robots.txt"
+  ],
+  "status": "active",
+  "notes": null,
+  "contributors": [],
+  "addedAt": "2026-12-02",
+  "lastVerifiedAt": "2026-12-02"
+}

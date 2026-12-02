@@ -1,0 +1,26 @@
+name: ✏️ Update or fix a bot
+description: Something about an existing bot is wrong or has changed
+title: 'Update bot: '
+labels: ['update-bot']
+body:
+  - type: input
+    id: bot
+    attributes:
+      label: Bot id or name
+      placeholder: gptbot
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: What is wrong or changed?
+      description: For example a new user-agent version, a new IP ranges URL, a purpose change, or deprecation.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources
+      description: Links that confirm the change.
+    validations:
+      required: true

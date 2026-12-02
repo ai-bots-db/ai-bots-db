@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/bot.schema.json",
+  "id": "ccbot",
+  "name": "CCBot",
+  "operator": {
+    "name": "Common Crawl Foundation",
+    "url": "https://commoncrawl.org"
+  },
+  "purpose": "data-provider",
+  "description": "Builds the open Common Crawl dataset, one of the most widely used sources of AI training data.",
+  "userAgent": {
+    "pattern": "CCBot",
+    "examples": [
+      "CCBot/2.0 (https://commoncrawl.org/faq/)"
+    ]
+  },
+  "robotsTxt": {
+    "token": "CCBot",
+    "respects": "yes"
+  },
+  "verification": {
+    "ipRangesUrl": "https://index.commoncrawl.org/ccbot.json",
+    "reverseDns": [],
+    "webBotAuth": false
+  },
+  "docsUrl": "https://commoncrawl.org/ccbot",
+  "sources": [
+    "https://commoncrawl.org/ccbot"
+  ],
+  "status": "active",
+  "notes": null,
+  "contributors": [],
+  "addedAt": "2026-12-02",
+  "lastVerifiedAt": "2026-12-02"
+}

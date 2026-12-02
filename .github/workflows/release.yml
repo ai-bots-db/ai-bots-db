@@ -1,0 +1,93 @@
+name: Release
+
+# Push a tag like v1.1.0 to publish to npm, PyPI, Go (packages/go/v1.1.0 tag) and Packagist. Versions in packages/js/package.json,
+# packages/python/pyproject.toml and packages/python/src/ai_bots_db/__init__.py must match the tag.
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - run: npm run ci
+      - name: Versions match the tag
+        run: |
+          TAG="${GITHUB_REF_NAME#v}"
+          JS=$(node -p "require('./packages/js/package.json').version")
+          PY=$(grep -m1 '^version' packages/python/pyproject.toml | cut -d'"' -f2)
+          echo "tag=$TAG js=$JS py=$PY"
+          test "$TAG" = "$JS" && test "$TAG" = "$PY"
+
+  npm:
+    needs: verify
+    runs-on: ubuntu-latest
+    environment: npm
+    permissions:
+      contents: read
+      id-token: write # npm trusted publishing + provenance
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+          registry-url: https://registry.npmjs.org
+      - run: npm publish
+        working-directory: packages/js
+
+  pypi:
+    needs: verify
+    runs-on: ubuntu-latest
+    environment: pypi
+    permissions:
+      id-token: write # PyPI trusted publishing
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - run: python -m pip install build && python -m build
+        working-directory: packages/python
+      - uses: pypa/gh-action-pypi-publish@release/v1
+        with:
+          packages-dir: packages/python/dist
+
+  go-tag:
+    # Go modules in a subdirectory are versioned with prefixed tags: packages/go/v1.1.0
+    needs: verify
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v5
+      - name: Tag the Go module
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git tag "packages/go/$GITHUB_REF_NAME" "$GITHUB_SHA"
+          git push origin "packages/go/$GITHUB_REF_NAME"
+      - name: Ask the Go proxy to index the new version
+        run: curl -sf "https://proxy.golang.org/github.com/ai-bots-db/ai-bots-db/packages/go/@v/$GITHUB_REF_NAME.info" || true
+
+  # Packagist (PHP) updates automatically from the tag through its GitHub webhook.
+
+  github-release:
+    needs: [npm, go-tag]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v5
+      - name: Create GitHub release with data files
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" --generate-notes \
+            dist/bots.json dist/bots.csv dist/ip-ranges.json dist/ip-ranges.csv dist/user-agents.txt

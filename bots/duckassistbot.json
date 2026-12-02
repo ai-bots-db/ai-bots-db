@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema/bot.schema.json",
+  "id": "duckassistbot",
+  "name": "DuckAssistBot",
+  "operator": {
+    "name": "DuckDuckGo",
+    "url": "https://duckduckgo.com"
+  },
+  "purpose": "search",
+  "description": "Collects content for DuckDuckGo AI-assisted answers. Not used for model training.",
+  "userAgent": {
+    "pattern": "DuckAssistBot",
+    "examples": []
+  },
+  "robotsTxt": {
+    "token": "DuckAssistBot",
+    "respects": "yes"
+  },
+  "verification": {
+    "ipRangesUrl": "https://duckduckgo.com/duckassistbot.json",
+    "reverseDns": [],
+    "webBotAuth": false
+  },
+  "docsUrl": "https://duckduckgo.com/duckduckgo-help-pages/results/duckassistbot/",
+  "sources": [
+    "https://duckduckgo.com/duckduckgo-help-pages/results/duckassistbot/"
+  ],
+  "status": "active",
+  "notes": null,
+  "contributors": [],
+  "addedAt": "2026-12-02",
+  "lastVerifiedAt": "2026-12-02"
+}

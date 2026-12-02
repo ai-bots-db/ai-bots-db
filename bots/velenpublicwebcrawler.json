@@ -1,0 +1,34 @@
+{
+  "$schema": "../schema/bot.schema.json",
+  "id": "velenpublicwebcrawler",
+  "name": "VelenPublicWebCrawler",
+  "operator": {
+    "name": "Velen",
+    "url": "https://velen.io"
+  },
+  "purpose": "training",
+  "description": "Crawls web content that is collected for training AI models. Operated by Velen.",
+  "userAgent": {
+    "pattern": "VelenPublicWebCrawler",
+    "examples": []
+  },
+  "robotsTxt": {
+    "token": "VelenPublicWebCrawler",
+    "respects": "yes"
+  },
+  "verification": {
+    "ipRangesUrl": null,
+    "reverseDns": [],
+    "webBotAuth": false
+  },
+  "docsUrl": "https://velen.io",
+  "sources": [
+    "https://velen.io",
+    "https://github.com/ai-robots-txt/ai.robots.txt"
+  ],
+  "status": "active",
+  "notes": null,
+  "contributors": [],
+  "addedAt": "2026-12-02",
+  "lastVerifiedAt": "2026-12-02"
+}

@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema/bot.schema.json",
+  "id": "doubaobot",
+  "name": "DoubaoBot",
+  "operator": {
+    "name": "ByteDance",
+    "url": "https://www.bytedance.com"
+  },
+  "purpose": "search",
+  "description": "Collects web content for the ByteDance Doubao AI assistant.",
+  "userAgent": {
+    "pattern": "DoubaoBot",
+    "examples": []
+  },
+  "robotsTxt": {
+    "token": "DoubaoBot",
+    "respects": "unknown"
+  },
+  "verification": {
+    "ipRangesUrl": null,
+    "reverseDns": [],
+    "webBotAuth": false
+  },
+  "docsUrl": null,
+  "sources": [
+    "https://github.com/ai-robots-txt/ai.robots.txt"
+  ],
+  "status": "active",
+  "notes": null,
+  "contributors": [],
+  "addedAt": "2026-12-02",
+  "lastVerifiedAt": "2026-12-02"
+}

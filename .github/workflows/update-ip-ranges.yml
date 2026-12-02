@@ -1,0 +1,39 @@
+name: Sync IP ranges
+
+on:
+  schedule:
+    - cron: '17 3 * * *' # daily at 03:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-ip-ranges
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - name: Fetch official IP ranges
+        run: npm run fetch-ips
+      - name: Rebuild outputs
+        run: npm run build
+      - name: Test
+        run: npm test
+      - name: Commit changes
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "No changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data dist packages README.md
+          git commit -m "data: sync official IP ranges ($(date -u +%Y-%m-%d))"
+          git push

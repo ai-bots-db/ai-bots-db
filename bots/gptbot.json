@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/bot.schema.json",
+  "id": "gptbot",
+  "name": "GPTBot",
+  "operator": {
+    "name": "OpenAI",
+    "url": "https://openai.com"
+  },
+  "purpose": "training",
+  "description": "Crawls public web content that may be used to train OpenAI generative AI foundation models.",
+  "userAgent": {
+    "pattern": "GPTBot",
+    "examples": [
+      "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; GPTBot/1.4; +https://openai.com/gptbot"
+    ]
+  },
+  "robotsTxt": {
+    "token": "GPTBot",
+    "respects": "yes"
+  },
+  "verification": {
+    "ipRangesUrl": "https://openai.com/gptbot.json",
+    "reverseDns": [],
+    "webBotAuth": false
+  },
+  "docsUrl": "https://platform.openai.com/docs/bots",
+  "sources": [
+    "https://platform.openai.com/docs/bots"
+  ],
+  "status": "active",
+  "notes": null,
+  "contributors": [],
+  "addedAt": "2026-12-02",
+  "lastVerifiedAt": "2026-12-02"
+}

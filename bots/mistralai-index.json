@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/bot.schema.json",
+  "id": "mistralai-index",
+  "name": "MistralAI-Index",
+  "operator": {
+    "name": "Mistral AI",
+    "url": "https://mistral.ai"
+  },
+  "purpose": "search",
+  "description": "Indexes web content for Mistral AI search used to answer questions in Le Chat. Not used for training.",
+  "userAgent": {
+    "pattern": "MistralAI-Index",
+    "examples": [
+      "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; MistralAI-Index/1.0; +https://docs.mistral.ai/robots)"
+    ]
+  },
+  "robotsTxt": {
+    "token": "MistralAI-Index",
+    "respects": "yes"
+  },
+  "verification": {
+    "ipRangesUrl": "https://mistral.ai/mistralai-index-ips.json",
+    "reverseDns": [],
+    "webBotAuth": false
+  },
+  "docsUrl": "https://docs.mistral.ai/robots",
+  "sources": [
+    "https://docs.mistral.ai/robots"
+  ],
+  "status": "active",
+  "notes": null,
+  "contributors": [],
+  "addedAt": "2026-12-02",
+  "lastVerifiedAt": "2026-12-02"
+}

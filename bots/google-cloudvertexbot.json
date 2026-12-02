@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/bot.schema.json",
+  "id": "google-cloudvertexbot",
+  "name": "Google-CloudVertexBot",
+  "operator": {
+    "name": "Google",
+    "url": "https://www.google.com"
+  },
+  "purpose": "search",
+  "description": "Crawls sites at the request of site owners to build Vertex AI Agents. No effect on Google Search.",
+  "userAgent": {
+    "pattern": "Google-CloudVertexBot",
+    "examples": []
+  },
+  "robotsTxt": {
+    "token": "Google-CloudVertexBot",
+    "respects": "yes"
+  },
+  "verification": {
+    "ipRangesUrl": "https://developers.google.com/static/crawling/ipranges/common-crawlers.json",
+    "reverseDns": [
+      "googlebot.com"
+    ],
+    "webBotAuth": false
+  },
+  "docsUrl": "https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers",
+  "sources": [
+    "https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers"
+  ],
+  "status": "active",
+  "notes": null,
+  "contributors": [],
+  "addedAt": "2026-12-02",
+  "lastVerifiedAt": "2026-12-02"
+}

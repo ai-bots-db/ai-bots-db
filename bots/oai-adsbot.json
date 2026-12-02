@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema/bot.schema.json",
+  "id": "oai-adsbot",
+  "name": "OAI-AdsBot",
+  "operator": {
+    "name": "OpenAI",
+    "url": "https://openai.com"
+  },
+  "purpose": "unknown",
+  "description": "Visits pages to validate and target ads shown in ChatGPT. Operated by OpenAI.",
+  "userAgent": {
+    "pattern": "OAI-AdsBot",
+    "examples": []
+  },
+  "robotsTxt": {
+    "token": "OAI-AdsBot",
+    "respects": "unknown"
+  },
+  "verification": {
+    "ipRangesUrl": "https://openai.com/adsbot.json",
+    "reverseDns": [],
+    "webBotAuth": false
+  },
+  "docsUrl": "https://platform.openai.com/docs/bots",
+  "sources": [
+    "https://platform.openai.com/docs/bots"
+  ],
+  "status": "active",
+  "notes": null,
+  "contributors": [],
+  "addedAt": "2026-12-02",
+  "lastVerifiedAt": "2026-12-02"
+}

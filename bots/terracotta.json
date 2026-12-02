@@ -1,0 +1,34 @@
+{
+  "$schema": "../schema/bot.schema.json",
+  "id": "terracotta",
+  "name": "TerraCotta",
+  "operator": {
+    "name": "Ceramic AI",
+    "url": "https://ceramic.ai"
+  },
+  "purpose": "data-provider",
+  "description": "Collects web content and provides it to third parties, including for AI use. Operated by Ceramic AI.",
+  "userAgent": {
+    "pattern": "TerraCotta",
+    "examples": []
+  },
+  "robotsTxt": {
+    "token": "TerraCotta",
+    "respects": "yes"
+  },
+  "verification": {
+    "ipRangesUrl": null,
+    "reverseDns": [],
+    "webBotAuth": false
+  },
+  "docsUrl": null,
+  "sources": [
+    "https://knownagents.com/agents/terracotta",
+    "https://github.com/ai-robots-txt/ai.robots.txt"
+  ],
+  "status": "active",
+  "notes": "Details come from community sources and are not yet confirmed by the operator.",
+  "contributors": [],
+  "addedAt": "2026-12-02",
+  "lastVerifiedAt": "2026-12-02"
+}

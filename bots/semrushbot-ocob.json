@@ -1,0 +1,34 @@
+{
+  "$schema": "../schema/bot.schema.json",
+  "id": "semrushbot-ocob",
+  "name": "SemrushBot-OCOB",
+  "operator": {
+    "name": "Semrush",
+    "url": "https://www.semrush.com"
+  },
+  "purpose": "unknown",
+  "description": "Crawls pages for the Semrush ContentShake AI writing tool. Operated by Semrush.",
+  "userAgent": {
+    "pattern": "SemrushBot-OCOB",
+    "examples": []
+  },
+  "robotsTxt": {
+    "token": "SemrushBot-OCOB",
+    "respects": "yes"
+  },
+  "verification": {
+    "ipRangesUrl": null,
+    "reverseDns": [],
+    "webBotAuth": false
+  },
+  "docsUrl": "https://www.semrush.com/bot/",
+  "sources": [
+    "https://www.semrush.com/bot/",
+    "https://github.com/ai-robots-txt/ai.robots.txt"
+  ],
+  "status": "active",
+  "notes": null,
+  "contributors": [],
+  "addedAt": "2026-12-02",
+  "lastVerifiedAt": "2026-12-02"
+}

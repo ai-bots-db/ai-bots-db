@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema/bot.schema.json",
+  "id": "cohere-ai",
+  "name": "cohere-ai",
+  "operator": {
+    "name": "Cohere",
+    "url": "https://cohere.com"
+  },
+  "purpose": "user-fetch",
+  "description": "Retrieves pages to answer user-initiated prompts in Cohere products.",
+  "userAgent": {
+    "pattern": "cohere-ai",
+    "examples": []
+  },
+  "robotsTxt": {
+    "token": "cohere-ai",
+    "respects": "unknown"
+  },
+  "verification": {
+    "ipRangesUrl": null,
+    "reverseDns": [],
+    "webBotAuth": false
+  },
+  "docsUrl": null,
+  "sources": [
+    "https://github.com/ai-robots-txt/ai.robots.txt"
+  ],
+  "status": "active",
+  "notes": null,
+  "contributors": [],
+  "addedAt": "2026-12-02",
+  "lastVerifiedAt": "2026-12-02"
+}

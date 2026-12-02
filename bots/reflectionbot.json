@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema/bot.schema.json",
+  "id": "reflectionbot",
+  "name": "Reflectionbot",
+  "operator": {
+    "name": "Reflection",
+    "url": "https://reflection.ai"
+  },
+  "purpose": "unknown",
+  "description": "AI-related bot whose purpose is not publicly documented. Operated by Reflection.",
+  "userAgent": {
+    "pattern": "Reflectionbot",
+    "examples": []
+  },
+  "robotsTxt": {
+    "token": "Reflectionbot",
+    "respects": "unknown"
+  },
+  "verification": {
+    "ipRangesUrl": null,
+    "reverseDns": [],
+    "webBotAuth": false
+  },
+  "docsUrl": null,
+  "sources": [
+    "https://github.com/ai-robots-txt/ai.robots.txt"
+  ],
+  "status": "active",
+  "notes": "Details come from community sources and are not yet confirmed by the operator.",
+  "contributors": [],
+  "addedAt": "2026-12-02",
+  "lastVerifiedAt": "2026-12-02"
+}

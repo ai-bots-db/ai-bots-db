@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/bot.schema.json",
+  "id": "oai-searchbot",
+  "name": "OAI-SearchBot",
+  "operator": {
+    "name": "OpenAI",
+    "url": "https://openai.com"
+  },
+  "purpose": "search",
+  "description": "Indexes websites so they can appear and be linked in ChatGPT search results. Not used for model training.",
+  "userAgent": {
+    "pattern": "OAI-SearchBot",
+    "examples": [
+      "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; OAI-SearchBot/1.4; +https://openai.com/searchbot"
+    ]
+  },
+  "robotsTxt": {
+    "token": "OAI-SearchBot",
+    "respects": "yes"
+  },
+  "verification": {
+    "ipRangesUrl": "https://openai.com/searchbot.json",
+    "reverseDns": [],
+    "webBotAuth": false
+  },
+  "docsUrl": "https://platform.openai.com/docs/bots",
+  "sources": [
+    "https://platform.openai.com/docs/bots"
+  ],
+  "status": "active",
+  "notes": null,
+  "contributors": [],
+  "addedAt": "2026-12-02",
+  "lastVerifiedAt": "2026-12-02"
+}

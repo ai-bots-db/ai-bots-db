@@ -1,0 +1,34 @@
+{
+  "$schema": "../schema/bot.schema.json",
+  "id": "tavilybot",
+  "name": "TavilyBot",
+  "operator": {
+    "name": "Tavily",
+    "url": "https://tavily.com"
+  },
+  "purpose": "data-provider",
+  "description": "Collects web content and provides it to third parties, including for AI use. Operated by Tavily.",
+  "userAgent": {
+    "pattern": "TavilyBot",
+    "examples": []
+  },
+  "robotsTxt": {
+    "token": "TavilyBot",
+    "respects": "unknown"
+  },
+  "verification": {
+    "ipRangesUrl": null,
+    "reverseDns": [],
+    "webBotAuth": false
+  },
+  "docsUrl": null,
+  "sources": [
+    "https://knownagents.com/agents/tavilybot",
+    "https://github.com/ai-robots-txt/ai.robots.txt"
+  ],
+  "status": "active",
+  "notes": "Details come from community sources and are not yet confirmed by the operator.",
+  "contributors": [],
+  "addedAt": "2026-12-02",
+  "lastVerifiedAt": "2026-12-02"
+}

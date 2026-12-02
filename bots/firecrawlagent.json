@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema/bot.schema.json",
+  "id": "firecrawlagent",
+  "name": "FirecrawlAgent",
+  "operator": {
+    "name": "Firecrawl",
+    "url": "https://www.firecrawl.dev"
+  },
+  "purpose": "data-provider",
+  "description": "Extracts web content and converts it into structured data for LLM and AI applications.",
+  "userAgent": {
+    "pattern": "FirecrawlAgent",
+    "examples": []
+  },
+  "robotsTxt": {
+    "token": "FirecrawlAgent",
+    "respects": "yes"
+  },
+  "verification": {
+    "ipRangesUrl": null,
+    "reverseDns": [],
+    "webBotAuth": false
+  },
+  "docsUrl": null,
+  "sources": [
+    "https://github.com/ai-robots-txt/ai.robots.txt"
+  ],
+  "status": "active",
+  "notes": null,
+  "contributors": [],
+  "addedAt": "2026-12-02",
+  "lastVerifiedAt": "2026-12-02"
+}

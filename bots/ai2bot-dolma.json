@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema/bot.schema.json",
+  "id": "ai2bot-dolma",
+  "name": "Ai2Bot-Dolma",
+  "operator": {
+    "name": "Allen Institute for AI (Ai2)",
+    "url": "https://allenai.org"
+  },
+  "purpose": "training",
+  "description": "Crawls web content that is collected for training AI models. Operated by Allen Institute for AI (Ai2).",
+  "userAgent": {
+    "pattern": "Ai2Bot-Dolma",
+    "examples": []
+  },
+  "robotsTxt": {
+    "token": "Ai2Bot-Dolma",
+    "respects": "yes"
+  },
+  "verification": {
+    "ipRangesUrl": null,
+    "reverseDns": [],
+    "webBotAuth": false
+  },
+  "docsUrl": null,
+  "sources": [
+    "https://github.com/ai-robots-txt/ai.robots.txt"
+  ],
+  "status": "active",
+  "notes": "Details come from community sources and are not yet confirmed by the operator.",
+  "contributors": [],
+  "addedAt": "2026-12-02",
+  "lastVerifiedAt": "2026-12-02"
+}

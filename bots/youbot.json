@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema/bot.schema.json",
+  "id": "youbot",
+  "name": "YouBot",
+  "operator": {
+    "name": "You.com",
+    "url": "https://you.com"
+  },
+  "purpose": "search",
+  "description": "Retrieves data for the You.com search engine and its LLM-powered answers.",
+  "userAgent": {
+    "pattern": "YouBot",
+    "examples": []
+  },
+  "robotsTxt": {
+    "token": "YouBot",
+    "respects": "yes"
+  },
+  "verification": {
+    "ipRangesUrl": null,
+    "reverseDns": [],
+    "webBotAuth": false
+  },
+  "docsUrl": "https://about.you.com/youbot/",
+  "sources": [
+    "https://about.you.com/youbot/"
+  ],
+  "status": "active",
+  "notes": null,
+  "contributors": [],
+  "addedAt": "2026-12-02",
+  "lastVerifiedAt": "2026-12-02"
+}

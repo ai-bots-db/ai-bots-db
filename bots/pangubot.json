@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema/bot.schema.json",
+  "id": "pangubot",
+  "name": "PanguBot",
+  "operator": {
+    "name": "Huawei",
+    "url": "https://www.huawei.com"
+  },
+  "purpose": "training",
+  "description": "Collects training data for Huawei PanGu multimodal LLMs.",
+  "userAgent": {
+    "pattern": "PanguBot",
+    "examples": []
+  },
+  "robotsTxt": {
+    "token": "PanguBot",
+    "respects": "unknown"
+  },
+  "verification": {
+    "ipRangesUrl": null,
+    "reverseDns": [],
+    "webBotAuth": false
+  },
+  "docsUrl": null,
+  "sources": [
+    "https://github.com/ai-robots-txt/ai.robots.txt"
+  ],
+  "status": "active",
+  "notes": null,
+  "contributors": [],
+  "addedAt": "2026-12-02",
+  "lastVerifiedAt": "2026-12-02"
+}

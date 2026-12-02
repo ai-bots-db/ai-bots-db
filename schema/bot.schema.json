@@ -1,0 +1,207 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/ai-bots-db/ai-bots-db/blob/main/schema/bot.schema.json",
+  "title": "AI bot entry",
+  "description": "One AI crawler, fetcher, agent or robots.txt control token in ai-bots-db.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "name",
+    "operator",
+    "purpose",
+    "description",
+    "userAgent",
+    "robotsTxt",
+    "verification",
+    "docsUrl",
+    "sources",
+    "status",
+    "notes",
+    "addedAt",
+    "lastVerifiedAt",
+    "contributors"
+  ],
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "id": {
+      "description": "Stable unique identifier. Lowercase kebab-case; must equal the file name.",
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "name": {
+      "description": "Official name of the bot.",
+      "type": "string",
+      "minLength": 1
+    },
+    "operator": {
+      "description": "The company or organization that runs the bot.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "name",
+        "url"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "url": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "uri",
+          "pattern": "^https://"
+        }
+      }
+    },
+    "purpose": {
+      "description": "training: collects content to train AI models. search: indexes content for AI search and answers. user-fetch: fetches a page in real time because a user asked. agent: browses and takes actions for a user. data-provider: crawls and resells data, including for AI training. unknown: undocumented.",
+      "enum": [
+        "training",
+        "search",
+        "user-fetch",
+        "agent",
+        "data-provider",
+        "unknown"
+      ]
+    },
+    "description": {
+      "type": "string",
+      "minLength": 10,
+      "maxLength": 300
+    },
+    "userAgent": {
+      "description": "How to recognize the bot in the User-Agent header. null when the bot has no distinct user-agent (robots.txt-only tokens, browser agents).",
+      "type": [
+        "object",
+        "null"
+      ],
+      "additionalProperties": false,
+      "required": [
+        "pattern",
+        "examples"
+      ],
+      "properties": {
+        "pattern": {
+          "description": "Case-insensitive substring that identifies the bot. Plain text, not a regular expression.",
+          "type": "string",
+          "minLength": 3
+        },
+        "examples": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "robotsTxt": {
+      "description": "robots.txt control. null when the bot does not read robots.txt rules addressed to it.",
+      "type": [
+        "object",
+        "null"
+      ],
+      "additionalProperties": false,
+      "required": [
+        "token",
+        "respects"
+      ],
+      "properties": {
+        "token": {
+          "description": "Value for the User-agent: line in robots.txt.",
+          "type": "string",
+          "minLength": 1
+        },
+        "respects": {
+          "description": "Whether the bot honors robots.txt, according to the operator or reliable reports.",
+          "enum": [
+            "yes",
+            "no",
+            "unknown"
+          ]
+        }
+      }
+    },
+    "verification": {
+      "description": "Ways to confirm a request really comes from this bot.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "ipRangesUrl",
+        "reverseDns",
+        "webBotAuth"
+      ],
+      "properties": {
+        "ipRangesUrl": {
+          "description": "Official machine-readable IP range list published by the operator.",
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^https://"
+        },
+        "reverseDns": {
+          "description": "Hostname suffixes for forward-confirmed reverse DNS verification.",
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "webBotAuth": {
+          "description": "true when the bot signs requests with HTTP Message Signatures (Web Bot Auth).",
+          "type": "boolean"
+        }
+      }
+    },
+    "docsUrl": {
+      "description": "Official documentation page from the operator.",
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^https://"
+    },
+    "sources": {
+      "description": "Where the information comes from. Prefer official documentation.",
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "pattern": "^https://"
+      }
+    },
+    "status": {
+      "enum": [
+        "active",
+        "deprecated"
+      ]
+    },
+    "notes": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "contributors": {
+      "description": "GitHub usernames of the people who added or verified this entry. Shown on the contributors wall.",
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[A-Za-z0-9](?:[A-Za-z0-9-]{0,38})$"
+      }
+    },
+    "addedAt": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "lastVerifiedAt": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    }
+  }
+}

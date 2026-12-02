@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema/bot.schema.json",
+  "id": "moonshotbot",
+  "name": "MoonshotBot",
+  "operator": {
+    "name": "Moonshot AI",
+    "url": "https://www.moonshot.ai"
+  },
+  "purpose": "training",
+  "description": "Crawls web content that is collected for training AI models. Operated by Moonshot AI.",
+  "userAgent": {
+    "pattern": "MoonshotBot",
+    "examples": []
+  },
+  "robotsTxt": {
+    "token": "MoonshotBot",
+    "respects": "unknown"
+  },
+  "verification": {
+    "ipRangesUrl": null,
+    "reverseDns": [],
+    "webBotAuth": false
+  },
+  "docsUrl": null,
+  "sources": [
+    "https://github.com/ai-robots-txt/ai.robots.txt"
+  ],
+  "status": "active",
+  "notes": "Details come from community sources and are not yet confirmed by the operator.",
+  "contributors": [],
+  "addedAt": "2026-12-02",
+  "lastVerifiedAt": "2026-12-02"
+}

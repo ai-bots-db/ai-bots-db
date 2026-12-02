@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema/bot.schema.json",
+  "id": "poseidon-research-crawler",
+  "name": "Poseidon Research Crawler",
+  "operator": {
+    "name": "Poseidon Research",
+    "url": "https://www.poseidonresearch.com"
+  },
+  "purpose": "unknown",
+  "description": "Research crawler with an AI focus. Operated by Poseidon Research.",
+  "userAgent": {
+    "pattern": "Poseidon Research Crawler",
+    "examples": []
+  },
+  "robotsTxt": {
+    "token": "Poseidon Research Crawler",
+    "respects": "unknown"
+  },
+  "verification": {
+    "ipRangesUrl": null,
+    "reverseDns": [],
+    "webBotAuth": false
+  },
+  "docsUrl": null,
+  "sources": [
+    "https://github.com/ai-robots-txt/ai.robots.txt"
+  ],
+  "status": "active",
+  "notes": "Details come from community sources and are not yet confirmed by the operator.",
+  "contributors": [],
+  "addedAt": "2026-12-02",
+  "lastVerifiedAt": "2026-12-02"
+}

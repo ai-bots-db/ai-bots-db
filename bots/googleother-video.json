@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/bot.schema.json",
+  "id": "googleother-video",
+  "name": "GoogleOther-Video",
+  "operator": {
+    "name": "Google",
+    "url": "https://www.google.com"
+  },
+  "purpose": "unknown",
+  "description": "Generic Google crawler used by product teams for research and development crawls of videos.",
+  "userAgent": {
+    "pattern": "GoogleOther-Video",
+    "examples": []
+  },
+  "robotsTxt": {
+    "token": "GoogleOther-Video",
+    "respects": "yes"
+  },
+  "verification": {
+    "ipRangesUrl": "https://developers.google.com/static/crawling/ipranges/common-crawlers.json",
+    "reverseDns": [
+      "googlebot.com"
+    ],
+    "webBotAuth": false
+  },
+  "docsUrl": "https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers",
+  "sources": [
+    "https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers"
+  ],
+  "status": "active",
+  "notes": null,
+  "contributors": [],
+  "addedAt": "2026-12-02",
+  "lastVerifiedAt": "2026-12-02"
+}

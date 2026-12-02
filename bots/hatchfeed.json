@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema/bot.schema.json",
+  "id": "hatchfeed",
+  "name": "HatchFeed",
+  "operator": {
+    "name": "Meta",
+    "url": "https://agent.meta.ai"
+  },
+  "purpose": "user-fetch",
+  "description": "Fetches web pages on demand for users of an AI assistant. Operated by Meta.",
+  "userAgent": {
+    "pattern": "HatchFeed",
+    "examples": []
+  },
+  "robotsTxt": {
+    "token": "HatchFeed",
+    "respects": "no"
+  },
+  "verification": {
+    "ipRangesUrl": null,
+    "reverseDns": [],
+    "webBotAuth": false
+  },
+  "docsUrl": null,
+  "sources": [
+    "https://github.com/ai-robots-txt/ai.robots.txt"
+  ],
+  "status": "active",
+  "notes": "Reported not to respect robots.txt. Details come from community sources.",
+  "contributors": [],
+  "addedAt": "2026-12-02",
+  "lastVerifiedAt": "2026-12-02"
+}

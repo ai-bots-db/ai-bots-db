@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema/bot.schema.json",
+  "id": "kimi-searchbot",
+  "name": "Kimi-SearchBot",
+  "operator": {
+    "name": "Moonshot AI",
+    "url": "https://www.moonshot.ai"
+  },
+  "purpose": "search",
+  "description": "Builds the search index that powers Kimi search features.",
+  "userAgent": {
+    "pattern": "Kimi-SearchBot",
+    "examples": []
+  },
+  "robotsTxt": {
+    "token": "Kimi-SearchBot",
+    "respects": "yes"
+  },
+  "verification": {
+    "ipRangesUrl": null,
+    "reverseDns": [],
+    "webBotAuth": false
+  },
+  "docsUrl": "https://www.kimi.ai/policies/kimi-crawlers",
+  "sources": [
+    "https://www.kimi.ai/policies/kimi-crawlers"
+  ],
+  "status": "active",
+  "notes": null,
+  "contributors": [],
+  "addedAt": "2026-12-02",
+  "lastVerifiedAt": "2026-12-02"
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/bot.schema.json",
+  "id": "mistralai-user",
+  "name": "MistralAI-User",
+  "operator": {
+    "name": "Mistral AI",
+    "url": "https://mistral.ai"
+  },
+  "purpose": "user-fetch",
+  "description": "Fetches pages when a Le Chat user asks for live web content.",
+  "userAgent": {
+    "pattern": "MistralAI-User",
+    "examples": [
+      "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; MistralAI-User/1.0; +https://docs.mistral.ai/robots)"
+    ]
+  },
+  "robotsTxt": {
+    "token": "MistralAI-User",
+    "respects": "yes"
+  },
+  "verification": {
+    "ipRangesUrl": "https://mistral.ai/mistralai-user-ips.json",
+    "reverseDns": [],
+    "webBotAuth": false
+  },
+  "docsUrl": "https://docs.mistral.ai/robots",
+  "sources": [
+    "https://docs.mistral.ai/robots"
+  ],
+  "status": "active",
+  "notes": null,
+  "contributors": [],
+  "addedAt": "2026-12-02",
+  "lastVerifiedAt": "2026-12-02"
+}

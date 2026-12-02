@@ -1,0 +1,34 @@
+{
+  "$schema": "../schema/bot.schema.json",
+  "id": "amzn-searchbot",
+  "name": "Amzn-SearchBot",
+  "operator": {
+    "name": "Amazon",
+    "url": "https://www.amazon.com"
+  },
+  "purpose": "search",
+  "description": "Indexes web content for AI-powered search and answers. Operated by Amazon.",
+  "userAgent": {
+    "pattern": "Amzn-SearchBot",
+    "examples": []
+  },
+  "robotsTxt": {
+    "token": "Amzn-SearchBot",
+    "respects": "unknown"
+  },
+  "verification": {
+    "ipRangesUrl": null,
+    "reverseDns": [],
+    "webBotAuth": false
+  },
+  "docsUrl": null,
+  "sources": [
+    "https://knownagents.com/agents/amzn-searchbot",
+    "https://github.com/ai-robots-txt/ai.robots.txt"
+  ],
+  "status": "active",
+  "notes": "Details come from community sources and are not yet confirmed by the operator.",
+  "contributors": [],
+  "addedAt": "2026-12-02",
+  "lastVerifiedAt": "2026-12-02"
+}

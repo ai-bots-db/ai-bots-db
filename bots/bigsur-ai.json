@@ -1,0 +1,34 @@
+{
+  "$schema": "../schema/bot.schema.json",
+  "id": "bigsur-ai",
+  "name": "bigsur.ai",
+  "operator": {
+    "name": "Big Sur AI",
+    "url": null
+  },
+  "purpose": "user-fetch",
+  "description": "Fetches web pages on demand for users of an AI assistant. Operated by Big Sur AI.",
+  "userAgent": {
+    "pattern": "bigsur.ai",
+    "examples": []
+  },
+  "robotsTxt": {
+    "token": "bigsur.ai",
+    "respects": "unknown"
+  },
+  "verification": {
+    "ipRangesUrl": null,
+    "reverseDns": [],
+    "webBotAuth": false
+  },
+  "docsUrl": null,
+  "sources": [
+    "https://knownagents.com/agents/bigsur-ai",
+    "https://github.com/ai-robots-txt/ai.robots.txt"
+  ],
+  "status": "active",
+  "notes": "Details come from community sources and are not yet confirmed by the operator.",
+  "contributors": [],
+  "addedAt": "2026-12-02",
+  "lastVerifiedAt": "2026-12-02"
+}

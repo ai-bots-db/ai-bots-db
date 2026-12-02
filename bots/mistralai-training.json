@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/bot.schema.json",
+  "id": "mistralai-training",
+  "name": "MistralAI-Training",
+  "operator": {
+    "name": "Mistral AI",
+    "url": "https://mistral.ai"
+  },
+  "purpose": "training",
+  "description": "Collects public web content that may be used to train Mistral AI models.",
+  "userAgent": {
+    "pattern": "MistralAI-Training",
+    "examples": [
+      "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; MistralAI-Training/1.0; +https://docs.mistral.ai/robots)"
+    ]
+  },
+  "robotsTxt": {
+    "token": "MistralAI-Training",
+    "respects": "yes"
+  },
+  "verification": {
+    "ipRangesUrl": null,
+    "reverseDns": [],
+    "webBotAuth": false
+  },
+  "docsUrl": "https://docs.mistral.ai/robots",
+  "sources": [
+    "https://docs.mistral.ai/robots"
+  ],
+  "status": "active",
+  "notes": null,
+  "contributors": [],
+  "addedAt": "2026-12-02",
+  "lastVerifiedAt": "2026-12-02"
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/bot.schema.json",
+  "id": "bytespider",
+  "name": "Bytespider",
+  "operator": {
+    "name": "ByteDance",
+    "url": "https://www.bytedance.com"
+  },
+  "purpose": "training",
+  "description": "ByteDance crawler widely reported to collect training data for its LLMs.",
+  "userAgent": {
+    "pattern": "Bytespider",
+    "examples": [
+      "Mozilla/5.0 (Linux; Android 5.0) AppleWebKit/537.36 (KHTML, like Gecko) Mobile Safari/537.36 (compatible; Bytespider; spider-feedback@bytedance.com)"
+    ]
+  },
+  "robotsTxt": {
+    "token": "Bytespider",
+    "respects": "no"
+  },
+  "verification": {
+    "ipRangesUrl": null,
+    "reverseDns": [],
+    "webBotAuth": false
+  },
+  "docsUrl": null,
+  "sources": [
+    "https://github.com/ai-robots-txt/ai.robots.txt"
+  ],
+  "status": "active",
+  "notes": "Widely reported to ignore robots.txt; consider blocking at the server level.",
+  "contributors": [],
+  "addedAt": "2026-12-02",
+  "lastVerifiedAt": "2026-12-02"
+}

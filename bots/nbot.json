@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/bot.schema.json",
+  "id": "nbot",
+  "name": "nbot",
+  "operator": {
+    "name": "NBot",
+    "url": "https://nbot.ai"
+  },
+  "purpose": "search",
+  "description": "Indexes web content for AI-powered search and answers. Operated by NBot.",
+  "userAgent": null,
+  "robotsTxt": {
+    "token": "nbot",
+    "respects": "unknown"
+  },
+  "verification": {
+    "ipRangesUrl": null,
+    "reverseDns": [],
+    "webBotAuth": false
+  },
+  "docsUrl": null,
+  "sources": [
+    "https://github.com/ai-robots-txt/ai.robots.txt"
+  ],
+  "status": "active",
+  "notes": "User-agent matching is disabled because \"nbot\" also appears inside unrelated bot names. Details come from community sources.",
+  "contributors": [],
+  "addedAt": "2026-12-02",
+  "lastVerifiedAt": "2026-12-02"
+}

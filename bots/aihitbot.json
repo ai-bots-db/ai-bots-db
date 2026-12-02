@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema/bot.schema.json",
+  "id": "aihitbot",
+  "name": "aiHitBot",
+  "operator": {
+    "name": "aiHit",
+    "url": "https://www.aihitdata.com/about"
+  },
+  "purpose": "training",
+  "description": "Crawls web content that is collected for training AI models. Operated by aiHit.",
+  "userAgent": {
+    "pattern": "aiHitBot",
+    "examples": []
+  },
+  "robotsTxt": {
+    "token": "aiHitBot",
+    "respects": "yes"
+  },
+  "verification": {
+    "ipRangesUrl": null,
+    "reverseDns": [],
+    "webBotAuth": false
+  },
+  "docsUrl": null,
+  "sources": [
+    "https://github.com/ai-robots-txt/ai.robots.txt"
+  ],
+  "status": "active",
+  "notes": "Details come from community sources and are not yet confirmed by the operator.",
+  "contributors": [],
+  "addedAt": "2026-12-02",
+  "lastVerifiedAt": "2026-12-02"
+}
