@@ -1,45 +1,176 @@
 id,name,operator,purpose,user_agent_pattern,robots_txt_token,respects_robots_txt,ip_ranges_url,docs_url,status
+addsearchbot,AddSearchBot,Unknown,search,AddSearchBot,AddSearchBot,unknown,,,active
+agentdatabot,AgentDataBot,Unknown,data-provider,AgentDataBot,AgentDataBot,unknown,,,active
+agenttimes,AgentTimes,The Agent Times,unknown,AgentTimes,AgentTimes,unknown,,,active
+agi-agent,AGI Agent,"AGI, Inc",agent,AGI Agent,AGI Agent,unknown,,,active
+ai2bot-deepresearcheval,AI2Bot-DeepResearchEval,Allen Institute for AI (Ai2),user-fetch,AI2Bot-DeepResearchEval,AI2Bot-DeepResearchEval,unknown,,,active
+ai2bot-dolma,Ai2Bot-Dolma,Allen Institute for AI (Ai2),training,Ai2Bot-Dolma,Ai2Bot-Dolma,yes,,,active
 ai2bot,AI2Bot,Allen Institute for AI (Ai2),training,AI2Bot,AI2Bot,yes,,https://allenai.org/crawler,active
+aihitbot,aiHitBot,aiHit,training,aiHitBot,aiHitBot,yes,,,active
+aiwebindex,AIWebIndex,Lyrenth,search,AIWebIndex,AIWebIndex,yes,,https://lyrenth.com/crawler-policy,active
+amazon-kendra,amazon-kendra,Amazon,search,amazon-kendra,amazon-kendra,yes,,,active
+amazon-qbusiness,amazon-QBusiness,Amazon,user-fetch,amazon-QBusiness,amazon-QBusiness,unknown,,,active
 amazonbot,Amazonbot,Amazon,training,Amazonbot,Amazonbot,yes,,https://developer.amazon.com/amazonbot,active
+amazonbuyforme,AmazonBuyForMe,Amazon,agent,AmazonBuyForMe,AmazonBuyForMe,unknown,,,active
+amzn-searchbot,Amzn-SearchBot,Amazon,search,Amzn-SearchBot,Amzn-SearchBot,unknown,,,active
+amzn-user,Amzn-User,Amazon,user-fetch,Amzn-User,Amzn-User,unknown,,,active
+andibot,Andibot,Andi,search,Andibot,Andibot,unknown,,,active
+anomura,Anomura,Direqt,search,Anomura,Anomura,yes,,,active
 anthropic-ai,anthropic-ai,Anthropic,training,anthropic-ai,anthropic-ai,unknown,,,deprecated
+apifybot,ApifyBot,Apify,data-provider,ApifyBot,ApifyBot,unknown,,,active
+apifywebsitecontentcrawler,ApifyWebsiteContentCrawler,Apify,data-provider,ApifyWebsiteContentCrawler,ApifyWebsiteContentCrawler,unknown,,,active
 applebot-extended,Applebot-Extended,Apple,training,,Applebot-Extended,yes,,https://support.apple.com/en-us/119829,active
 applebot,Applebot,Apple,search,Applebot,Applebot,yes,https://search.developer.apple.com/applebot.json,https://support.apple.com/en-us/119829,active
+aranet-searchbot,Aranet-SearchBot,Unknown,unknown,Aranet-SearchBot,Aranet-SearchBot,unknown,,,active
+atlassian-bot,atlassian-bot,Atlassian,search,atlassian-bot,atlassian-bot,yes,,https://support.atlassian.com/organization-administration/docs/connect-custom-website-to-rovo/#Editing-your-robots.txt,active
+awario,Awario,Awario,training,Awario,Awario,unknown,,,active
+azureai-searchbot,AzureAI-SearchBot,Microsoft,search,AzureAI-SearchBot,AzureAI-SearchBot,unknown,,,active
+bedrockbot,bedrockbot,Amazon,data-provider,bedrockbot,bedrockbot,yes,,https://docs.aws.amazon.com/bedrock/latest/userguide/webcrawl-data-source-connector.html#configuration-webcrawl-connector,active
+bigsur-ai,bigsur.ai,Big Sur AI,user-fetch,bigsur.ai,bigsur.ai,unknown,,,active
+bixelbot,BixelBot,Unknown,data-provider,BixelBot,BixelBot,unknown,,,active
+bravebot,Bravebot,Brave,data-provider,Bravebot,Bravebot,yes,,https://safe.search.brave.com/help/brave-search-crawler,active
+brightbot,Brightbot,Bright Data,data-provider,Brightbot,Brightbot,unknown,,,active
+buddybot,BuddyBot,BuddyBotLearning,unknown,BuddyBot,BuddyBot,unknown,,,active
 bytespider,Bytespider,ByteDance,training,Bytespider,Bytespider,no,,,active
+cartai-agentic-commerce,CartAI Agentic Commerce,CartAI,agent,CartAI Agentic Commerce,CartAI Agentic Commerce,unknown,,,active
 ccbot,CCBot,Common Crawl Foundation,data-provider,CCBot,CCBot,yes,https://index.commoncrawl.org/ccbot.json,https://commoncrawl.org/ccbot,active
+channel3bot,Channel3Bot,Unknown,search,Channel3Bot,Channel3Bot,unknown,,,active
+chatglm-spider,ChatGLM-Spider,Unknown,training,ChatGLM-Spider,ChatGLM-Spider,unknown,,,active
 chatgpt-agent,ChatGPT Agent,OpenAI,agent,,,,,https://platform.openai.com/docs/bots,active
 chatgpt-user,ChatGPT-User,OpenAI,user-fetch,ChatGPT-User,ChatGPT-User,unknown,https://openai.com/chatgpt-user.json,https://platform.openai.com/docs/bots,active
+claude-agent,Claude-Agent,Anthropic,agent,Claude-Agent,Claude-Agent,unknown,,,active
+claude-code,Claude-Code,Anthropic,agent,Claude-Code,Claude-Code,unknown,,,active
 claude-searchbot,Claude-SearchBot,Anthropic,search,Claude-SearchBot,Claude-SearchBot,yes,https://claude.com/crawling/bots.json,https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler,active
 claude-user,Claude-User,Anthropic,user-fetch,Claude-User,Claude-User,yes,https://claude.com/crawling/bots.json,https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler,active
 claude-web,Claude-Web,Anthropic,user-fetch,Claude-Web,Claude-Web,unknown,,,deprecated
 claudebot,ClaudeBot,Anthropic,training,ClaudeBot,ClaudeBot,yes,https://claude.com/crawling/bots.json,https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler,active
+cledarabot,CledaraBot,Cledara,agent,CledaraBot,CledaraBot,unknown,,,active
+cloudflare-autorag,Cloudflare-AutoRAG,Cloudflare,search,Cloudflare-AutoRAG,Cloudflare-AutoRAG,yes,,,active
+cloudflarebrowserrenderingcrawler,CloudflareBrowserRenderingCrawler,Cloudflare,data-provider,CloudflareBrowserRenderingCrawler,CloudflareBrowserRenderingCrawler,unknown,,,active
 cohere-ai,cohere-ai,Cohere,user-fetch,cohere-ai,cohere-ai,unknown,,,active
 cohere-training-data-crawler,cohere-training-data-crawler,Cohere,training,cohere-training-data-crawler,cohere-training-data-crawler,unknown,,,active
+cotoyogi,Cotoyogi,ROIS,training,Cotoyogi,Cotoyogi,yes,,,active
+cragcrawler,CragCrawler,CragSoftware,data-provider,CragCrawler,CragCrawler,unknown,,,active
+crawlspace,Crawlspace,Crawlspace,data-provider,Crawlspace,Crawlspace,yes,,,active
+datenbank-crawler,Datenbank Crawler,Datenbank,training,Datenbank Crawler,Datenbank Crawler,unknown,,,active
 deepseekbot,DeepSeekBot,DeepSeek,training,DeepSeekBot,DeepSeekBot,unknown,,,active
+diffbot-user,Diffbot-User,Diffbot,user-fetch,Diffbot-User,Diffbot-User,yes,,,active
 diffbot,Diffbot,Diffbot,data-provider,Diffbot,Diffbot,unknown,,,active
 doubaobot,DoubaoBot,ByteDance,search,DoubaoBot,DoubaoBot,unknown,,,active
 duckassistbot,DuckAssistBot,DuckDuckGo,search,DuckAssistBot,DuckAssistBot,yes,https://duckduckgo.com/duckassistbot.json,https://duckduckgo.com/duckduckgo-help-pages/results/duckassistbot/,active
+echoboxbot,EchoboxBot,Echobox,data-provider,EchoboxBot,EchoboxBot,unknown,,,active
+elevenlabsbot,ElevenlabsBot,ElevenLabs,user-fetch,ElevenlabsBot,ElevenlabsBot,yes,,,active
+elevenlabscrawler,ElevenlabsCrawler,ElevenLabs,training,ElevenlabsCrawler,ElevenlabsCrawler,yes,,,active
+erniebot,ERNIEBot,Baidu,training,ERNIEBot,ERNIEBot,unknown,,,active
+exabot,ExaBot,Unknown,data-provider,ExaBot,ExaBot,unknown,,,active
+exasearchbot,ExaSearchBot,Exa,search,ExaSearchBot,ExaSearchBot,unknown,,,active
+exauser,ExaUser,Exa,user-fetch,ExaUser,ExaUser,unknown,,,active
+factset-spyderbot,Factset_spyderbot,Factset,training,Factset_spyderbot,Factset_spyderbot,unknown,,,active
 firecrawlagent,FirecrawlAgent,Firecrawl,data-provider,FirecrawlAgent,FirecrawlAgent,yes,,,active
+friendlycrawler,FriendlyCrawler,Unknown,training,FriendlyCrawler,FriendlyCrawler,yes,,,active
+geisthaus-pagefetcher,GeistHaus-PageFetcher,GeistHaus,user-fetch,GeistHaus-PageFetcher,GeistHaus-PageFetcher,unknown,,,active
+gemini-deep-research,Gemini-Deep-Research,Google,user-fetch,Gemini-Deep-Research,Gemini-Deep-Research,unknown,,,active
+generalretrievalbot,GeneralRetrievalBot,AxionOrbital Space Inc.,search,GeneralRetrievalBot,GeneralRetrievalBot,yes,,https://generalretrieval.com/bot,active
 google-agent,Google-Agent,Google,agent,Google-Agent,Google-Agent,unknown,https://developers.google.com/static/crawling/ipranges/user-triggered-agents.json,https://developers.google.com/crawling/docs/crawlers-fetchers/google-user-triggered-fetchers,active
 google-cloudvertexbot,Google-CloudVertexBot,Google,search,Google-CloudVertexBot,Google-CloudVertexBot,yes,https://developers.google.com/static/crawling/ipranges/common-crawlers.json,https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers,active
 google-extended,Google-Extended,Google,training,,Google-Extended,yes,,https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers,active
+google-firebase,Google-Firebase,Google,user-fetch,Google-Firebase,Google-Firebase,unknown,,,active
+google-gemini-cli,Google-Gemini-CLI,Google,agent,Google-Gemini-CLI,Google-Gemini-CLI,unknown,,,active
+google-gemininotebook,Google-GeminiNotebook,Google,user-fetch,Google-GeminiNotebook,Google-GeminiNotebook,unknown,,,active
+google-notebooklm,Google-NotebookLM,Google,user-fetch,Google-NotebookLM,Google-NotebookLM,unknown,,,active
+googleagent-mariner,GoogleAgent-Mariner,Google,agent,GoogleAgent-Mariner,GoogleAgent-Mariner,unknown,,,active
+googleagent-urlcontext,GoogleAgent-URLContext,Google,user-fetch,GoogleAgent-URLContext,GoogleAgent-URLContext,unknown,,,active
+googleother-image,GoogleOther-Image,Google,unknown,GoogleOther-Image,GoogleOther-Image,yes,https://developers.google.com/static/crawling/ipranges/common-crawlers.json,https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers,active
+googleother-video,GoogleOther-Video,Google,unknown,GoogleOther-Video,GoogleOther-Video,yes,https://developers.google.com/static/crawling/ipranges/common-crawlers.json,https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers,active
+googleother,GoogleOther,Google,unknown,GoogleOther,GoogleOther,yes,https://developers.google.com/static/crawling/ipranges/common-crawlers.json,https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers,active
 gptbot,GPTBot,OpenAI,training,GPTBot,GPTBot,yes,https://openai.com/gptbot.json,https://platform.openai.com/docs/bots,active
+grokappandroid,GrokAppAndroid,xAI,search,GrokAppAndroid,GrokAppAndroid,unknown,,,active
+grokbot,GrokBot,xAI,search,GrokBot,GrokBot,unknown,,,active
+haiku-searchbot,Haiku-SearchBot,Unknown,user-fetch,Haiku-SearchBot,Haiku-SearchBot,unknown,,,active
+harkbot,HarkBot,Unknown,agent,HarkBot,HarkBot,unknown,,,active
+hatchfeed,HatchFeed,Meta,user-fetch,HatchFeed,HatchFeed,no,,,active
+henkbot,HenkBot,Unknown,data-provider,HenkBot,HenkBot,unknown,,,active
+hunyuan,Hunyuan,Tencent,training,Hunyuan,Hunyuan,unknown,,,active
+iaskbot,iAskBot,iAsk,search,iAskBot,iAskBot,unknown,,,active
+iaskspider,iaskspider,iAsk,search,iaskspider,iaskspider,no,,,active
+icc-crawler,ICC-Crawler,NICT,training,ICC-Crawler,ICC-Crawler,yes,,,active
 imagesiftbot,ImagesiftBot,ImageSift,data-provider,ImagesiftBot,ImagesiftBot,yes,,,active
+imagespider,imageSpider,Unknown,training,imageSpider,imageSpider,unknown,,,active
+img2dataset,img2dataset,img2dataset,training,img2dataset,img2dataset,unknown,,,active
+isscyberriskcrawler,ISSCyberRiskCrawler,ISS-Corporate,training,ISSCyberRiskCrawler,ISSCyberRiskCrawler,no,,,active
+kagi-fetcher,kagi-fetcher,Kagi,user-fetch,kagi-fetcher,kagi-fetcher,unknown,,,active
+kangaroo-bot,Kangaroo Bot,Unknown,training,Kangaroo Bot,Kangaroo Bot,unknown,,,active
+keenablebot,KeenableBot,Keenable,search,KeenableBot,KeenableBot,unknown,,,active
+kimi-agent,Kimi-Agent,Moonshot AI,agent,Kimi-Agent,Kimi-Agent,unknown,,,active
 kimi-searchbot,Kimi-SearchBot,Moonshot AI,search,Kimi-SearchBot,Kimi-SearchBot,yes,,https://www.kimi.ai/policies/kimi-crawlers,active
 kimi-user,Kimi-User,Moonshot AI,user-fetch,Kimi-User,Kimi-User,unknown,,,active
 kimibot,KimiBot,Moonshot AI,training,KimiBot,KimiBot,yes,,https://www.kimi.ai/policies/kimi-crawlers,active
+klaviyoaibot,KlaviyoAIBot,Klaviyo,user-fetch,KlaviyoAIBot,KlaviyoAIBot,yes,,https://help.klaviyo.com/hc/en-us/articles/40496146232219,active
+kunatocrawler,KunatoCrawler,Unknown,unknown,KunatoCrawler,KunatoCrawler,unknown,,,active
+laion-huggingface-processor,laion-huggingface-processor,Unknown,training,laion-huggingface-processor,laion-huggingface-processor,unknown,,,active
+laiondownloader,LAIONDownloader,LAION,training,LAIONDownloader,LAIONDownloader,no,,https://laion.ai/faq/,active
+liner-user,Liner-User,Liner,user-fetch,Liner-User,Liner-User,unknown,,,active
+linerbot,LinerBot,Liner,user-fetch,LinerBot,LinerBot,unknown,,,active
+linguee-bot,Linguee Bot,Linguee,training,Linguee Bot,Linguee Bot,no,,,active
+linkupbot,LinkupBot,Linkup,search,LinkupBot,LinkupBot,unknown,,,active
+manus-user,Manus-User,Manus,agent,Manus-User,Manus-User,unknown,,,active
 meta-externalagent,Meta-ExternalAgent,Meta,training,Meta-ExternalAgent,meta-externalagent,yes,,https://developers.facebook.com/docs/sharing/webmasters/web-crawlers/,active
 meta-externalfetcher,Meta-ExternalFetcher,Meta,user-fetch,Meta-ExternalFetcher,meta-externalfetcher,no,,https://developers.facebook.com/docs/sharing/webmasters/web-crawlers/,active
 meta-webindexer,Meta-WebIndexer,Meta,search,Meta-WebIndexer,meta-webindexer,yes,,https://developers.facebook.com/docs/sharing/webmasters/web-crawlers/,active
+minimaxagent,MiniMaxAgent,MiniMax,agent,MiniMaxAgent,MiniMaxAgent,unknown,,,active
 mistralai-index,MistralAI-Index,Mistral AI,search,MistralAI-Index,MistralAI-Index,yes,https://mistral.ai/mistralai-index-ips.json,https://docs.mistral.ai/robots,active
 mistralai-training,MistralAI-Training,Mistral AI,training,MistralAI-Training,MistralAI-Training,yes,,https://docs.mistral.ai/robots,active
 mistralai-user,MistralAI-User,Mistral AI,user-fetch,MistralAI-User,MistralAI-User,yes,https://mistral.ai/mistralai-user-ips.json,https://docs.mistral.ai/robots,active
+moonshotbot,MoonshotBot,Moonshot AI,training,MoonshotBot,MoonshotBot,unknown,,,active
+mozilla-tabstack,Mozilla-Tabstack,Mozilla,data-provider,Mozilla-Tabstack,Mozilla-Tabstack,yes,,,active
+mycentralaiscraperbot,MyCentralAIScraperBot,Unknown,training,MyCentralAIScraperBot,MyCentralAIScraperBot,unknown,,,active
+nagetbot,NagetBot,Naget Inc,training,NagetBot,NagetBot,unknown,,,active
+nbot,nbot,NBot,search,,nbot,unknown,,,active
+netestate-imprint-crawler,netEstate Imprint Crawler,netEstate,training,netEstate Imprint Crawler,netEstate Imprint Crawler,unknown,,,active
+newsai,newsai,Unknown,training,newsai,newsai,unknown,,,active
+notebooklm,NotebookLM,Google,user-fetch,NotebookLM,NotebookLM,unknown,,,active
+novaact,NovaAct,Amazon,agent,NovaAct,NovaAct,unknown,,,active
+oai-adsbot,OAI-AdsBot,OpenAI,unknown,OAI-AdsBot,OAI-AdsBot,unknown,https://openai.com/adsbot.json,https://platform.openai.com/docs/bots,active
 oai-searchbot,OAI-SearchBot,OpenAI,search,OAI-SearchBot,OAI-SearchBot,yes,https://openai.com/searchbot.json,https://platform.openai.com/docs/bots,active
 omgili,omgili,Webz.io,data-provider,omgili,omgili,yes,,,active
 pangubot,PanguBot,Huawei,training,PanguBot,PanguBot,unknown,,,active
+panscient,Panscient,Panscient,training,Panscient,Panscient,yes,,https://panscient.com/faq.htm,active
+payhawk-invoice-fetching-agent,Payhawk Invoice Fetching Agent,Payhawk,agent,Payhawk Invoice Fetching Agent,Payhawk Invoice Fetching Agent,unknown,,,active
 perplexity-user,Perplexity-User,Perplexity,user-fetch,Perplexity-User,Perplexity-User,no,https://www.perplexity.ai/perplexity-user.json,https://docs.perplexity.ai/guides/bots,active
 perplexitybot,PerplexityBot,Perplexity,search,PerplexityBot,PerplexityBot,yes,https://www.perplexity.ai/perplexitybot.json,https://docs.perplexity.ai/guides/bots,active
 petalbot,PetalBot,Huawei,search,PetalBot,PetalBot,yes,,,active
+phindbot,PhindBot,Phind,user-fetch,PhindBot,PhindBot,unknown,,,active
+poggio-citations,Poggio-Citations,Poggio,user-fetch,Poggio-Citations,Poggio-Citations,unknown,,,active
+poseidon-research-crawler,Poseidon Research Crawler,Poseidon Research,unknown,Poseidon Research Crawler,Poseidon Research Crawler,unknown,,,active
+qodercli,qodercli,Qoder,agent,qodercli,qodercli,unknown,,,active
+qualifiedbot,QualifiedBot,Qualified,user-fetch,QualifiedBot,QualifiedBot,unknown,,,active
+querit-searchbot,Querit-SearchBot,Querit,data-provider,Querit-SearchBot,Querit-SearchBot,unknown,,,active
+queritbot,QueritBot,Querit,data-provider,QueritBot,QueritBot,unknown,,,active
+quillbot,QuillBot,QuillBot,unknown,QuillBot,QuillBot,unknown,,,active
+qwenbot,QwenBot,Alibaba,training,QwenBot,QwenBot,unknown,,,active
+reflectionbot,Reflectionbot,Reflection,unknown,Reflectionbot,Reflectionbot,unknown,,,active
+sbintuitionsbot,SBIntuitionsBot,SB Intuitions,training,SBIntuitionsBot,SBIntuitionsBot,yes,,https://www.sbintuitions.co.jp/en/bot/,active
+scrybot,ScryBot,Scry,agent,ScryBot,ScryBot,unknown,,,active
+semrushbot-ocob,SemrushBot-OCOB,Semrush,unknown,SemrushBot-OCOB,SemrushBot-OCOB,yes,,https://www.semrush.com/bot/,active
+semrushbot-swa,SemrushBot-SWA,Semrush,user-fetch,SemrushBot-SWA,SemrushBot-SWA,yes,,https://www.semrush.com/bot/,active
+shap-user,Shap-User,Parallel,user-fetch,Shap-User,Shap-User,unknown,,,active
+shapbot,ShapBot,Parallel,data-provider,ShapBot,ShapBot,yes,,https://docs.parallel.ai/features/crawler,active
+sidetrade-indexer-bot,Sidetrade indexer bot,Sidetrade,training,Sidetrade indexer bot,Sidetrade indexer bot,unknown,,,active
+tavilybot,TavilyBot,Tavily,data-provider,TavilyBot,TavilyBot,unknown,,,active
+terracotta,TerraCotta,Ceramic AI,data-provider,TerraCotta,TerraCotta,yes,,,active
+thinkbot,Thinkbot,Thinkbot,unknown,Thinkbot,Thinkbot,no,,,active
 tiktokspider,TikTokSpider,ByteDance,training,TikTokSpider,TikTokSpider,unknown,,,active
 timpibot,Timpibot,Timpi,data-provider,Timpibot,Timpibot,unknown,,,active
+tongyibot,TongyiBot,Alibaba,user-fetch,TongyiBot,TongyiBot,unknown,,,active
+twinagent,TwinAgent,Twin,agent,TwinAgent,TwinAgent,unknown,,,active
+velenpublicwebcrawler,VelenPublicWebCrawler,Velen,training,VelenPublicWebCrawler,VelenPublicWebCrawler,yes,,https://velen.io,active
+wardbot,WARDBot,WEBSPARK,training,WARDBot,WARDBot,unknown,,,active
 webzio-extended,Webzio-Extended,Webz.io,training,,Webzio-Extended,unknown,,,active
+wpbot,wpbot,QuantumCloud,user-fetch,wpbot,wpbot,unknown,,,active
+wrtnbot,WRTNBot,Unknown,unknown,WRTNBot,WRTNBot,unknown,,,active
+xai-grok,xAI-Grok,xAI,training,xAI-Grok,xAI-Grok,unknown,,,active
+yandexadditionalbot,YandexAdditionalBot,Yandex,training,YandexAdditionalBot,YandexAdditionalBot,yes,,https://yandex.ru/support/webmaster/en/search-appearance/fast.html?lang=en,active
+yibot,YiBot,01.ai,training,YiBot,YiBot,unknown,,,active
+yiyanbot,YiyanBot,Baidu,user-fetch,YiyanBot,YiyanBot,unknown,,,active
 youbot,YouBot,You.com,search,YouBot,YouBot,yes,,https://about.you.com/youbot/,active
+zanistabot,ZanistaBot,Unknown,search,ZanistaBot,ZanistaBot,unknown,,,active

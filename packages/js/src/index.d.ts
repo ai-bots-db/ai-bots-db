@@ -59,6 +59,14 @@ export declare function nginx(bots: readonly Bot[], purposes?: BlockList): strin
 export declare function apache(bots: readonly Bot[], purposes?: BlockList): string;
 export declare function caddy(bots: readonly Bot[], purposes?: BlockList): string;
 export declare function cloudflare(bots: readonly Bot[], purposes?: BlockList): string;
+export declare function haproxy(bots: readonly Bot[], purposes?: BlockList): string;
+export declare function lighttpd(bots: readonly Bot[], purposes?: BlockList): string;
+export declare function iis(bots: readonly Bot[], purposes?: BlockList): string;
+export declare function varnish(bots: readonly Bot[], purposes?: BlockList): string;
+export declare const GENERATORS: Readonly<
+  Record<'robots' | 'nginx' | 'apache' | 'caddy' | 'cloudflare' | 'haproxy' | 'lighttpd' | 'iis' | 'varnish',
+    (bots: readonly Bot[], purposes?: BlockList) => string>
+>;
 
 export declare function parseIP(ip: string): { version: 4 | 6; value: bigint } | null;
 export declare function parseCIDR(cidr: string): { version: 4 | 6; network: bigint; mask: bigint } | null;

@@ -1,8 +1,198 @@
 {
   "version": "0.1.0",
   "updatedAt": "2026-12-02",
-  "count": 44,
+  "count": 175,
   "bots": [
+    {
+      "id": "addsearchbot",
+      "name": "AddSearchBot",
+      "operator": {
+        "name": "Unknown",
+        "url": null
+      },
+      "purpose": "search",
+      "description": "Indexes web content for AI-powered search and answers. Operator not publicly documented.",
+      "userAgent": {
+        "pattern": "AddSearchBot",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "AddSearchBot",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://knownagents.com/agents/addsearchbot",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "agentdatabot",
+      "name": "AgentDataBot",
+      "operator": {
+        "name": "Unknown",
+        "url": null
+      },
+      "purpose": "data-provider",
+      "description": "Collects web content and provides it to third parties, including for AI use. Operator not publicly documented.",
+      "userAgent": {
+        "pattern": "AgentDataBot",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "AgentDataBot",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://knownagents.com/agents/agentdatabot",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "agenttimes",
+      "name": "AgentTimes",
+      "operator": {
+        "name": "The Agent Times",
+        "url": "https://theagenttimes.com/about"
+      },
+      "purpose": "unknown",
+      "description": "Collects content from RSS feeds for an AI news service. Operated by The Agent Times.",
+      "userAgent": {
+        "pattern": "AgentTimes",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "AgentTimes",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "agi-agent",
+      "name": "AGI Agent",
+      "operator": {
+        "name": "AGI, Inc",
+        "url": null
+      },
+      "purpose": "agent",
+      "description": "AI agent that browses websites and performs tasks on behalf of users. Operated by AGI, Inc.",
+      "userAgent": {
+        "pattern": "AGI Agent",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "AGI Agent",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://knownagents.com/agents/agi-agent",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "ai2bot-deepresearcheval",
+      "name": "AI2Bot-DeepResearchEval",
+      "operator": {
+        "name": "Allen Institute for AI (Ai2)",
+        "url": "https://allenai.org"
+      },
+      "purpose": "user-fetch",
+      "description": "Fetches web pages on demand for users of an AI assistant. Operated by Allen Institute for AI (Ai2).",
+      "userAgent": {
+        "pattern": "AI2Bot-DeepResearchEval",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "AI2Bot-DeepResearchEval",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://knownagents.com/agents/ai2bot-deepresearcheval",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "ai2bot-dolma",
+      "name": "Ai2Bot-Dolma",
+      "operator": {
+        "name": "Allen Institute for AI (Ai2)",
+        "url": "https://allenai.org"
+      },
+      "purpose": "training",
+      "description": "Crawls web content that is collected for training AI models. Operated by Allen Institute for AI (Ai2).",
+      "userAgent": {
+        "pattern": "Ai2Bot-Dolma",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "Ai2Bot-Dolma",
+        "respects": "yes"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
     {
       "id": "ai2bot",
       "name": "AI2Bot",
@@ -33,6 +223,132 @@
       ],
       "status": "active",
       "notes": null,
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "aihitbot",
+      "name": "aiHitBot",
+      "operator": {
+        "name": "aiHit",
+        "url": "https://www.aihitdata.com/about"
+      },
+      "purpose": "training",
+      "description": "Crawls web content that is collected for training AI models. Operated by aiHit.",
+      "userAgent": {
+        "pattern": "aiHitBot",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "aiHitBot",
+        "respects": "yes"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "aiwebindex",
+      "name": "AIWebIndex",
+      "operator": {
+        "name": "Lyrenth",
+        "url": "https://lyrenth.com"
+      },
+      "purpose": "search",
+      "description": "Indexes web content for AI-powered search and answers. Operated by Lyrenth.",
+      "userAgent": {
+        "pattern": "AIWebIndex",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "AIWebIndex",
+        "respects": "yes"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": "https://lyrenth.com/crawler-policy",
+      "sources": [
+        "https://lyrenth.com/crawler-policy",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": null,
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "amazon-kendra",
+      "name": "amazon-kendra",
+      "operator": {
+        "name": "Amazon",
+        "url": "https://www.amazon.com"
+      },
+      "purpose": "search",
+      "description": "Indexes web content for AI-powered search and answers. Operated by Amazon.",
+      "userAgent": {
+        "pattern": "amazon-kendra",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "amazon-kendra",
+        "respects": "yes"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "amazon-qbusiness",
+      "name": "amazon-QBusiness",
+      "operator": {
+        "name": "Amazon",
+        "url": "https://www.amazon.com"
+      },
+      "purpose": "user-fetch",
+      "description": "Fetches web pages on demand for users of an AI assistant. Operated by Amazon.",
+      "userAgent": {
+        "pattern": "amazon-QBusiness",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "amazon-QBusiness",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://knownagents.com/agents/amazon-qbusiness",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
       "addedAt": "2026-12-02",
       "lastVerifiedAt": "2026-12-02"
     },
@@ -72,6 +388,164 @@
       "lastVerifiedAt": "2026-12-02"
     },
     {
+      "id": "amazonbuyforme",
+      "name": "AmazonBuyForMe",
+      "operator": {
+        "name": "Amazon",
+        "url": "https://www.amazon.com"
+      },
+      "purpose": "agent",
+      "description": "AI agent that browses websites and performs tasks on behalf of users. Operated by Amazon.",
+      "userAgent": {
+        "pattern": "AmazonBuyForMe",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "AmazonBuyForMe",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://knownagents.com/agents/amazonbuyforme",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "amzn-searchbot",
+      "name": "Amzn-SearchBot",
+      "operator": {
+        "name": "Amazon",
+        "url": "https://www.amazon.com"
+      },
+      "purpose": "search",
+      "description": "Indexes web content for AI-powered search and answers. Operated by Amazon.",
+      "userAgent": {
+        "pattern": "Amzn-SearchBot",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "Amzn-SearchBot",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://knownagents.com/agents/amzn-searchbot",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "amzn-user",
+      "name": "Amzn-User",
+      "operator": {
+        "name": "Amazon",
+        "url": "https://www.amazon.com"
+      },
+      "purpose": "user-fetch",
+      "description": "Fetches web pages on demand for users of an AI assistant. Operated by Amazon.",
+      "userAgent": {
+        "pattern": "Amzn-User",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "Amzn-User",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://knownagents.com/agents/amzn-user",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "andibot",
+      "name": "Andibot",
+      "operator": {
+        "name": "Andi",
+        "url": "https://andisearch.com"
+      },
+      "purpose": "search",
+      "description": "Indexes web content for AI-powered search and answers. Operated by Andi.",
+      "userAgent": {
+        "pattern": "Andibot",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "Andibot",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "anomura",
+      "name": "Anomura",
+      "operator": {
+        "name": "Direqt",
+        "url": "https://direqt.ai"
+      },
+      "purpose": "search",
+      "description": "Indexes web content for AI-powered search and answers. Operated by Direqt.",
+      "userAgent": {
+        "pattern": "Anomura",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "Anomura",
+        "respects": "yes"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
       "id": "anthropic-ai",
       "name": "anthropic-ai",
       "operator": {
@@ -99,6 +573,70 @@
       ],
       "status": "deprecated",
       "notes": null,
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "apifybot",
+      "name": "ApifyBot",
+      "operator": {
+        "name": "Apify",
+        "url": "https://apify.com"
+      },
+      "purpose": "data-provider",
+      "description": "Collects web content and provides it to third parties, including for AI use. Operated by Apify.",
+      "userAgent": {
+        "pattern": "ApifyBot",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "ApifyBot",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://knownagents.com/agents/apifybot",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "apifywebsitecontentcrawler",
+      "name": "ApifyWebsiteContentCrawler",
+      "operator": {
+        "name": "Apify",
+        "url": "https://apify.com"
+      },
+      "purpose": "data-provider",
+      "description": "Collects web content and provides it to third parties, including for AI use. Operated by Apify.",
+      "userAgent": {
+        "pattern": "ApifyWebsiteContentCrawler",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "ApifyWebsiteContentCrawler",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://knownagents.com/agents/apifywebsitecontentcrawler",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
       "addedAt": "2026-12-02",
       "lastVerifiedAt": "2026-12-02"
     },
@@ -166,6 +704,326 @@
       "lastVerifiedAt": "2026-12-02"
     },
     {
+      "id": "aranet-searchbot",
+      "name": "Aranet-SearchBot",
+      "operator": {
+        "name": "Unknown",
+        "url": null
+      },
+      "purpose": "unknown",
+      "description": "AI-related bot whose purpose is not publicly documented. Operator not publicly documented.",
+      "userAgent": {
+        "pattern": "Aranet-SearchBot",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "Aranet-SearchBot",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://knownagents.com/agents/aranet-searchbot",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "atlassian-bot",
+      "name": "atlassian-bot",
+      "operator": {
+        "name": "Atlassian",
+        "url": "https://www.atlassian.com"
+      },
+      "purpose": "search",
+      "description": "Indexes web content for AI-powered search and answers. Operated by Atlassian.",
+      "userAgent": {
+        "pattern": "atlassian-bot",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "atlassian-bot",
+        "respects": "yes"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": "https://support.atlassian.com/organization-administration/docs/connect-custom-website-to-rovo/#Editing-your-robots.txt",
+      "sources": [
+        "https://support.atlassian.com/organization-administration/docs/connect-custom-website-to-rovo/#Editing-your-robots.txt",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": null,
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "awario",
+      "name": "Awario",
+      "operator": {
+        "name": "Awario",
+        "url": null
+      },
+      "purpose": "training",
+      "description": "Crawls web content that is collected for training AI models. Operated by Awario.",
+      "userAgent": {
+        "pattern": "Awario",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "Awario",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://knownagents.com/agents/awario",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "azureai-searchbot",
+      "name": "AzureAI-SearchBot",
+      "operator": {
+        "name": "Microsoft",
+        "url": "https://www.microsoft.com"
+      },
+      "purpose": "search",
+      "description": "Indexes web content for AI-powered search and answers. Operated by Microsoft.",
+      "userAgent": {
+        "pattern": "AzureAI-SearchBot",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "AzureAI-SearchBot",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://knownagents.com/agents/azureai-searchbot",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "bedrockbot",
+      "name": "bedrockbot",
+      "operator": {
+        "name": "Amazon",
+        "url": "https://www.amazon.com"
+      },
+      "purpose": "data-provider",
+      "description": "Collects web content and provides it to third parties, including for AI use. Operated by Amazon.",
+      "userAgent": {
+        "pattern": "bedrockbot",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "bedrockbot",
+        "respects": "yes"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": "https://docs.aws.amazon.com/bedrock/latest/userguide/webcrawl-data-source-connector.html#configuration-webcrawl-connector",
+      "sources": [
+        "https://docs.aws.amazon.com/bedrock/latest/userguide/webcrawl-data-source-connector.html#configuration-webcrawl-connector",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": null,
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "bigsur-ai",
+      "name": "bigsur.ai",
+      "operator": {
+        "name": "Big Sur AI",
+        "url": null
+      },
+      "purpose": "user-fetch",
+      "description": "Fetches web pages on demand for users of an AI assistant. Operated by Big Sur AI.",
+      "userAgent": {
+        "pattern": "bigsur.ai",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "bigsur.ai",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://knownagents.com/agents/bigsur-ai",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "bixelbot",
+      "name": "BixelBot",
+      "operator": {
+        "name": "Unknown",
+        "url": null
+      },
+      "purpose": "data-provider",
+      "description": "Collects web content and provides it to third parties, including for AI use. Operator not publicly documented.",
+      "userAgent": {
+        "pattern": "BixelBot",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "BixelBot",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://knownagents.com/agents/bixelbot",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "bravebot",
+      "name": "Bravebot",
+      "operator": {
+        "name": "Brave",
+        "url": "https://brave.com"
+      },
+      "purpose": "data-provider",
+      "description": "Crawls the web for the Brave Search index, which is also offered to AI companies through the Brave Search API.",
+      "userAgent": {
+        "pattern": "Bravebot",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "Bravebot",
+        "respects": "yes"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": "https://safe.search.brave.com/help/brave-search-crawler",
+      "sources": [
+        "https://safe.search.brave.com/help/brave-search-crawler",
+        "https://knownagents.com/agents/bravebot",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": null,
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "brightbot",
+      "name": "Brightbot",
+      "operator": {
+        "name": "Bright Data",
+        "url": "https://brightdata.com"
+      },
+      "purpose": "data-provider",
+      "description": "Collects web content and provides it to third parties, including for AI use. Operated by Bright Data.",
+      "userAgent": {
+        "pattern": "Brightbot",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "Brightbot",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://knownagents.com/agents/brightbot",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "buddybot",
+      "name": "BuddyBot",
+      "operator": {
+        "name": "BuddyBotLearning",
+        "url": "https://www.buddybotlearning.com"
+      },
+      "purpose": "unknown",
+      "description": "AI-related bot whose purpose is not publicly documented. Operated by BuddyBotLearning.",
+      "userAgent": {
+        "pattern": "BuddyBot",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "BuddyBot",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
       "id": "bytespider",
       "name": "Bytespider",
       "operator": {
@@ -199,6 +1057,38 @@
       "lastVerifiedAt": "2026-12-02"
     },
     {
+      "id": "cartai-agentic-commerce",
+      "name": "CartAI Agentic Commerce",
+      "operator": {
+        "name": "CartAI",
+        "url": null
+      },
+      "purpose": "agent",
+      "description": "AI agent that browses websites and performs tasks on behalf of users. Operated by CartAI.",
+      "userAgent": {
+        "pattern": "CartAI Agentic Commerce",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "CartAI Agentic Commerce",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://knownagents.com/agents/cartai-agentic-commerce",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
       "id": "ccbot",
       "name": "CCBot",
       "operator": {
@@ -228,6 +1118,70 @@
       ],
       "status": "active",
       "notes": null,
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "channel3bot",
+      "name": "Channel3Bot",
+      "operator": {
+        "name": "Unknown",
+        "url": null
+      },
+      "purpose": "search",
+      "description": "Indexes web content for AI-powered search and answers. Operator not publicly documented.",
+      "userAgent": {
+        "pattern": "Channel3Bot",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "Channel3Bot",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://knownagents.com/agents/channel3bot",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "chatglm-spider",
+      "name": "ChatGLM-Spider",
+      "operator": {
+        "name": "Unknown",
+        "url": null
+      },
+      "purpose": "training",
+      "description": "Crawls web content that is collected for training AI models. Operator not publicly documented.",
+      "userAgent": {
+        "pattern": "ChatGLM-Spider",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "ChatGLM-Spider",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://knownagents.com/agents/chatglm-spider",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
       "addedAt": "2026-12-02",
       "lastVerifiedAt": "2026-12-02"
     },
@@ -286,6 +1240,70 @@
       ],
       "status": "active",
       "notes": "User-initiated; OpenAI states robots.txt rules may not apply to these requests.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "claude-agent",
+      "name": "Claude-Agent",
+      "operator": {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com"
+      },
+      "purpose": "agent",
+      "description": "AI agent that browses websites and performs tasks on behalf of users. Operated by Anthropic.",
+      "userAgent": {
+        "pattern": "Claude-Agent",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "Claude-Agent",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://knownagents.com/agents/claude-agent",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "claude-code",
+      "name": "Claude-Code",
+      "operator": {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com"
+      },
+      "purpose": "agent",
+      "description": "AI agent that browses websites and performs tasks on behalf of users. Operated by Anthropic.",
+      "userAgent": {
+        "pattern": "Claude-Code",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "Claude-Code",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://knownagents.com/agents/claude-code",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
       "addedAt": "2026-12-02",
       "lastVerifiedAt": "2026-12-02"
     },
@@ -416,6 +1434,101 @@
       "lastVerifiedAt": "2026-12-02"
     },
     {
+      "id": "cledarabot",
+      "name": "CledaraBot",
+      "operator": {
+        "name": "Cledara",
+        "url": null
+      },
+      "purpose": "agent",
+      "description": "AI agent that browses websites and performs tasks on behalf of users. Operated by Cledara.",
+      "userAgent": {
+        "pattern": "CledaraBot",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "CledaraBot",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://knownagents.com/agents/cledarabot",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "cloudflare-autorag",
+      "name": "Cloudflare-AutoRAG",
+      "operator": {
+        "name": "Cloudflare",
+        "url": "https://developers.cloudflare.com/autorag"
+      },
+      "purpose": "search",
+      "description": "Indexes web content for AI-powered search and answers. Operated by Cloudflare.",
+      "userAgent": {
+        "pattern": "Cloudflare-AutoRAG",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "Cloudflare-AutoRAG",
+        "respects": "yes"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "cloudflarebrowserrenderingcrawler",
+      "name": "CloudflareBrowserRenderingCrawler",
+      "operator": {
+        "name": "Cloudflare",
+        "url": "https://www.cloudflare.com"
+      },
+      "purpose": "data-provider",
+      "description": "Collects web content and provides it to third parties, including for AI use. Operated by Cloudflare.",
+      "userAgent": {
+        "pattern": "CloudflareBrowserRenderingCrawler",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "CloudflareBrowserRenderingCrawler",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://knownagents.com/agents/cloudflarebrowserrenderingcrawler",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
       "id": "cohere-ai",
       "name": "cohere-ai",
       "operator": {
@@ -478,6 +1591,133 @@
       "lastVerifiedAt": "2026-12-02"
     },
     {
+      "id": "cotoyogi",
+      "name": "Cotoyogi",
+      "operator": {
+        "name": "ROIS",
+        "url": "https://ds.rois.ac.jp/en_center8/en_crawler"
+      },
+      "purpose": "training",
+      "description": "Crawls web content that is collected for training AI models. Operated by ROIS.",
+      "userAgent": {
+        "pattern": "Cotoyogi",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "Cotoyogi",
+        "respects": "yes"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "cragcrawler",
+      "name": "CragCrawler",
+      "operator": {
+        "name": "CragSoftware",
+        "url": null
+      },
+      "purpose": "data-provider",
+      "description": "Collects web content and provides it to third parties, including for AI use. Operated by CragSoftware.",
+      "userAgent": {
+        "pattern": "CragCrawler",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "CragCrawler",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://knownagents.com/agents/cragcrawler",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "crawlspace",
+      "name": "Crawlspace",
+      "operator": {
+        "name": "Crawlspace",
+        "url": "https://crawlspace.dev"
+      },
+      "purpose": "data-provider",
+      "description": "Collects web content and provides it to third parties, including for AI use. Operated by Crawlspace.",
+      "userAgent": {
+        "pattern": "Crawlspace",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "Crawlspace",
+        "respects": "yes"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://knownagents.com/agents/crawlspace",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "datenbank-crawler",
+      "name": "Datenbank Crawler",
+      "operator": {
+        "name": "Datenbank",
+        "url": null
+      },
+      "purpose": "training",
+      "description": "Crawls web content that is collected for training AI models. Operated by Datenbank.",
+      "userAgent": {
+        "pattern": "Datenbank Crawler",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "Datenbank Crawler",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://knownagents.com/agents/datenbank-crawler",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
       "id": "deepseekbot",
       "name": "DeepSeekBot",
       "operator": {
@@ -505,6 +1745,38 @@
       ],
       "status": "active",
       "notes": null,
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "diffbot-user",
+      "name": "Diffbot-User",
+      "operator": {
+        "name": "Diffbot",
+        "url": "https://www.diffbot.com"
+      },
+      "purpose": "user-fetch",
+      "description": "Fetches web pages on demand for users of an AI assistant. Operated by Diffbot.",
+      "userAgent": {
+        "pattern": "Diffbot-User",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "Diffbot-User",
+        "respects": "yes"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://knownagents.com/agents/diffbot-user",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
       "addedAt": "2026-12-02",
       "lastVerifiedAt": "2026-12-02"
     },
@@ -602,6 +1874,259 @@
       "lastVerifiedAt": "2026-12-02"
     },
     {
+      "id": "echoboxbot",
+      "name": "EchoboxBot",
+      "operator": {
+        "name": "Echobox",
+        "url": "https://echobox.com"
+      },
+      "purpose": "data-provider",
+      "description": "Collects web content to support AI-powered publishing products. Operated by Echobox.",
+      "userAgent": {
+        "pattern": "EchoboxBot",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "EchoboxBot",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "elevenlabsbot",
+      "name": "ElevenlabsBot",
+      "operator": {
+        "name": "ElevenLabs",
+        "url": "https://elevenlabs.io"
+      },
+      "purpose": "user-fetch",
+      "description": "Fetches web pages on demand for users of an AI assistant. Operated by ElevenLabs.",
+      "userAgent": {
+        "pattern": "ElevenlabsBot",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "ElevenlabsBot",
+        "respects": "yes"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://knownagents.com/agents/elevenlabsbot",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "elevenlabscrawler",
+      "name": "ElevenlabsCrawler",
+      "operator": {
+        "name": "ElevenLabs",
+        "url": "https://elevenlabs.io"
+      },
+      "purpose": "training",
+      "description": "Crawls web content that is collected for training AI models. Operated by ElevenLabs.",
+      "userAgent": {
+        "pattern": "ElevenlabsCrawler",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "ElevenlabsCrawler",
+        "respects": "yes"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://knownagents.com/agents/elevenlabscrawler",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "erniebot",
+      "name": "ERNIEBot",
+      "operator": {
+        "name": "Baidu",
+        "url": "https://www.baidu.com"
+      },
+      "purpose": "training",
+      "description": "Crawls web content that is collected for training AI models. Operated by Baidu.",
+      "userAgent": {
+        "pattern": "ERNIEBot",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "ERNIEBot",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "exabot",
+      "name": "ExaBot",
+      "operator": {
+        "name": "Unknown",
+        "url": null
+      },
+      "purpose": "data-provider",
+      "description": "Collects web content and provides it to third parties, including for AI use. Operator not publicly documented.",
+      "userAgent": {
+        "pattern": "ExaBot",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "ExaBot",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://knownagents.com/agents/exabot",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Listed as an AI data provider by community sources. The name \"Exabot\" was also used by the Exalead search engine, so matches may include that crawler.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "exasearchbot",
+      "name": "ExaSearchBot",
+      "operator": {
+        "name": "Exa",
+        "url": "https://exa.ai"
+      },
+      "purpose": "search",
+      "description": "Indexes web content for AI-powered search and answers. Operated by Exa.",
+      "userAgent": {
+        "pattern": "ExaSearchBot",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "ExaSearchBot",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://knownagents.com/agents/exasearchbot",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "exauser",
+      "name": "ExaUser",
+      "operator": {
+        "name": "Exa",
+        "url": "https://exa.ai"
+      },
+      "purpose": "user-fetch",
+      "description": "Fetches web pages on demand for users of an AI assistant. Operated by Exa.",
+      "userAgent": {
+        "pattern": "ExaUser",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "ExaUser",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://knownagents.com/agents/exauser",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "factset-spyderbot",
+      "name": "Factset_spyderbot",
+      "operator": {
+        "name": "Factset",
+        "url": "https://www.factset.com/ai"
+      },
+      "purpose": "training",
+      "description": "Crawls web content that is collected for training AI models. Operated by Factset.",
+      "userAgent": {
+        "pattern": "Factset_spyderbot",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "Factset_spyderbot",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
       "id": "firecrawlagent",
       "name": "FirecrawlAgent",
       "operator": {
@@ -625,6 +2150,133 @@
       },
       "docsUrl": null,
       "sources": [
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": null,
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "friendlycrawler",
+      "name": "FriendlyCrawler",
+      "operator": {
+        "name": "Unknown",
+        "url": null
+      },
+      "purpose": "training",
+      "description": "Crawls web content that is collected for training AI models. Operator not publicly documented.",
+      "userAgent": {
+        "pattern": "FriendlyCrawler",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "FriendlyCrawler",
+        "respects": "yes"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "geisthaus-pagefetcher",
+      "name": "GeistHaus-PageFetcher",
+      "operator": {
+        "name": "GeistHaus",
+        "url": null
+      },
+      "purpose": "user-fetch",
+      "description": "Fetches web pages on demand for users of an AI assistant. Operated by GeistHaus.",
+      "userAgent": {
+        "pattern": "GeistHaus-PageFetcher",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "GeistHaus-PageFetcher",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://knownagents.com/agents/geisthaus-pagefetcher",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "gemini-deep-research",
+      "name": "Gemini-Deep-Research",
+      "operator": {
+        "name": "Google",
+        "url": "https://www.google.com"
+      },
+      "purpose": "user-fetch",
+      "description": "Fetches web pages on demand for users of an AI assistant. Operated by Google.",
+      "userAgent": {
+        "pattern": "Gemini-Deep-Research",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "Gemini-Deep-Research",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://knownagents.com/agents/gemini-deep-research",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "generalretrievalbot",
+      "name": "GeneralRetrievalBot",
+      "operator": {
+        "name": "AxionOrbital Space Inc.",
+        "url": null
+      },
+      "purpose": "search",
+      "description": "Indexes web content for AI-powered search and answers. Operated by AxionOrbital Space Inc..",
+      "userAgent": {
+        "pattern": "GeneralRetrievalBot",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "GeneralRetrievalBot",
+        "respects": "yes"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": "https://generalretrieval.com/bot",
+      "sources": [
+        "https://generalretrieval.com/bot",
         "https://github.com/ai-robots-txt/ai.robots.txt"
       ],
       "status": "active",
@@ -727,6 +2379,296 @@
       "lastVerifiedAt": "2026-12-02"
     },
     {
+      "id": "google-firebase",
+      "name": "Google-Firebase",
+      "operator": {
+        "name": "Google",
+        "url": "https://www.google.com"
+      },
+      "purpose": "user-fetch",
+      "description": "Fetches web pages on demand for users of an AI assistant. Operated by Google.",
+      "userAgent": {
+        "pattern": "Google-Firebase",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "Google-Firebase",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "google-gemini-cli",
+      "name": "Google-Gemini-CLI",
+      "operator": {
+        "name": "Google",
+        "url": "https://www.google.com"
+      },
+      "purpose": "agent",
+      "description": "AI agent that browses websites and performs tasks on behalf of users. Operated by Google.",
+      "userAgent": {
+        "pattern": "Google-Gemini-CLI",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "Google-Gemini-CLI",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://knownagents.com/agents/google-gemini-cli",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "google-gemininotebook",
+      "name": "Google-GeminiNotebook",
+      "operator": {
+        "name": "Google",
+        "url": "https://www.google.com"
+      },
+      "purpose": "user-fetch",
+      "description": "Fetches web pages on demand for users of an AI assistant. Operated by Google.",
+      "userAgent": {
+        "pattern": "Google-GeminiNotebook",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "Google-GeminiNotebook",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://knownagents.com/agents/google-gemininotebook",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "google-notebooklm",
+      "name": "Google-NotebookLM",
+      "operator": {
+        "name": "Google",
+        "url": "https://www.google.com"
+      },
+      "purpose": "user-fetch",
+      "description": "Fetches web pages on demand for users of an AI assistant. Operated by Google.",
+      "userAgent": {
+        "pattern": "Google-NotebookLM",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "Google-NotebookLM",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://knownagents.com/agents/google-notebooklm",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "googleagent-mariner",
+      "name": "GoogleAgent-Mariner",
+      "operator": {
+        "name": "Google",
+        "url": "https://www.google.com"
+      },
+      "purpose": "agent",
+      "description": "AI agent that browses websites and performs tasks on behalf of users. Operated by Google.",
+      "userAgent": {
+        "pattern": "GoogleAgent-Mariner",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "GoogleAgent-Mariner",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://knownagents.com/agents/googleagent-mariner",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "googleagent-urlcontext",
+      "name": "GoogleAgent-URLContext",
+      "operator": {
+        "name": "Google",
+        "url": "https://www.google.com"
+      },
+      "purpose": "user-fetch",
+      "description": "Fetches web pages on demand for users of an AI assistant. Operated by Google.",
+      "userAgent": {
+        "pattern": "GoogleAgent-URLContext",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "GoogleAgent-URLContext",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://knownagents.com/agents/googleagent-urlcontext",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "googleother-image",
+      "name": "GoogleOther-Image",
+      "operator": {
+        "name": "Google",
+        "url": "https://www.google.com"
+      },
+      "purpose": "unknown",
+      "description": "Generic Google crawler used by product teams for research and development crawls of images.",
+      "userAgent": {
+        "pattern": "GoogleOther-Image",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "GoogleOther-Image",
+        "respects": "yes"
+      },
+      "verification": {
+        "ipRangesUrl": "https://developers.google.com/static/crawling/ipranges/common-crawlers.json",
+        "reverseDns": [
+          "googlebot.com"
+        ],
+        "webBotAuth": false
+      },
+      "docsUrl": "https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers",
+      "sources": [
+        "https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers"
+      ],
+      "status": "active",
+      "notes": null,
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "googleother-video",
+      "name": "GoogleOther-Video",
+      "operator": {
+        "name": "Google",
+        "url": "https://www.google.com"
+      },
+      "purpose": "unknown",
+      "description": "Generic Google crawler used by product teams for research and development crawls of videos.",
+      "userAgent": {
+        "pattern": "GoogleOther-Video",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "GoogleOther-Video",
+        "respects": "yes"
+      },
+      "verification": {
+        "ipRangesUrl": "https://developers.google.com/static/crawling/ipranges/common-crawlers.json",
+        "reverseDns": [
+          "googlebot.com"
+        ],
+        "webBotAuth": false
+      },
+      "docsUrl": "https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers",
+      "sources": [
+        "https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers"
+      ],
+      "status": "active",
+      "notes": null,
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "googleother",
+      "name": "GoogleOther",
+      "operator": {
+        "name": "Google",
+        "url": "https://www.google.com"
+      },
+      "purpose": "unknown",
+      "description": "Generic Google crawler used by product teams for research and development crawls.",
+      "userAgent": {
+        "pattern": "GoogleOther",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "GoogleOther",
+        "respects": "yes"
+      },
+      "verification": {
+        "ipRangesUrl": "https://developers.google.com/static/crawling/ipranges/common-crawlers.json",
+        "reverseDns": [
+          "googlebot.com"
+        ],
+        "webBotAuth": false
+      },
+      "docsUrl": "https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers",
+      "sources": [
+        "https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers"
+      ],
+      "status": "active",
+      "notes": null,
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
       "id": "gptbot",
       "name": "GPTBot",
       "operator": {
@@ -760,6 +2702,321 @@
       "lastVerifiedAt": "2026-12-02"
     },
     {
+      "id": "grokappandroid",
+      "name": "GrokAppAndroid",
+      "operator": {
+        "name": "xAI",
+        "url": "https://x.ai"
+      },
+      "purpose": "search",
+      "description": "Indexes web content for AI-powered search and answers. Operated by xAI.",
+      "userAgent": {
+        "pattern": "GrokAppAndroid",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "GrokAppAndroid",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "grokbot",
+      "name": "GrokBot",
+      "operator": {
+        "name": "xAI",
+        "url": "https://x.ai"
+      },
+      "purpose": "search",
+      "description": "Indexes web content for AI-powered search and answers. Operated by xAI.",
+      "userAgent": {
+        "pattern": "GrokBot",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "GrokBot",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "haiku-searchbot",
+      "name": "Haiku-SearchBot",
+      "operator": {
+        "name": "Unknown",
+        "url": null
+      },
+      "purpose": "user-fetch",
+      "description": "Fetches web pages on demand for users of an AI assistant. Operator not publicly documented.",
+      "userAgent": {
+        "pattern": "Haiku-SearchBot",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "Haiku-SearchBot",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://knownagents.com/agents/haiku-searchbot",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "harkbot",
+      "name": "HarkBot",
+      "operator": {
+        "name": "Unknown",
+        "url": null
+      },
+      "purpose": "agent",
+      "description": "AI agent that browses websites and performs tasks on behalf of users. Operator not publicly documented.",
+      "userAgent": {
+        "pattern": "HarkBot",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "HarkBot",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://knownagents.com/agents/harkbot",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "hatchfeed",
+      "name": "HatchFeed",
+      "operator": {
+        "name": "Meta",
+        "url": "https://agent.meta.ai"
+      },
+      "purpose": "user-fetch",
+      "description": "Fetches web pages on demand for users of an AI assistant. Operated by Meta.",
+      "userAgent": {
+        "pattern": "HatchFeed",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "HatchFeed",
+        "respects": "no"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Reported not to respect robots.txt. Details come from community sources.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "henkbot",
+      "name": "HenkBot",
+      "operator": {
+        "name": "Unknown",
+        "url": null
+      },
+      "purpose": "data-provider",
+      "description": "Collects web content and provides it to third parties, including for AI use. Operator not publicly documented.",
+      "userAgent": {
+        "pattern": "HenkBot",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "HenkBot",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://knownagents.com/agents/henkbot",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "hunyuan",
+      "name": "Hunyuan",
+      "operator": {
+        "name": "Tencent",
+        "url": "https://hunyuan.tencent.com"
+      },
+      "purpose": "training",
+      "description": "Crawls web content that is collected for training AI models. Operated by Tencent.",
+      "userAgent": {
+        "pattern": "Hunyuan",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "Hunyuan",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "iaskbot",
+      "name": "iAskBot",
+      "operator": {
+        "name": "iAsk",
+        "url": "https://iask.ai"
+      },
+      "purpose": "search",
+      "description": "Crawls websites to answer user questions in the iAsk AI search engine. Operated by iAsk.",
+      "userAgent": {
+        "pattern": "iAskBot",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "iAskBot",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://knownagents.com/agents/iaskbot",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "iaskspider",
+      "name": "iaskspider",
+      "operator": {
+        "name": "iAsk",
+        "url": "https://iask.ai"
+      },
+      "purpose": "search",
+      "description": "Crawls websites to answer user questions in the iAsk AI search engine. Operated by iAsk.",
+      "userAgent": {
+        "pattern": "iaskspider",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "iaskspider",
+        "respects": "no"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://knownagents.com/agents/iaskspider",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "icc-crawler",
+      "name": "ICC-Crawler",
+      "operator": {
+        "name": "NICT",
+        "url": "https://nict.go.jp"
+      },
+      "purpose": "training",
+      "description": "Crawls web content that is collected for training AI models. Operated by NICT.",
+      "userAgent": {
+        "pattern": "ICC-Crawler",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "ICC-Crawler",
+        "respects": "yes"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
       "id": "imagesiftbot",
       "name": "ImagesiftBot",
       "operator": {
@@ -787,6 +3044,227 @@
       ],
       "status": "active",
       "notes": null,
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "imagespider",
+      "name": "imageSpider",
+      "operator": {
+        "name": "Unknown",
+        "url": null
+      },
+      "purpose": "training",
+      "description": "Crawls web content that is collected for training AI models. Operator not publicly documented.",
+      "userAgent": {
+        "pattern": "imageSpider",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "imageSpider",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://knownagents.com/agents/imagespider",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "img2dataset",
+      "name": "img2dataset",
+      "operator": {
+        "name": "img2dataset",
+        "url": "https://github.com/rom1504/img2dataset"
+      },
+      "purpose": "training",
+      "description": "Crawls web content that is collected for training AI models. Operated by img2dataset.",
+      "userAgent": {
+        "pattern": "img2dataset",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "img2dataset",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "isscyberriskcrawler",
+      "name": "ISSCyberRiskCrawler",
+      "operator": {
+        "name": "ISS-Corporate",
+        "url": "https://iss-cyber.com"
+      },
+      "purpose": "training",
+      "description": "Crawls web content that is collected for training AI models. Operated by ISS-Corporate.",
+      "userAgent": {
+        "pattern": "ISSCyberRiskCrawler",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "ISSCyberRiskCrawler",
+        "respects": "no"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "kagi-fetcher",
+      "name": "kagi-fetcher",
+      "operator": {
+        "name": "Kagi",
+        "url": "https://kagi.com"
+      },
+      "purpose": "user-fetch",
+      "description": "Fetches web pages on demand for users of an AI assistant. Operated by Kagi.",
+      "userAgent": {
+        "pattern": "kagi-fetcher",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "kagi-fetcher",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://knownagents.com/agents/kagi-fetcher",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "kangaroo-bot",
+      "name": "Kangaroo Bot",
+      "operator": {
+        "name": "Unknown",
+        "url": null
+      },
+      "purpose": "training",
+      "description": "Crawls web content that is collected for training AI models. Operator not publicly documented.",
+      "userAgent": {
+        "pattern": "Kangaroo Bot",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "Kangaroo Bot",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://knownagents.com/agents/kangaroo-bot",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "keenablebot",
+      "name": "KeenableBot",
+      "operator": {
+        "name": "Keenable",
+        "url": "https://keenable.ai"
+      },
+      "purpose": "search",
+      "description": "Indexes web content for AI-powered search and answers. Operated by Keenable.",
+      "userAgent": {
+        "pattern": "KeenableBot",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "KeenableBot",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "kimi-agent",
+      "name": "Kimi-Agent",
+      "operator": {
+        "name": "Moonshot AI",
+        "url": "https://www.moonshot.ai"
+      },
+      "purpose": "agent",
+      "description": "AI agent that browses websites and performs tasks on behalf of users. Operated by Moonshot AI.",
+      "userAgent": {
+        "pattern": "Kimi-Agent",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "Kimi-Agent",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://knownagents.com/agents/kimi-agent",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
       "addedAt": "2026-12-02",
       "lastVerifiedAt": "2026-12-02"
     },
@@ -880,6 +3358,294 @@
       ],
       "status": "active",
       "notes": null,
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "klaviyoaibot",
+      "name": "KlaviyoAIBot",
+      "operator": {
+        "name": "Klaviyo",
+        "url": "https://www.klaviyo.com"
+      },
+      "purpose": "user-fetch",
+      "description": "Fetches web pages on demand for users of an AI assistant. Operated by Klaviyo.",
+      "userAgent": {
+        "pattern": "KlaviyoAIBot",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "KlaviyoAIBot",
+        "respects": "yes"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": "https://help.klaviyo.com/hc/en-us/articles/40496146232219",
+      "sources": [
+        "https://help.klaviyo.com/hc/en-us/articles/40496146232219",
+        "https://knownagents.com/agents/klaviyoaibot",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": null,
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "kunatocrawler",
+      "name": "KunatoCrawler",
+      "operator": {
+        "name": "Unknown",
+        "url": null
+      },
+      "purpose": "unknown",
+      "description": "AI-related bot whose purpose is not publicly documented. Operator not publicly documented.",
+      "userAgent": {
+        "pattern": "KunatoCrawler",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "KunatoCrawler",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://knownagents.com/agents/kunatocrawler",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "laion-huggingface-processor",
+      "name": "laion-huggingface-processor",
+      "operator": {
+        "name": "Unknown",
+        "url": null
+      },
+      "purpose": "training",
+      "description": "Crawls web content that is collected for training AI models. Operator not publicly documented.",
+      "userAgent": {
+        "pattern": "laion-huggingface-processor",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "laion-huggingface-processor",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://knownagents.com/agents/laion-huggingface-processor",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "laiondownloader",
+      "name": "LAIONDownloader",
+      "operator": {
+        "name": "LAION",
+        "url": "https://laion.ai"
+      },
+      "purpose": "training",
+      "description": "Crawls web content that is collected for training AI models. Operated by LAION.",
+      "userAgent": {
+        "pattern": "LAIONDownloader",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "LAIONDownloader",
+        "respects": "no"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": "https://laion.ai/faq/",
+      "sources": [
+        "https://laion.ai/faq/",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": null,
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "liner-user",
+      "name": "Liner-User",
+      "operator": {
+        "name": "Liner",
+        "url": "https://getliner.com"
+      },
+      "purpose": "user-fetch",
+      "description": "Fetches web pages on demand for users of an AI assistant. Operated by Liner.",
+      "userAgent": {
+        "pattern": "Liner-User",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "Liner-User",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://knownagents.com/agents/liner-user",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "linerbot",
+      "name": "LinerBot",
+      "operator": {
+        "name": "Liner",
+        "url": "https://getliner.com"
+      },
+      "purpose": "user-fetch",
+      "description": "Fetches web pages on demand for users of an AI assistant. Operated by Liner.",
+      "userAgent": {
+        "pattern": "LinerBot",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "LinerBot",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://knownagents.com/agents/linerbot",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "linguee-bot",
+      "name": "Linguee Bot",
+      "operator": {
+        "name": "Linguee",
+        "url": "https://www.linguee.com"
+      },
+      "purpose": "training",
+      "description": "Crawls web content that is collected for training AI models. Operated by Linguee.",
+      "userAgent": {
+        "pattern": "Linguee Bot",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "Linguee Bot",
+        "respects": "no"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "linkupbot",
+      "name": "LinkupBot",
+      "operator": {
+        "name": "Linkup",
+        "url": "https://www.linkup.so"
+      },
+      "purpose": "search",
+      "description": "Indexes web content for AI-powered search and answers. Operated by Linkup.",
+      "userAgent": {
+        "pattern": "LinkupBot",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "LinkupBot",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://knownagents.com/agents/linkupbot",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "manus-user",
+      "name": "Manus-User",
+      "operator": {
+        "name": "Manus",
+        "url": "https://manus.im"
+      },
+      "purpose": "agent",
+      "description": "AI agent that browses websites and performs tasks on behalf of users. Operated by Manus.",
+      "userAgent": {
+        "pattern": "Manus-User",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "Manus-User",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://knownagents.com/agents/manus-user",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
       "addedAt": "2026-12-02",
       "lastVerifiedAt": "2026-12-02"
     },
@@ -983,6 +3749,38 @@
       "lastVerifiedAt": "2026-12-02"
     },
     {
+      "id": "minimaxagent",
+      "name": "MiniMaxAgent",
+      "operator": {
+        "name": "MiniMax",
+        "url": "https://www.minimax.io"
+      },
+      "purpose": "agent",
+      "description": "AI agent that browses websites and performs tasks on behalf of users. Operated by MiniMax.",
+      "userAgent": {
+        "pattern": "MiniMaxAgent",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "MiniMaxAgent",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://knownagents.com/agents/minimax-agent",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
       "id": "mistralai-index",
       "name": "MistralAI-Index",
       "operator": {
@@ -1075,6 +3873,317 @@
       "docsUrl": "https://docs.mistral.ai/robots",
       "sources": [
         "https://docs.mistral.ai/robots"
+      ],
+      "status": "active",
+      "notes": null,
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "moonshotbot",
+      "name": "MoonshotBot",
+      "operator": {
+        "name": "Moonshot AI",
+        "url": "https://www.moonshot.ai"
+      },
+      "purpose": "training",
+      "description": "Crawls web content that is collected for training AI models. Operated by Moonshot AI.",
+      "userAgent": {
+        "pattern": "MoonshotBot",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "MoonshotBot",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "mozilla-tabstack",
+      "name": "Mozilla-Tabstack",
+      "operator": {
+        "name": "Mozilla",
+        "url": "https://www.mozilla.org"
+      },
+      "purpose": "data-provider",
+      "description": "Collects web content and provides it to third parties, including for AI use. Operated by Mozilla.",
+      "userAgent": {
+        "pattern": "Mozilla-Tabstack",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "Mozilla-Tabstack",
+        "respects": "yes"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://knownagents.com/agents/mozilla-tabstack",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "mycentralaiscraperbot",
+      "name": "MyCentralAIScraperBot",
+      "operator": {
+        "name": "Unknown",
+        "url": null
+      },
+      "purpose": "training",
+      "description": "Crawls web content that is collected for training AI models. Operator not publicly documented.",
+      "userAgent": {
+        "pattern": "MyCentralAIScraperBot",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "MyCentralAIScraperBot",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "nagetbot",
+      "name": "NagetBot",
+      "operator": {
+        "name": "Naget Inc",
+        "url": null
+      },
+      "purpose": "training",
+      "description": "Crawls web content that is collected for training AI models. Operated by Naget Inc.",
+      "userAgent": {
+        "pattern": "NagetBot",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "NagetBot",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "nbot",
+      "name": "nbot",
+      "operator": {
+        "name": "NBot",
+        "url": "https://nbot.ai"
+      },
+      "purpose": "search",
+      "description": "Indexes web content for AI-powered search and answers. Operated by NBot.",
+      "userAgent": null,
+      "robotsTxt": {
+        "token": "nbot",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "User-agent matching is disabled because \"nbot\" also appears inside unrelated bot names. Details come from community sources.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "netestate-imprint-crawler",
+      "name": "netEstate Imprint Crawler",
+      "operator": {
+        "name": "netEstate",
+        "url": null
+      },
+      "purpose": "training",
+      "description": "Crawls web content that is collected for training AI models. Operated by netEstate.",
+      "userAgent": {
+        "pattern": "netEstate Imprint Crawler",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "netEstate Imprint Crawler",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://knownagents.com/agents/netestate-imprint-crawler",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "newsai",
+      "name": "newsai",
+      "operator": {
+        "name": "Unknown",
+        "url": null
+      },
+      "purpose": "training",
+      "description": "Crawls web content that is collected for training AI models. Operator not publicly documented.",
+      "userAgent": {
+        "pattern": "newsai",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "newsai",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "notebooklm",
+      "name": "NotebookLM",
+      "operator": {
+        "name": "Google",
+        "url": "https://www.google.com"
+      },
+      "purpose": "user-fetch",
+      "description": "Fetches web pages on demand for users of an AI assistant. Operated by Google.",
+      "userAgent": {
+        "pattern": "NotebookLM",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "NotebookLM",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://knownagents.com/agents/google-notebooklm",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "novaact",
+      "name": "NovaAct",
+      "operator": {
+        "name": "Amazon",
+        "url": "https://www.amazon.com"
+      },
+      "purpose": "agent",
+      "description": "AI agent that browses websites and performs tasks on behalf of users. Operated by Amazon.",
+      "userAgent": {
+        "pattern": "NovaAct",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "NovaAct",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://knownagents.com/agents/novaact",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "oai-adsbot",
+      "name": "OAI-AdsBot",
+      "operator": {
+        "name": "OpenAI",
+        "url": "https://openai.com"
+      },
+      "purpose": "unknown",
+      "description": "Visits pages to validate and target ads shown in ChatGPT. Operated by OpenAI.",
+      "userAgent": {
+        "pattern": "OAI-AdsBot",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "OAI-AdsBot",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": "https://openai.com/adsbot.json",
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": "https://platform.openai.com/docs/bots",
+      "sources": [
+        "https://platform.openai.com/docs/bots"
       ],
       "status": "active",
       "notes": null,
@@ -1177,6 +4286,70 @@
       "lastVerifiedAt": "2026-12-02"
     },
     {
+      "id": "panscient",
+      "name": "Panscient",
+      "operator": {
+        "name": "Panscient",
+        "url": "https://panscient.com"
+      },
+      "purpose": "training",
+      "description": "Crawls web content that is collected for training AI models. Operated by Panscient.",
+      "userAgent": {
+        "pattern": "Panscient",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "Panscient",
+        "respects": "yes"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": "https://panscient.com/faq.htm",
+      "sources": [
+        "https://panscient.com/faq.htm",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": null,
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "payhawk-invoice-fetching-agent",
+      "name": "Payhawk Invoice Fetching Agent",
+      "operator": {
+        "name": "Payhawk",
+        "url": null
+      },
+      "purpose": "agent",
+      "description": "AI agent that browses websites and performs tasks on behalf of users. Operated by Payhawk.",
+      "userAgent": {
+        "pattern": "Payhawk Invoice Fetching Agent",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "Payhawk Invoice Fetching Agent",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://knownagents.com/agents/payhawk-invoice-fetching-agent",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
       "id": "perplexity-user",
       "name": "Perplexity-User",
       "operator": {
@@ -1274,6 +4447,640 @@
       "lastVerifiedAt": "2026-12-02"
     },
     {
+      "id": "phindbot",
+      "name": "PhindBot",
+      "operator": {
+        "name": "Phind",
+        "url": "https://www.phind.com"
+      },
+      "purpose": "user-fetch",
+      "description": "Fetches web pages on demand for users of an AI assistant. Operated by Phind.",
+      "userAgent": {
+        "pattern": "PhindBot",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "PhindBot",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://knownagents.com/agents/phindbot",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "poggio-citations",
+      "name": "Poggio-Citations",
+      "operator": {
+        "name": "Poggio",
+        "url": null
+      },
+      "purpose": "user-fetch",
+      "description": "Fetches web pages on demand for users of an AI assistant. Operated by Poggio.",
+      "userAgent": {
+        "pattern": "Poggio-Citations",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "Poggio-Citations",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://knownagents.com/agents/poggio-citations",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "poseidon-research-crawler",
+      "name": "Poseidon Research Crawler",
+      "operator": {
+        "name": "Poseidon Research",
+        "url": "https://www.poseidonresearch.com"
+      },
+      "purpose": "unknown",
+      "description": "Research crawler with an AI focus. Operated by Poseidon Research.",
+      "userAgent": {
+        "pattern": "Poseidon Research Crawler",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "Poseidon Research Crawler",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "qodercli",
+      "name": "qodercli",
+      "operator": {
+        "name": "Qoder",
+        "url": null
+      },
+      "purpose": "agent",
+      "description": "AI agent that browses websites and performs tasks on behalf of users. Operated by Qoder.",
+      "userAgent": {
+        "pattern": "qodercli",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "qodercli",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://knownagents.com/agents/qodercli",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "qualifiedbot",
+      "name": "QualifiedBot",
+      "operator": {
+        "name": "Qualified",
+        "url": "https://www.qualified.com"
+      },
+      "purpose": "user-fetch",
+      "description": "Fetches web pages on demand for users of an AI assistant. Operated by Qualified.",
+      "userAgent": {
+        "pattern": "QualifiedBot",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "QualifiedBot",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://knownagents.com/agents/qualifiedbot",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "querit-searchbot",
+      "name": "Querit-SearchBot",
+      "operator": {
+        "name": "Querit",
+        "url": null
+      },
+      "purpose": "data-provider",
+      "description": "Collects web content and provides it to third parties, including for AI use. Operated by Querit.",
+      "userAgent": {
+        "pattern": "Querit-SearchBot",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "Querit-SearchBot",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://knownagents.com/agents/querit-searchbot",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "queritbot",
+      "name": "QueritBot",
+      "operator": {
+        "name": "Querit",
+        "url": null
+      },
+      "purpose": "data-provider",
+      "description": "Collects web content and provides it to third parties, including for AI use. Operated by Querit.",
+      "userAgent": {
+        "pattern": "QueritBot",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "QueritBot",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://knownagents.com/agents/queritbot",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "quillbot",
+      "name": "QuillBot",
+      "operator": {
+        "name": "QuillBot",
+        "url": "https://quillbot.com"
+      },
+      "purpose": "unknown",
+      "description": "AI-related bot whose purpose is not publicly documented. Operated by QuillBot.",
+      "userAgent": {
+        "pattern": "QuillBot",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "QuillBot",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "qwenbot",
+      "name": "QwenBot",
+      "operator": {
+        "name": "Alibaba",
+        "url": "https://www.alibaba.com"
+      },
+      "purpose": "training",
+      "description": "Crawls web content that is collected for training AI models. Operated by Alibaba.",
+      "userAgent": {
+        "pattern": "QwenBot",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "QwenBot",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "reflectionbot",
+      "name": "Reflectionbot",
+      "operator": {
+        "name": "Reflection",
+        "url": "https://reflection.ai"
+      },
+      "purpose": "unknown",
+      "description": "AI-related bot whose purpose is not publicly documented. Operated by Reflection.",
+      "userAgent": {
+        "pattern": "Reflectionbot",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "Reflectionbot",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "sbintuitionsbot",
+      "name": "SBIntuitionsBot",
+      "operator": {
+        "name": "SB Intuitions",
+        "url": "https://www.sbintuitions.co.jp/en"
+      },
+      "purpose": "training",
+      "description": "Crawls web content used for AI development. Operated by SB Intuitions.",
+      "userAgent": {
+        "pattern": "SBIntuitionsBot",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "SBIntuitionsBot",
+        "respects": "yes"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": "https://www.sbintuitions.co.jp/en/bot/",
+      "sources": [
+        "https://www.sbintuitions.co.jp/en/bot/",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": null,
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "scrybot",
+      "name": "ScryBot",
+      "operator": {
+        "name": "Scry",
+        "url": "https://scry.io"
+      },
+      "purpose": "agent",
+      "description": "AI agent that browses websites and performs tasks on behalf of users. Operated by Scry.",
+      "userAgent": {
+        "pattern": "ScryBot",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "ScryBot",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "semrushbot-ocob",
+      "name": "SemrushBot-OCOB",
+      "operator": {
+        "name": "Semrush",
+        "url": "https://www.semrush.com"
+      },
+      "purpose": "unknown",
+      "description": "Crawls pages for the Semrush ContentShake AI writing tool. Operated by Semrush.",
+      "userAgent": {
+        "pattern": "SemrushBot-OCOB",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "SemrushBot-OCOB",
+        "respects": "yes"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": "https://www.semrush.com/bot/",
+      "sources": [
+        "https://www.semrush.com/bot/",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": null,
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "semrushbot-swa",
+      "name": "SemrushBot-SWA",
+      "operator": {
+        "name": "Semrush",
+        "url": "https://www.semrush.com"
+      },
+      "purpose": "user-fetch",
+      "description": "Checks pages for the Semrush SEO Writing Assistant. Operated by Semrush.",
+      "userAgent": {
+        "pattern": "SemrushBot-SWA",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "SemrushBot-SWA",
+        "respects": "yes"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": "https://www.semrush.com/bot/",
+      "sources": [
+        "https://www.semrush.com/bot/",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": null,
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "shap-user",
+      "name": "Shap-User",
+      "operator": {
+        "name": "Parallel",
+        "url": "https://parallel.ai"
+      },
+      "purpose": "user-fetch",
+      "description": "Fetches web pages on demand for users of an AI assistant. Operated by Parallel.",
+      "userAgent": {
+        "pattern": "Shap-User",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "Shap-User",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://knownagents.com/agents/shap-user",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "shapbot",
+      "name": "ShapBot",
+      "operator": {
+        "name": "Parallel",
+        "url": "https://parallel.ai"
+      },
+      "purpose": "data-provider",
+      "description": "Collects web content and provides it to third parties, including for AI use. Operated by Parallel.",
+      "userAgent": {
+        "pattern": "ShapBot",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "ShapBot",
+        "respects": "yes"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": "https://docs.parallel.ai/features/crawler",
+      "sources": [
+        "https://docs.parallel.ai/features/crawler",
+        "https://knownagents.com/agents/shapbot",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": null,
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "sidetrade-indexer-bot",
+      "name": "Sidetrade indexer bot",
+      "operator": {
+        "name": "Sidetrade",
+        "url": "https://www.sidetrade.com"
+      },
+      "purpose": "training",
+      "description": "Crawls web content that is collected for training AI models. Operated by Sidetrade.",
+      "userAgent": {
+        "pattern": "Sidetrade indexer bot",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "Sidetrade indexer bot",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "tavilybot",
+      "name": "TavilyBot",
+      "operator": {
+        "name": "Tavily",
+        "url": "https://tavily.com"
+      },
+      "purpose": "data-provider",
+      "description": "Collects web content and provides it to third parties, including for AI use. Operated by Tavily.",
+      "userAgent": {
+        "pattern": "TavilyBot",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "TavilyBot",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://knownagents.com/agents/tavilybot",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "terracotta",
+      "name": "TerraCotta",
+      "operator": {
+        "name": "Ceramic AI",
+        "url": "https://ceramic.ai"
+      },
+      "purpose": "data-provider",
+      "description": "Collects web content and provides it to third parties, including for AI use. Operated by Ceramic AI.",
+      "userAgent": {
+        "pattern": "TerraCotta",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "TerraCotta",
+        "respects": "yes"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://knownagents.com/agents/terracotta",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "thinkbot",
+      "name": "Thinkbot",
+      "operator": {
+        "name": "Thinkbot",
+        "url": "https://www.thinkbot.agency"
+      },
+      "purpose": "unknown",
+      "description": "AI-related bot whose purpose is not publicly documented. Operated by Thinkbot.",
+      "userAgent": {
+        "pattern": "Thinkbot",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "Thinkbot",
+        "respects": "no"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
       "id": "tiktokspider",
       "name": "TikTokSpider",
       "operator": {
@@ -1336,6 +5143,134 @@
       "lastVerifiedAt": "2026-12-02"
     },
     {
+      "id": "tongyibot",
+      "name": "TongyiBot",
+      "operator": {
+        "name": "Alibaba",
+        "url": "https://www.alibaba.com"
+      },
+      "purpose": "user-fetch",
+      "description": "Fetches web pages on demand for users of an AI assistant. Operated by Alibaba.",
+      "userAgent": {
+        "pattern": "TongyiBot",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "TongyiBot",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://knownagents.com/agents/tongyibot",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "twinagent",
+      "name": "TwinAgent",
+      "operator": {
+        "name": "Twin",
+        "url": null
+      },
+      "purpose": "agent",
+      "description": "AI agent that browses websites and performs tasks on behalf of users. Operated by Twin.",
+      "userAgent": {
+        "pattern": "TwinAgent",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "TwinAgent",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://knownagents.com/agents/twinagent",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "velenpublicwebcrawler",
+      "name": "VelenPublicWebCrawler",
+      "operator": {
+        "name": "Velen",
+        "url": "https://velen.io"
+      },
+      "purpose": "training",
+      "description": "Crawls web content that is collected for training AI models. Operated by Velen.",
+      "userAgent": {
+        "pattern": "VelenPublicWebCrawler",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "VelenPublicWebCrawler",
+        "respects": "yes"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": "https://velen.io",
+      "sources": [
+        "https://velen.io",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": null,
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "wardbot",
+      "name": "WARDBot",
+      "operator": {
+        "name": "WEBSPARK",
+        "url": null
+      },
+      "purpose": "training",
+      "description": "Crawls web content that is collected for training AI models. Operated by WEBSPARK.",
+      "userAgent": {
+        "pattern": "WARDBot",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "WARDBot",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://knownagents.com/agents/wardbot",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
       "id": "webzio-extended",
       "name": "Webzio-Extended",
       "operator": {
@@ -1360,6 +5295,195 @@
       ],
       "status": "active",
       "notes": null,
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "wpbot",
+      "name": "wpbot",
+      "operator": {
+        "name": "QuantumCloud",
+        "url": "https://www.quantumcloud.com"
+      },
+      "purpose": "user-fetch",
+      "description": "Fetches site content for an AI chat and lead-generation plugin. Operated by QuantumCloud.",
+      "userAgent": {
+        "pattern": "wpbot",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "wpbot",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "wrtnbot",
+      "name": "WRTNBot",
+      "operator": {
+        "name": "Unknown",
+        "url": null
+      },
+      "purpose": "unknown",
+      "description": "AI-related bot whose purpose is not publicly documented. Operator not publicly documented.",
+      "userAgent": {
+        "pattern": "WRTNBot",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "WRTNBot",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://knownagents.com/agents/wrtnbot",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "xai-grok",
+      "name": "xAI-Grok",
+      "operator": {
+        "name": "xAI",
+        "url": "https://x.ai"
+      },
+      "purpose": "training",
+      "description": "Crawls web content that is collected for training AI models. Operated by xAI.",
+      "userAgent": {
+        "pattern": "xAI-Grok",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "xAI-Grok",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "yandexadditionalbot",
+      "name": "YandexAdditionalBot",
+      "operator": {
+        "name": "Yandex",
+        "url": "https://yandex.ru"
+      },
+      "purpose": "training",
+      "description": "Crawls web content that is collected for training AI models. Operated by Yandex.",
+      "userAgent": {
+        "pattern": "YandexAdditionalBot",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "YandexAdditionalBot",
+        "respects": "yes"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": "https://yandex.ru/support/webmaster/en/search-appearance/fast.html?lang=en",
+      "sources": [
+        "https://yandex.ru/support/webmaster/en/search-appearance/fast.html?lang=en",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": null,
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "yibot",
+      "name": "YiBot",
+      "operator": {
+        "name": "01.ai",
+        "url": "https://01.ai"
+      },
+      "purpose": "training",
+      "description": "Crawls web content that is collected for training AI models. Operated by 01.ai.",
+      "userAgent": {
+        "pattern": "YiBot",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "YiBot",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "yiyanbot",
+      "name": "YiyanBot",
+      "operator": {
+        "name": "Baidu",
+        "url": "https://www.baidu.com"
+      },
+      "purpose": "user-fetch",
+      "description": "Fetches web pages on demand for users of an AI assistant. Operated by Baidu.",
+      "userAgent": {
+        "pattern": "YiyanBot",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "YiyanBot",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://knownagents.com/agents/yiyanbot",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
       "addedAt": "2026-12-02",
       "lastVerifiedAt": "2026-12-02"
     },
@@ -1391,6 +5515,38 @@
       ],
       "status": "active",
       "notes": null,
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": "2026-12-02"
+    },
+    {
+      "id": "zanistabot",
+      "name": "ZanistaBot",
+      "operator": {
+        "name": "Unknown",
+        "url": null
+      },
+      "purpose": "search",
+      "description": "Indexes web content for AI-powered search and answers. Operator not publicly documented.",
+      "userAgent": {
+        "pattern": "ZanistaBot",
+        "examples": []
+      },
+      "robotsTxt": {
+        "token": "ZanistaBot",
+        "respects": "unknown"
+      },
+      "verification": {
+        "ipRangesUrl": null,
+        "reverseDns": [],
+        "webBotAuth": false
+      },
+      "docsUrl": null,
+      "sources": [
+        "https://knownagents.com/agents/zanistabot",
+        "https://github.com/ai-robots-txt/ai.robots.txt"
+      ],
+      "status": "active",
+      "notes": "Details come from community sources and are not yet confirmed by the operator.",
       "addedAt": "2026-12-02",
       "lastVerifiedAt": "2026-12-02"
     }

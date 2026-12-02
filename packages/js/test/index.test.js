@@ -2,7 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import {
   bots, ipRanges, getBot, matchUserAgent, isAIBot, verifyIP, findBotsByIP, check, filterBots,
-  parseIP, parseCIDR, ipInCIDR, robotsTxt, nginx, apache, caddy, cloudflare,
+  parseIP, parseCIDR, ipInCIDR, robotsTxt, nginx, apache, caddy, cloudflare, haproxy, lighttpd, iis, varnish,
 } from '../src/index.js';
 
 const firstIP = (cidr) => cidr.split('/')[0];
@@ -101,4 +101,46 @@ test('generators include the right bots', () => {
   assert.match(apache(bots), /RewriteCond %\{HTTP_USER_AGENT\} \(.*GPTBot.*\) \[NC\]/);
   assert.match(caddy(bots), /header_regexp User-Agent "\(\?i\)\(.*GPTBot/);
   assert.match(cloudflare(bots), /lower\(http\.user_agent\) contains "gptbot"/);
+  assert.match(haproxy(bots), /acl ai_bot hdr_sub\(user-agent\) -i GPTBot/);
+  assert.match(haproxy(bots), /http-request deny deny_status 403 if ai_bot/);
+  assert.match(lighttpd(bots), /\$HTTP\["useragent"\] =~ "\(\?i\)\(.*GPTBot/);
+  assert.match(iis(bots), /<add input="\{HTTP_USER_AGENT\}" pattern="\(.*GPTBot/);
+  assert.match(varnish(bots), /req\.http\.User-Agent ~ "\(\?i\)\(.*GPTBot/);
+});
+
+test('cloudflare output respects the 4096-character expression limit', () => {
+  const out = cloudflare(bots, ['all']);
+  const expressions = out.split('\n').filter((l) => l.startsWith('('));
+  assert.ok(expressions.length >= 1);
+  for (const e of expressions) assert.ok(e.length <= 4096, `expression is ${e.length} chars`);
+  const total = expressions.join(' ').match(/contains "/g).length;
+  assert.equal(total, new Set(bots.filter((b) => b.userAgent).map((b) => b.userAgent.pattern)).size);
+});
+
+test('iis output is well-formed XML-safe text', () => {
+  const out = iis(bots, ['all']);
+  assert.ok(out.startsWith('<?xml'));
+  assert.doesNotMatch(out.replace(/&(amp|lt|gt|quot);/g, ''), /&/);
+});
+
+test('generated regexes compile and match every pattern', () => {
+  // Extract the "(a|b|c)" group from the line holding the alternation, honoring escaped parens.
+  const extract = (out) => {
+    const line = out.split('\n').find((l) => l.includes('|'));
+    const i = line.indexOf('(?i)');
+    const start = line.indexOf('(', i === -1 ? line.indexOf(' (') : i + 4);
+    let depth = 0;
+    for (let j = start; j < line.length; j++) {
+      if (line[j] === '\\') { j++; continue; }
+      if (line[j] === '(') depth++;
+      if (line[j] === ')' && --depth === 0) return line.slice(start, j + 1);
+    }
+    return null;
+  };
+  for (const gen of [apache, caddy, lighttpd, varnish]) {
+    const group = extract(gen(bots, ['all']));
+    assert.ok(group, `${gen.name}: alternation not found`);
+    const re = new RegExp(group, 'i');
+    for (const b of bots.filter((x) => x.userAgent)) assert.match(`x ${b.userAgent.pattern} y`, re, `${gen.name}: ${b.name}`);
+  }
 });

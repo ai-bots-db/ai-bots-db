@@ -3,6 +3,6 @@
 # Blocked purposes: training, data-provider
 
 @ai_bots {
-    header_regexp User-Agent "(?i)(AI2Bot|Amazonbot|anthropic-ai|Bytespider|CCBot|ClaudeBot|cohere-training-data-crawler|DeepSeekBot|Diffbot|FirecrawlAgent|GPTBot|ImagesiftBot|KimiBot|Meta-ExternalAgent|MistralAI-Training|omgili|PanguBot|TikTokSpider|Timpibot)"
+    header_regexp User-Agent "(?i)(AgentDataBot|Ai2Bot-Dolma|AI2Bot|aiHitBot|Amazonbot|anthropic-ai|ApifyBot|ApifyWebsiteContentCrawler|Awario|bedrockbot|BixelBot|Bravebot|Brightbot|Bytespider|CCBot|ChatGLM-Spider|ClaudeBot|CloudflareBrowserRenderingCrawler|cohere-training-data-crawler|Cotoyogi|CragCrawler|Crawlspace|Datenbank\sCrawler|DeepSeekBot|Diffbot|EchoboxBot|ElevenlabsCrawler|ERNIEBot|ExaBot|Factset_spyderbot|FirecrawlAgent|FriendlyCrawler|GPTBot|HenkBot|Hunyuan|ICC-Crawler|ImagesiftBot|imageSpider|img2dataset|ISSCyberRiskCrawler|Kangaroo\sBot|KimiBot|laion-huggingface-processor|LAIONDownloader|Linguee\sBot|Meta-ExternalAgent|MistralAI-Training|MoonshotBot|Mozilla-Tabstack|MyCentralAIScraperBot|NagetBot|netEstate\sImprint\sCrawler|newsai|omgili|PanguBot|Panscient|Querit-SearchBot|QueritBot|QwenBot|SBIntuitionsBot|ShapBot|Sidetrade\sindexer\sbot|TavilyBot|TerraCotta|TikTokSpider|Timpibot|VelenPublicWebCrawler|WARDBot|xAI-Grok|YandexAdditionalBot|YiBot)"
 }
 respond @ai_bots 403

@@ -3,7 +3,7 @@
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { ROOT, formatJSON, loadBots, loadIPRanges, writeIfChanged } from './lib.mjs';
-import { GENERATORS } from '../packages/js/src/generate.js';
+import { GENERATORS, EXTENSIONS } from '../packages/js/src/generate.js';
 
 const check = process.argv.includes('--check');
 const changed = [];
@@ -46,10 +46,9 @@ write('dist/ip-ranges.csv', ipCsv.map((r) => r.map(csvCell).join(',')).join('\n'
 
 write('dist/user-agents.txt', [...new Set(bots.filter((b) => b.userAgent).map((b) => b.userAgent.pattern))].join('\n') + '\n');
 
-const EXT = { robots: 'txt', nginx: 'conf', apache: 'conf', caddy: 'caddy', cloudflare: 'txt' };
 for (const [format, gen] of Object.entries(GENERATORS)) {
-  write(`dist/${format}/block-training.${EXT[format]}`, gen(bots, ['training', 'data-provider']));
-  write(`dist/${format}/block-all.${EXT[format]}`, gen(bots, ['all']));
+  write(`dist/${format}/block-training.${EXTENSIONS[format]}`, gen(bots, ['training', 'data-provider']));
+  write(`dist/${format}/block-all.${EXTENSIONS[format]}`, gen(bots, ['all']));
 }
 
 // ---- packages: bundled data ----------------------------------------------------------------
@@ -60,6 +59,8 @@ write('packages/js/data/bots.js', `${banner}export default ${JSON.stringify(bots
 write('packages/js/data/ip-ranges.js', `${banner}export default ${JSON.stringify(ipRanges, null, 2)};\n`);
 write('packages/python/src/ai_bots_db/data/bots.json', formatJSON(bots));
 write('packages/python/src/ai_bots_db/data/ip-ranges.json', formatJSON(ipRanges));
+write('packages/go/data/bots.json', formatJSON(bots));
+write('packages/go/data/ip-ranges.json', formatJSON(ipRanges));
 
 // ---- README bot table ----------------------------------------------------------------------
 const yes = { yes: '✅', no: '❌', unknown: '❔' };

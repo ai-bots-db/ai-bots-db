@@ -5,7 +5,10 @@ import IP_RANGES from '../data/ip-ranges.js';
 import { createIPMatcher } from './ip.js';
 
 export { parseIP, parseCIDR, ipInCIDR, createIPMatcher } from './ip.js';
-export { PURPOSES, DEFAULT_BLOCK, selectBots, robotsTxt, nginx, apache, caddy, cloudflare } from './generate.js';
+export {
+  PURPOSES, DEFAULT_BLOCK, GENERATORS, selectBots,
+  robotsTxt, nginx, apache, caddy, cloudflare, haproxy, lighttpd, iis, varnish,
+} from './generate.js';
 
 /** All bots in the database. */
 export const bots = BOTS;
