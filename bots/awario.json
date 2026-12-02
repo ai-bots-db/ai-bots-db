@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema/bot.schema.json",
+  "id": "awario",
+  "name": "Awario",
+  "operator": {
+    "name": "Awario",
+    "url": null
+  },
+  "purpose": "training",
+  "description": "Crawls web content that is collected for training AI models. Operated by Awario.",
+  "userAgent": {
+    "pattern": "Awario",
+    "examples": []
+  },
+  "robotsTxt": {
+    "token": "Awario",
+    "respects": "unknown"
+  },
+  "verification": {
+    "ipRangesUrl": null,
+    "reverseDns": [],
+    "webBotAuth": false
+  },
+  "docsUrl": null,
+  "sources": [
+    "https://knownagents.com/agents/awario",
+    "https://github.com/ai-robots-txt/ai.robots.txt"
+  ],
+  "status": "active",
+  "notes": "Details come from community sources and are not yet confirmed by the operator.",
+  "addedAt": "2026-12-02",
+  "lastVerifiedAt": "2026-12-02"
+}

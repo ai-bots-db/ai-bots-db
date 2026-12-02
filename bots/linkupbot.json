@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema/bot.schema.json",
+  "id": "linkupbot",
+  "name": "LinkupBot",
+  "operator": {
+    "name": "Linkup",
+    "url": "https://www.linkup.so"
+  },
+  "purpose": "search",
+  "description": "Indexes web content for AI-powered search and answers. Operated by Linkup.",
+  "userAgent": {
+    "pattern": "LinkupBot",
+    "examples": []
+  },
+  "robotsTxt": {
+    "token": "LinkupBot",
+    "respects": "unknown"
+  },
+  "verification": {
+    "ipRangesUrl": null,
+    "reverseDns": [],
+    "webBotAuth": false
+  },
+  "docsUrl": null,
+  "sources": [
+    "https://knownagents.com/agents/linkupbot",
+    "https://github.com/ai-robots-txt/ai.robots.txt"
+  ],
+  "status": "active",
+  "notes": "Details come from community sources and are not yet confirmed by the operator.",
+  "addedAt": "2026-12-02",
+  "lastVerifiedAt": "2026-12-02"
+}

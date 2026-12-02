@@ -1,0 +1,32 @@
+{
+  "$schema": "../schema/bot.schema.json",
+  "id": "grokbot",
+  "name": "GrokBot",
+  "operator": {
+    "name": "xAI",
+    "url": "https://x.ai"
+  },
+  "purpose": "search",
+  "description": "Indexes web content for AI-powered search and answers. Operated by xAI.",
+  "userAgent": {
+    "pattern": "GrokBot",
+    "examples": []
+  },
+  "robotsTxt": {
+    "token": "GrokBot",
+    "respects": "unknown"
+  },
+  "verification": {
+    "ipRangesUrl": null,
+    "reverseDns": [],
+    "webBotAuth": false
+  },
+  "docsUrl": null,
+  "sources": [
+    "https://github.com/ai-robots-txt/ai.robots.txt"
+  ],
+  "status": "active",
+  "notes": "Details come from community sources and are not yet confirmed by the operator.",
+  "addedAt": "2026-12-02",
+  "lastVerifiedAt": "2026-12-02"
+}

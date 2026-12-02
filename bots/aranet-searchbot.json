@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema/bot.schema.json",
+  "id": "aranet-searchbot",
+  "name": "Aranet-SearchBot",
+  "operator": {
+    "name": "Unknown",
+    "url": null
+  },
+  "purpose": "unknown",
+  "description": "AI-related bot whose purpose is not publicly documented. Operator not publicly documented.",
+  "userAgent": {
+    "pattern": "Aranet-SearchBot",
+    "examples": []
+  },
+  "robotsTxt": {
+    "token": "Aranet-SearchBot",
+    "respects": "unknown"
+  },
+  "verification": {
+    "ipRangesUrl": null,
+    "reverseDns": [],
+    "webBotAuth": false
+  },
+  "docsUrl": null,
+  "sources": [
+    "https://knownagents.com/agents/aranet-searchbot",
+    "https://github.com/ai-robots-txt/ai.robots.txt"
+  ],
+  "status": "active",
+  "notes": "Details come from community sources and are not yet confirmed by the operator.",
+  "addedAt": "2026-12-02",
+  "lastVerifiedAt": "2026-12-02"
+}

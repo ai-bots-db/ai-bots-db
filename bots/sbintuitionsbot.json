@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema/bot.schema.json",
+  "id": "sbintuitionsbot",
+  "name": "SBIntuitionsBot",
+  "operator": {
+    "name": "SB Intuitions",
+    "url": "https://www.sbintuitions.co.jp/en"
+  },
+  "purpose": "training",
+  "description": "Crawls web content used for AI development. Operated by SB Intuitions.",
+  "userAgent": {
+    "pattern": "SBIntuitionsBot",
+    "examples": []
+  },
+  "robotsTxt": {
+    "token": "SBIntuitionsBot",
+    "respects": "yes"
+  },
+  "verification": {
+    "ipRangesUrl": null,
+    "reverseDns": [],
+    "webBotAuth": false
+  },
+  "docsUrl": "https://www.sbintuitions.co.jp/en/bot/",
+  "sources": [
+    "https://www.sbintuitions.co.jp/en/bot/",
+    "https://github.com/ai-robots-txt/ai.robots.txt"
+  ],
+  "status": "active",
+  "notes": null,
+  "addedAt": "2026-12-02",
+  "lastVerifiedAt": "2026-12-02"
+}

@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema/bot.schema.json",
+  "id": "iaskbot",
+  "name": "iAskBot",
+  "operator": {
+    "name": "iAsk",
+    "url": "https://iask.ai"
+  },
+  "purpose": "search",
+  "description": "Crawls websites to answer user questions in the iAsk AI search engine. Operated by iAsk.",
+  "userAgent": {
+    "pattern": "iAskBot",
+    "examples": []
+  },
+  "robotsTxt": {
+    "token": "iAskBot",
+    "respects": "unknown"
+  },
+  "verification": {
+    "ipRangesUrl": null,
+    "reverseDns": [],
+    "webBotAuth": false
+  },
+  "docsUrl": null,
+  "sources": [
+    "https://knownagents.com/agents/iaskbot",
+    "https://github.com/ai-robots-txt/ai.robots.txt"
+  ],
+  "status": "active",
+  "notes": "Details come from community sources and are not yet confirmed by the operator.",
+  "addedAt": "2026-12-02",
+  "lastVerifiedAt": "2026-12-02"
+}

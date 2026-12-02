@@ -1,0 +1,32 @@
+{
+  "$schema": "../schema/bot.schema.json",
+  "id": "sidetrade-indexer-bot",
+  "name": "Sidetrade indexer bot",
+  "operator": {
+    "name": "Sidetrade",
+    "url": "https://www.sidetrade.com"
+  },
+  "purpose": "training",
+  "description": "Crawls web content that is collected for training AI models. Operated by Sidetrade.",
+  "userAgent": {
+    "pattern": "Sidetrade indexer bot",
+    "examples": []
+  },
+  "robotsTxt": {
+    "token": "Sidetrade indexer bot",
+    "respects": "unknown"
+  },
+  "verification": {
+    "ipRangesUrl": null,
+    "reverseDns": [],
+    "webBotAuth": false
+  },
+  "docsUrl": null,
+  "sources": [
+    "https://github.com/ai-robots-txt/ai.robots.txt"
+  ],
+  "status": "active",
+  "notes": "Details come from community sources and are not yet confirmed by the operator.",
+  "addedAt": "2026-12-02",
+  "lastVerifiedAt": "2026-12-02"
+}

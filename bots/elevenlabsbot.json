@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema/bot.schema.json",
+  "id": "elevenlabsbot",
+  "name": "ElevenlabsBot",
+  "operator": {
+    "name": "ElevenLabs",
+    "url": "https://elevenlabs.io"
+  },
+  "purpose": "user-fetch",
+  "description": "Fetches web pages on demand for users of an AI assistant. Operated by ElevenLabs.",
+  "userAgent": {
+    "pattern": "ElevenlabsBot",
+    "examples": []
+  },
+  "robotsTxt": {
+    "token": "ElevenlabsBot",
+    "respects": "yes"
+  },
+  "verification": {
+    "ipRangesUrl": null,
+    "reverseDns": [],
+    "webBotAuth": false
+  },
+  "docsUrl": null,
+  "sources": [
+    "https://knownagents.com/agents/elevenlabsbot",
+    "https://github.com/ai-robots-txt/ai.robots.txt"
+  ],
+  "status": "active",
+  "notes": "Details come from community sources and are not yet confirmed by the operator.",
+  "addedAt": "2026-12-02",
+  "lastVerifiedAt": "2026-12-02"
+}

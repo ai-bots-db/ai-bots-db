@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema/bot.schema.json",
+  "id": "atlassian-bot",
+  "name": "atlassian-bot",
+  "operator": {
+    "name": "Atlassian",
+    "url": "https://www.atlassian.com"
+  },
+  "purpose": "search",
+  "description": "Indexes web content for AI-powered search and answers. Operated by Atlassian.",
+  "userAgent": {
+    "pattern": "atlassian-bot",
+    "examples": []
+  },
+  "robotsTxt": {
+    "token": "atlassian-bot",
+    "respects": "yes"
+  },
+  "verification": {
+    "ipRangesUrl": null,
+    "reverseDns": [],
+    "webBotAuth": false
+  },
+  "docsUrl": "https://support.atlassian.com/organization-administration/docs/connect-custom-website-to-rovo/#Editing-your-robots.txt",
+  "sources": [
+    "https://support.atlassian.com/organization-administration/docs/connect-custom-website-to-rovo/#Editing-your-robots.txt",
+    "https://github.com/ai-robots-txt/ai.robots.txt"
+  ],
+  "status": "active",
+  "notes": null,
+  "addedAt": "2026-12-02",
+  "lastVerifiedAt": "2026-12-02"
+}

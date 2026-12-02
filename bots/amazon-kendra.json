@@ -1,0 +1,32 @@
+{
+  "$schema": "../schema/bot.schema.json",
+  "id": "amazon-kendra",
+  "name": "amazon-kendra",
+  "operator": {
+    "name": "Amazon",
+    "url": "https://www.amazon.com"
+  },
+  "purpose": "search",
+  "description": "Indexes web content for AI-powered search and answers. Operated by Amazon.",
+  "userAgent": {
+    "pattern": "amazon-kendra",
+    "examples": []
+  },
+  "robotsTxt": {
+    "token": "amazon-kendra",
+    "respects": "yes"
+  },
+  "verification": {
+    "ipRangesUrl": null,
+    "reverseDns": [],
+    "webBotAuth": false
+  },
+  "docsUrl": null,
+  "sources": [
+    "https://github.com/ai-robots-txt/ai.robots.txt"
+  ],
+  "status": "active",
+  "notes": "Details come from community sources and are not yet confirmed by the operator.",
+  "addedAt": "2026-12-02",
+  "lastVerifiedAt": "2026-12-02"
+}

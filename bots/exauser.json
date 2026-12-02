@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema/bot.schema.json",
+  "id": "exauser",
+  "name": "ExaUser",
+  "operator": {
+    "name": "Exa",
+    "url": "https://exa.ai"
+  },
+  "purpose": "user-fetch",
+  "description": "Fetches web pages on demand for users of an AI assistant. Operated by Exa.",
+  "userAgent": {
+    "pattern": "ExaUser",
+    "examples": []
+  },
+  "robotsTxt": {
+    "token": "ExaUser",
+    "respects": "unknown"
+  },
+  "verification": {
+    "ipRangesUrl": null,
+    "reverseDns": [],
+    "webBotAuth": false
+  },
+  "docsUrl": null,
+  "sources": [
+    "https://knownagents.com/agents/exauser",
+    "https://github.com/ai-robots-txt/ai.robots.txt"
+  ],
+  "status": "active",
+  "notes": "Details come from community sources and are not yet confirmed by the operator.",
+  "addedAt": "2026-12-02",
+  "lastVerifiedAt": "2026-12-02"
+}

@@ -1,0 +1,32 @@
+{
+  "$schema": "../schema/bot.schema.json",
+  "id": "cotoyogi",
+  "name": "Cotoyogi",
+  "operator": {
+    "name": "ROIS",
+    "url": "https://ds.rois.ac.jp/en_center8/en_crawler"
+  },
+  "purpose": "training",
+  "description": "Crawls web content that is collected for training AI models. Operated by ROIS.",
+  "userAgent": {
+    "pattern": "Cotoyogi",
+    "examples": []
+  },
+  "robotsTxt": {
+    "token": "Cotoyogi",
+    "respects": "yes"
+  },
+  "verification": {
+    "ipRangesUrl": null,
+    "reverseDns": [],
+    "webBotAuth": false
+  },
+  "docsUrl": null,
+  "sources": [
+    "https://github.com/ai-robots-txt/ai.robots.txt"
+  ],
+  "status": "active",
+  "notes": "Details come from community sources and are not yet confirmed by the operator.",
+  "addedAt": "2026-12-02",
+  "lastVerifiedAt": "2026-12-02"
+}

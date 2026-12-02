@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema/bot.schema.json",
+  "id": "panscient",
+  "name": "Panscient",
+  "operator": {
+    "name": "Panscient",
+    "url": "https://panscient.com"
+  },
+  "purpose": "training",
+  "description": "Crawls web content that is collected for training AI models. Operated by Panscient.",
+  "userAgent": {
+    "pattern": "Panscient",
+    "examples": []
+  },
+  "robotsTxt": {
+    "token": "Panscient",
+    "respects": "yes"
+  },
+  "verification": {
+    "ipRangesUrl": null,
+    "reverseDns": [],
+    "webBotAuth": false
+  },
+  "docsUrl": "https://panscient.com/faq.htm",
+  "sources": [
+    "https://panscient.com/faq.htm",
+    "https://github.com/ai-robots-txt/ai.robots.txt"
+  ],
+  "status": "active",
+  "notes": null,
+  "addedAt": "2026-12-02",
+  "lastVerifiedAt": "2026-12-02"
+}

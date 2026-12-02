@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema/bot.schema.json",
+  "id": "azureai-searchbot",
+  "name": "AzureAI-SearchBot",
+  "operator": {
+    "name": "Microsoft",
+    "url": "https://www.microsoft.com"
+  },
+  "purpose": "search",
+  "description": "Indexes web content for AI-powered search and answers. Operated by Microsoft.",
+  "userAgent": {
+    "pattern": "AzureAI-SearchBot",
+    "examples": []
+  },
+  "robotsTxt": {
+    "token": "AzureAI-SearchBot",
+    "respects": "unknown"
+  },
+  "verification": {
+    "ipRangesUrl": null,
+    "reverseDns": [],
+    "webBotAuth": false
+  },
+  "docsUrl": null,
+  "sources": [
+    "https://knownagents.com/agents/azureai-searchbot",
+    "https://github.com/ai-robots-txt/ai.robots.txt"
+  ],
+  "status": "active",
+  "notes": "Details come from community sources and are not yet confirmed by the operator.",
+  "addedAt": "2026-12-02",
+  "lastVerifiedAt": "2026-12-02"
+}

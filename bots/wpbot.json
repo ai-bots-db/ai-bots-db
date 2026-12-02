@@ -1,0 +1,32 @@
+{
+  "$schema": "../schema/bot.schema.json",
+  "id": "wpbot",
+  "name": "wpbot",
+  "operator": {
+    "name": "QuantumCloud",
+    "url": "https://www.quantumcloud.com"
+  },
+  "purpose": "user-fetch",
+  "description": "Fetches site content for an AI chat and lead-generation plugin. Operated by QuantumCloud.",
+  "userAgent": {
+    "pattern": "wpbot",
+    "examples": []
+  },
+  "robotsTxt": {
+    "token": "wpbot",
+    "respects": "unknown"
+  },
+  "verification": {
+    "ipRangesUrl": null,
+    "reverseDns": [],
+    "webBotAuth": false
+  },
+  "docsUrl": null,
+  "sources": [
+    "https://github.com/ai-robots-txt/ai.robots.txt"
+  ],
+  "status": "active",
+  "notes": "Details come from community sources and are not yet confirmed by the operator.",
+  "addedAt": "2026-12-02",
+  "lastVerifiedAt": "2026-12-02"
+}

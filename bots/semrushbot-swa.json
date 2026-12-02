@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema/bot.schema.json",
+  "id": "semrushbot-swa",
+  "name": "SemrushBot-SWA",
+  "operator": {
+    "name": "Semrush",
+    "url": "https://www.semrush.com"
+  },
+  "purpose": "user-fetch",
+  "description": "Checks pages for the Semrush SEO Writing Assistant. Operated by Semrush.",
+  "userAgent": {
+    "pattern": "SemrushBot-SWA",
+    "examples": []
+  },
+  "robotsTxt": {
+    "token": "SemrushBot-SWA",
+    "respects": "yes"
+  },
+  "verification": {
+    "ipRangesUrl": null,
+    "reverseDns": [],
+    "webBotAuth": false
+  },
+  "docsUrl": "https://www.semrush.com/bot/",
+  "sources": [
+    "https://www.semrush.com/bot/",
+    "https://github.com/ai-robots-txt/ai.robots.txt"
+  ],
+  "status": "active",
+  "notes": null,
+  "addedAt": "2026-12-02",
+  "lastVerifiedAt": "2026-12-02"
+}

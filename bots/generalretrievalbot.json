@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema/bot.schema.json",
+  "id": "generalretrievalbot",
+  "name": "GeneralRetrievalBot",
+  "operator": {
+    "name": "AxionOrbital Space Inc.",
+    "url": null
+  },
+  "purpose": "search",
+  "description": "Indexes web content for AI-powered search and answers. Operated by AxionOrbital Space Inc..",
+  "userAgent": {
+    "pattern": "GeneralRetrievalBot",
+    "examples": []
+  },
+  "robotsTxt": {
+    "token": "GeneralRetrievalBot",
+    "respects": "yes"
+  },
+  "verification": {
+    "ipRangesUrl": null,
+    "reverseDns": [],
+    "webBotAuth": false
+  },
+  "docsUrl": "https://generalretrieval.com/bot",
+  "sources": [
+    "https://generalretrieval.com/bot",
+    "https://github.com/ai-robots-txt/ai.robots.txt"
+  ],
+  "status": "active",
+  "notes": null,
+  "addedAt": "2026-12-02",
+  "lastVerifiedAt": "2026-12-02"
+}

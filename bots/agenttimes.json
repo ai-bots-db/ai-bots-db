@@ -1,0 +1,32 @@
+{
+  "$schema": "../schema/bot.schema.json",
+  "id": "agenttimes",
+  "name": "AgentTimes",
+  "operator": {
+    "name": "The Agent Times",
+    "url": "https://theagenttimes.com/about"
+  },
+  "purpose": "unknown",
+  "description": "Collects content from RSS feeds for an AI news service. Operated by The Agent Times.",
+  "userAgent": {
+    "pattern": "AgentTimes",
+    "examples": []
+  },
+  "robotsTxt": {
+    "token": "AgentTimes",
+    "respects": "unknown"
+  },
+  "verification": {
+    "ipRangesUrl": null,
+    "reverseDns": [],
+    "webBotAuth": false
+  },
+  "docsUrl": null,
+  "sources": [
+    "https://github.com/ai-robots-txt/ai.robots.txt"
+  ],
+  "status": "active",
+  "notes": "Details come from community sources and are not yet confirmed by the operator.",
+  "addedAt": "2026-12-02",
+  "lastVerifiedAt": "2026-12-02"
+}

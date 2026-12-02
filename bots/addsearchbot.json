@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema/bot.schema.json",
+  "id": "addsearchbot",
+  "name": "AddSearchBot",
+  "operator": {
+    "name": "Unknown",
+    "url": null
+  },
+  "purpose": "search",
+  "description": "Indexes web content for AI-powered search and answers. Operator not publicly documented.",
+  "userAgent": {
+    "pattern": "AddSearchBot",
+    "examples": []
+  },
+  "robotsTxt": {
+    "token": "AddSearchBot",
+    "respects": "unknown"
+  },
+  "verification": {
+    "ipRangesUrl": null,
+    "reverseDns": [],
+    "webBotAuth": false
+  },
+  "docsUrl": null,
+  "sources": [
+    "https://knownagents.com/agents/addsearchbot",
+    "https://github.com/ai-robots-txt/ai.robots.txt"
+  ],
+  "status": "active",
+  "notes": "Details come from community sources and are not yet confirmed by the operator.",
+  "addedAt": "2026-12-02",
+  "lastVerifiedAt": "2026-12-02"
+}
