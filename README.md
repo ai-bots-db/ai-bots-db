@@ -47,7 +47,7 @@ AI Bots DB gives you:
 
 | Use it with | How |
 |---|---|
-| Any language or tool | [`dist/bots.json`](dist/bots.json), [`dist/bots.csv`](dist/bots.csv), [`dist/ip-ranges.json`](dist/ip-ranges.json) |
+| Any language or tool | [`bots.json`](dist/bots.json), [`bots.csv`](dist/bots.csv), [`ip-ranges.json`](dist/ip-ranges.json) |
 | JavaScript / TypeScript | `npm install ai-bots-db` |
 | Python | `pip install ai-bots-db` |
 | Go | `go get github.com/ai-bots-db/ai-bots-db/packages/go` |
@@ -60,14 +60,14 @@ Free files, ready to use in any language or tool. No package or sign-up needed.
 
 | File | What it contains |
 |---|---|
-| [`dist/robots.txt`](dist/robots.txt) | Ready-to-copy robots.txt that blocks every AI bot |
-| [`dist/bots.json`](dist/bots.json) | Every bot with full metadata ([schema](schema/bot.schema.json)) |
-| [`dist/bots.csv`](dist/bots.csv) | The same data as a spreadsheet |
-| [`dist/user-agents.txt`](dist/user-agents.txt) | One user-agent pattern per line |
-| [`dist/ip-ranges.json`](dist/ip-ranges.json) | Official IP ranges keyed by bot id |
-| [`dist/ip-ranges.csv`](dist/ip-ranges.csv) | One `cidr,bot_id,operator` row per range, for firewalls |
-| [`dist/robots/`](dist/robots) | robots.txt variants: block training only, or block all |
-| [`dist/nginx/`](dist/nginx) · [`apache/`](dist/apache) · [`caddy/`](dist/caddy) · [`cloudflare/`](dist/cloudflare) · [`haproxy/`](dist/haproxy) · [`lighttpd/`](dist/lighttpd) · [`iis/`](dist/iis) · [`varnish/`](dist/varnish) | Server and CDN configs |
+| [`robots.txt`](dist/robots.txt) | Ready-to-copy robots.txt that blocks every AI bot |
+| [`bots.json`](dist/bots.json) | Every bot with full metadata ([schema](schema/bot.schema.json)) |
+| [`bots.csv`](dist/bots.csv) | The same data as a spreadsheet |
+| [`user-agents.txt`](dist/user-agents.txt) | One user-agent pattern per line |
+| [`ip-ranges.json`](dist/ip-ranges.json) | Official IP ranges keyed by bot id |
+| [`ip-ranges.csv`](dist/ip-ranges.csv) | One `cidr,bot_id,operator` row per range, for firewalls |
+| [`robots/`](dist/robots) | robots.txt variants: block training only, or block all |
+| [`nginx/`](dist/nginx) · [`apache/`](dist/apache) · [`caddy/`](dist/caddy) · [`cloudflare/`](dist/cloudflare) · [`haproxy/`](dist/haproxy) · [`lighttpd/`](dist/lighttpd) · [`iis/`](dist/iis) · [`varnish/`](dist/varnish) | Server and CDN configs |
 
 **CDN (always the latest release):**
 
@@ -121,7 +121,7 @@ Each entry looks like this:
 
 ## Block AI bots in 60 seconds
 
-**robots.txt** (polite bots): copy [`dist/robots.txt`](dist/robots.txt) to block every AI bot, or [`dist/robots/block-training.txt`](dist/robots/block-training.txt) to block only training and keep AI search. Or generate it:
+**robots.txt** (polite bots): copy [`robots.txt`](dist/robots.txt) to block every AI bot, or [`robots/block-training.txt`](dist/robots/block-training.txt) to block only training and keep AI search. Or generate it:
 
 ```sh
 npx ai-bots-db robots > robots-ai.txt               # training + data-provider bots
@@ -132,14 +132,14 @@ npx ai-bots-db robots --block all > robots-ai.txt   # every AI bot
 
 | Platform | Prebuilt file | Generate |
 |---|---|---|
-| nginx | [`dist/nginx/block-training.conf`](dist/nginx/block-training.conf) | `npx ai-bots-db nginx` |
-| Apache / LiteSpeed (`.htaccess`) | [`dist/apache/block-training.conf`](dist/apache/block-training.conf) | `npx ai-bots-db apache` |
-| Caddy | [`dist/caddy/block-training.caddy`](dist/caddy/block-training.caddy) | `npx ai-bots-db caddy` |
-| Cloudflare WAF | [`dist/cloudflare/block-training.txt`](dist/cloudflare/block-training.txt) | `npx ai-bots-db cloudflare` |
-| HAProxy | [`dist/haproxy/block-training.cfg`](dist/haproxy/block-training.cfg) | `npx ai-bots-db haproxy` |
-| lighttpd | [`dist/lighttpd/block-training.conf`](dist/lighttpd/block-training.conf) | `npx ai-bots-db lighttpd` |
-| IIS (Windows) | [`dist/iis/block-training.web.config`](dist/iis/block-training.web.config) | `npx ai-bots-db iis` |
-| Varnish / Fastly VCL | [`dist/varnish/block-training.vcl`](dist/varnish/block-training.vcl) | `npx ai-bots-db varnish` |
+| nginx | [`nginx/block-training.conf`](dist/nginx/block-training.conf) | `npx ai-bots-db nginx` |
+| Apache / LiteSpeed (`.htaccess`) | [`apache/block-training.conf`](dist/apache/block-training.conf) | `npx ai-bots-db apache` |
+| Caddy | [`caddy/block-training.caddy`](dist/caddy/block-training.caddy) | `npx ai-bots-db caddy` |
+| Cloudflare WAF | [`cloudflare/block-training.txt`](dist/cloudflare/block-training.txt) | `npx ai-bots-db cloudflare` |
+| HAProxy | [`haproxy/block-training.cfg`](dist/haproxy/block-training.cfg) | `npx ai-bots-db haproxy` |
+| lighttpd | [`lighttpd/block-training.conf`](dist/lighttpd/block-training.conf) | `npx ai-bots-db lighttpd` |
+| IIS (Windows) | [`iis/block-training.web.config`](dist/iis/block-training.web.config) | `npx ai-bots-db iis` |
+| Varnish / Fastly VCL | [`varnish/block-training.vcl`](dist/varnish/block-training.vcl) | `npx ai-bots-db varnish` |
 
 Add `--block all` to block every AI bot, or pick purposes: `--block training,data-provider,agent`.
 
@@ -221,7 +221,7 @@ See the [PHP package README](packages/php/README.md) for Laravel middleware.
 
 ## Other languages
 
-Load [`dist/bots.json`](dist/bots.json) and do a case-insensitive substring match of each `userAgent.pattern` against the User-Agent header, longest pattern first. Verify by checking the client IP against [`dist/ip-ranges.json`](dist/ip-ranges.json). See [docs/USAGE.md](docs/USAGE.md) for the algorithm and shell examples.
+Load [`bots.json`](dist/bots.json) and do a case-insensitive substring match of each `userAgent.pattern` against the User-Agent header, longest pattern first. Verify by checking the client IP against [`ip-ranges.json`](dist/ip-ranges.json). See [docs/USAGE.md](docs/USAGE.md) for the algorithm and shell examples.
 
 ## The bots
 
@@ -406,7 +406,7 @@ Load [`dist/bots.json`](dist/bots.json) and do a case-insensitive substring matc
 | ZanistaBot | Unknown | search | ❔ | – |
 <!-- BOTS:END -->
 
-robots.txt column: ✅ respects it · ❌ does not · ❔ unknown · – not applicable. Full details are in [`dist/bots.json`](dist/bots.json).
+robots.txt column: ✅ respects it · ❌ does not · ❔ unknown · – not applicable. Full details are in [`bots.json`](dist/bots.json).
 
 ## How the data stays accurate
 

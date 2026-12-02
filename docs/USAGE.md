@@ -143,5 +143,5 @@ jq -r '.gptbot.prefixes[]' dist/ip-ranges.json
 
 ## Firewalls
 
-[`dist/ip-ranges.csv`](../dist/ip-ranges.csv) has one `cidr,bot_id,operator` row per range, which is easy to import into
+[`ip-ranges.csv`](../dist/ip-ranges.csv) has one `cidr,bot_id,operator` row per range, which is easy to import into
 ipset, nftables, pf, or cloud firewall rules.
