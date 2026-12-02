@@ -1,0 +1,29 @@
+{
+  "$schema": "../schema/bot.schema.json",
+  "id": "applebot-extended",
+  "name": "Applebot-Extended",
+  "operator": {
+    "name": "Apple",
+    "url": "https://www.apple.com"
+  },
+  "purpose": "training",
+  "description": "robots.txt control token that opts content out of training Apple foundation models.",
+  "userAgent": null,
+  "robotsTxt": {
+    "token": "Applebot-Extended",
+    "respects": "yes"
+  },
+  "verification": {
+    "ipRangesUrl": null,
+    "reverseDns": [],
+    "webBotAuth": false
+  },
+  "docsUrl": "https://support.apple.com/en-us/119829",
+  "sources": [
+    "https://support.apple.com/en-us/119829"
+  ],
+  "status": "active",
+  "notes": "No separate user-agent: crawling is done by Applebot.",
+  "addedAt": "2026-12-02",
+  "lastVerifiedAt": "2026-12-02"
+}

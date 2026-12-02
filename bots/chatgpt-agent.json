@@ -1,0 +1,26 @@
+{
+  "$schema": "../schema/bot.schema.json",
+  "id": "chatgpt-agent",
+  "name": "ChatGPT Agent",
+  "operator": {
+    "name": "OpenAI",
+    "url": "https://openai.com"
+  },
+  "purpose": "agent",
+  "description": "Browser-based agent that navigates and acts on websites to complete tasks for ChatGPT users.",
+  "userAgent": null,
+  "robotsTxt": null,
+  "verification": {
+    "ipRangesUrl": null,
+    "reverseDns": [],
+    "webBotAuth": true
+  },
+  "docsUrl": "https://platform.openai.com/docs/bots",
+  "sources": [
+    "https://platform.openai.com/docs/bots"
+  ],
+  "status": "active",
+  "notes": "Uses a regular Chrome user-agent. Identify it by its HTTP Message Signature (Web Bot Auth) with Signature-Agent \"https://chatgpt.com\".",
+  "addedAt": "2026-12-02",
+  "lastVerifiedAt": "2026-12-02"
+}

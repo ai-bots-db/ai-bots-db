@@ -1,0 +1,32 @@
+{
+  "$schema": "../schema/bot.schema.json",
+  "id": "petalbot",
+  "name": "PetalBot",
+  "operator": {
+    "name": "Huawei",
+    "url": "https://www.huawei.com"
+  },
+  "purpose": "search",
+  "description": "Huawei crawler for Petal Search and Huawei assistant and AI search features.",
+  "userAgent": {
+    "pattern": "PetalBot",
+    "examples": []
+  },
+  "robotsTxt": {
+    "token": "PetalBot",
+    "respects": "yes"
+  },
+  "verification": {
+    "ipRangesUrl": null,
+    "reverseDns": [],
+    "webBotAuth": false
+  },
+  "docsUrl": null,
+  "sources": [
+    "https://github.com/ai-robots-txt/ai.robots.txt"
+  ],
+  "status": "active",
+  "notes": null,
+  "addedAt": "2026-12-02",
+  "lastVerifiedAt": "2026-12-02"
+}

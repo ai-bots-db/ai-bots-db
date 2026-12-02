@@ -1,0 +1,34 @@
+{
+  "$schema": "../schema/bot.schema.json",
+  "id": "claudebot",
+  "name": "ClaudeBot",
+  "operator": {
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "purpose": "training",
+  "description": "Collects public web content that may contribute to training Anthropic Claude models.",
+  "userAgent": {
+    "pattern": "ClaudeBot",
+    "examples": [
+      "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; ClaudeBot/1.0; +claudebot@anthropic.com)"
+    ]
+  },
+  "robotsTxt": {
+    "token": "ClaudeBot",
+    "respects": "yes"
+  },
+  "verification": {
+    "ipRangesUrl": "https://claude.com/crawling/bots.json",
+    "reverseDns": [],
+    "webBotAuth": false
+  },
+  "docsUrl": "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler",
+  "sources": [
+    "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler"
+  ],
+  "status": "active",
+  "notes": null,
+  "addedAt": "2026-12-02",
+  "lastVerifiedAt": "2026-12-02"
+}

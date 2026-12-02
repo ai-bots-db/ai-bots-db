@@ -1,0 +1,32 @@
+{
+  "$schema": "../schema/bot.schema.json",
+  "id": "kimibot",
+  "name": "KimiBot",
+  "operator": {
+    "name": "Moonshot AI",
+    "url": "https://www.moonshot.ai"
+  },
+  "purpose": "training",
+  "description": "Crawls content that may be used to train Kimi foundation models.",
+  "userAgent": {
+    "pattern": "KimiBot",
+    "examples": []
+  },
+  "robotsTxt": {
+    "token": "KimiBot",
+    "respects": "yes"
+  },
+  "verification": {
+    "ipRangesUrl": null,
+    "reverseDns": [],
+    "webBotAuth": false
+  },
+  "docsUrl": "https://www.kimi.ai/policies/kimi-crawlers",
+  "sources": [
+    "https://www.kimi.ai/policies/kimi-crawlers"
+  ],
+  "status": "active",
+  "notes": null,
+  "addedAt": "2026-12-02",
+  "lastVerifiedAt": "2026-12-02"
+}

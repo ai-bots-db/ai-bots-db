@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ai-bots-db: the open database of AI bots</title>
+<meta name="description" content="Every AI crawler, fetcher and agent: user-agents, official IP ranges, purpose, and the company behind each. Free JSON and CSV.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤖</text></svg>">
+<style>
+  :root {
+    --bg: #fbfbfa; --surface: #ffffff; --text: #1b1b1f; --muted: #62626b; --border: #e4e4e7;
+    --accent: #3b5bdb; --chip: #f1f1f4;
+    --training: #c92a2a; --search: #2b8a3e; --user-fetch: #1971c2; --agent: #7048e8; --data-provider: #e8590c; --unknown: #868e96;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #111114; --surface: #18181c; --text: #ececf1; --muted: #a0a0ab; --border: #2c2c33;
+      --accent: #748ffc; --chip: #23232a;
+      --training: #ff8787; --search: #69db7c; --user-fetch: #74c0fc; --agent: #b197fc; --data-provider: #ffa94d; --unknown: #adb5bd;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 15px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 16px; }
+  header { padding: 48px 0 24px; }
+  h1 { font-size: clamp(28px, 5vw, 40px); margin: 0 0 8px; letter-spacing: -0.02em; }
+  .lead { color: var(--muted); font-size: 17px; margin: 0 0 20px; max-width: 680px; }
+  .links { display: flex; flex-wrap: wrap; gap: 8px; }
+  .btn { display: inline-block; padding: 7px 14px; border: 1px solid var(--border); border-radius: 8px; background: var(--surface); color: var(--text); font-size: 14px; }
+  .btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px; margin: 28px 0; }
+  .stat { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; }
+  .stat b { display: block; font-size: 26px; }
+  .stat span { color: var(--muted); font-size: 13px; }
+  .controls { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 14px; }
+  input[type=search] { flex: 1 1 260px; padding: 9px 12px; font: inherit; border: 1px solid var(--border); border-radius: 8px; background: var(--surface); color: var(--text); }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+  .chip { border: 1px solid var(--border); background: var(--chip); color: var(--text); padding: 5px 10px; border-radius: 999px; font: inherit; font-size: 13px; cursor: pointer; }
+  .chip[aria-pressed=true] { background: var(--text); color: var(--bg); border-color: var(--text); }
+  .table-wrap { overflow-x: auto; background: var(--surface); border: 1px solid var(--border); border-radius: 10px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+  th { font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); font-weight: 600; white-space: nowrap; }
+  tr:last-child td { border-bottom: 0; }
+  td.name { font-weight: 600; white-space: nowrap; }
+  td.desc { color: var(--muted); min-width: 260px; }
+  code { font: 12.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; background: var(--chip); padding: 1px 5px; border-radius: 4px; }
+  .purpose { display: inline-block; font-size: 12px; font-weight: 600; padding: 2px 8px; border-radius: 999px; border: 1px solid currentColor; white-space: nowrap; }
+  .dep { color: var(--muted); font-weight: 400; font-size: 12px; }
+  .empty { padding: 32px; text-align: center; color: var(--muted); }
+  footer { color: var(--muted); font-size: 13px; padding: 32px 0 48px; }
+  @media (max-width: 720px) { .hide-sm { display: none; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>🤖 ai-bots-db</h1>
+    <p class="lead">The open database of AI bots: who they are, where they come from, and what they want. User-agents, official IP ranges and purpose for every AI crawler, fetcher and agent.</p>
+    <div class="links">
+      <a class="btn primary" href="https://github.com/ai-bots-db/ai-bots-db">GitHub</a>
+      <a class="btn" href="dist/bots.json" download>bots.json</a>
+      <a class="btn" href="dist/bots.csv" download>bots.csv</a>
+      <a class="btn" href="dist/ip-ranges.json" download>ip-ranges.json</a>
+      <a class="btn" href="dist/robots/block-training.txt">robots.txt</a>
+      <a class="btn" href="https://www.npmjs.com/package/ai-bots-db">npm</a>
+    </div>
+  </header>
+
+  <section class="stats" aria-label="Statistics">
+    <div class="stat"><b id="s-bots">–</b><span>AI bots</span></div>
+    <div class="stat"><b id="s-ops">–</b><span>operators</span></div>
+    <div class="stat"><b id="s-ips">–</b><span>with official IP lists</span></div>
+    <div class="stat"><b id="s-updated">–</b><span>last updated</span></div>
+  </section>
+
+  <div class="controls">
+    <input type="search" id="q" placeholder="Search bots, operators, user-agents…" aria-label="Search">
+    <div class="chips" id="chips" role="group" aria-label="Filter by purpose"></div>
+  </div>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th>Bot</th><th>Operator</th><th>Purpose</th><th class="hide-sm">User-agent</th><th class="hide-sm">robots.txt</th><th class="hide-sm">IP list</th><th class="hide-sm">Description</th></tr>
+      </thead>
+      <tbody id="rows"><tr><td colspan="7" class="empty">Loading…</td></tr></tbody>
+    </table>
+  </div>
+
+  <footer>
+    Data: <a href="https://github.com/ai-bots-db/ai-bots-db/blob/main/LICENSE-DATA">CC0</a> · Code: MIT ·
+    Missing a bot? <a href="https://github.com/ai-bots-db/ai-bots-db/issues/new?template=new-bot.yml">Report it</a>.
+    Not affiliated with any listed company.
+  </footer>
+</div>
+
+<script>
+const PURPOSES = ['training', 'search', 'user-fetch', 'agent', 'data-provider', 'unknown'];
+const RESPECTS = { yes: '✅ respects', no: '❌ ignores', unknown: '❔ unknown' };
+const state = { q: '', purposes: new Set() };
+let BOTS = [];
+
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+function renderChips() {
+  const el = document.getElementById('chips');
+  el.innerHTML = PURPOSES.map((p) =>
+    `<button class="chip" type="button" data-p="${p}" aria-pressed="${state.purposes.has(p)}">${p}</button>`).join('');
+  el.querySelectorAll('.chip').forEach((b) => b.addEventListener('click', () => {
+    const p = b.dataset.p;
+    state.purposes.has(p) ? state.purposes.delete(p) : state.purposes.add(p);
+    renderChips(); renderRows();
+  }));
+}
+
+function renderRows() {
+  const q = state.q.toLowerCase();
+  const list = BOTS.filter((b) =>
+    (!state.purposes.size || state.purposes.has(b.purpose)) &&
+    (!q || [b.name, b.id, b.operator.name, b.userAgent?.pattern, b.description, b.purpose].join(' ').toLowerCase().includes(q)));
+  const rows = document.getElementById('rows');
+  if (!list.length) { rows.innerHTML = '<tr><td colspan="7" class="empty">No bots match.</td></tr>'; return; }
+  rows.innerHTML = list.map((b) => `
+    <tr>
+      <td class="name">${b.docsUrl ? `<a href="${esc(b.docsUrl)}" rel="noopener">${esc(b.name)}</a>` : esc(b.name)}${b.status === 'deprecated' ? ' <span class="dep">deprecated</span>' : ''}</td>
+      <td>${esc(b.operator.name)}</td>
+      <td><span class="purpose" style="color: var(--${b.purpose})">${b.purpose}</span></td>
+      <td class="hide-sm">${b.userAgent ? `<code>${esc(b.userAgent.pattern)}</code>` : '–'}</td>
+      <td class="hide-sm">${b.robotsTxt ? RESPECTS[b.robotsTxt.respects] : '–'}</td>
+      <td class="hide-sm">${b.verification.ipRangesUrl ? `<a href="${esc(b.verification.ipRangesUrl)}" rel="noopener">✅ list</a>` : '–'}</td>
+      <td class="desc hide-sm">${esc(b.description)}${b.notes ? `<br><small>${esc(b.notes)}</small>` : ''}</td>
+    </tr>`).join('');
+}
+
+async function load() {
+  for (const url of ['dist/bots.json', '../dist/bots.json']) {
+    try {
+      const res = await fetch(url);
+      if (res.ok) return res.json();
+    } catch {}
+  }
+  throw new Error('Could not load bots.json');
+}
+
+load().then((db) => {
+  BOTS = db.bots.slice().sort((a, b) => a.operator.name.localeCompare(b.operator.name) || a.name.localeCompare(b.name));
+  document.getElementById('s-bots').textContent = db.count;
+  document.getElementById('s-ops').textContent = new Set(BOTS.map((b) => b.operator.name)).size;
+  document.getElementById('s-ips').textContent = BOTS.filter((b) => b.verification.ipRangesUrl).length;
+  document.getElementById('s-updated').textContent = db.updatedAt;
+  renderChips(); renderRows();
+}).catch((e) => {
+  document.getElementById('rows').innerHTML = `<tr><td colspan="7" class="empty">${esc(e.message)}</td></tr>`;
+});
+
+document.getElementById('q').addEventListener('input', (e) => { state.q = e.target.value; renderRows(); });
+</script>
+</body>
+</html>

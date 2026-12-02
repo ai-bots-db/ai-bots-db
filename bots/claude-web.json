@@ -1,0 +1,32 @@
+{
+  "$schema": "../schema/bot.schema.json",
+  "id": "claude-web",
+  "name": "Claude-Web",
+  "operator": {
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "purpose": "user-fetch",
+  "description": "Legacy Anthropic user-agent token. Superseded by Claude-User.",
+  "userAgent": {
+    "pattern": "Claude-Web",
+    "examples": []
+  },
+  "robotsTxt": {
+    "token": "Claude-Web",
+    "respects": "unknown"
+  },
+  "verification": {
+    "ipRangesUrl": null,
+    "reverseDns": [],
+    "webBotAuth": false
+  },
+  "docsUrl": null,
+  "sources": [
+    "https://github.com/ai-robots-txt/ai.robots.txt"
+  ],
+  "status": "deprecated",
+  "notes": null,
+  "addedAt": "2026-12-02",
+  "lastVerifiedAt": "2026-12-02"
+}

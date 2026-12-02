@@ -1,0 +1,36 @@
+{
+  "$schema": "../schema/bot.schema.json",
+  "id": "applebot",
+  "name": "Applebot",
+  "operator": {
+    "name": "Apple",
+    "url": "https://www.apple.com"
+  },
+  "purpose": "search",
+  "description": "Apple web crawler powering search features in Siri, Spotlight, Safari and Apple Intelligence.",
+  "userAgent": {
+    "pattern": "Applebot",
+    "examples": [
+      "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_5) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.1.1 Safari/605.1.15 (Applebot/0.1; +http://www.apple.com/go/applebot)"
+    ]
+  },
+  "robotsTxt": {
+    "token": "Applebot",
+    "respects": "yes"
+  },
+  "verification": {
+    "ipRangesUrl": "https://search.developer.apple.com/applebot.json",
+    "reverseDns": [
+      "applebot.apple.com"
+    ],
+    "webBotAuth": false
+  },
+  "docsUrl": "https://support.apple.com/en-us/119829",
+  "sources": [
+    "https://support.apple.com/en-us/119829"
+  ],
+  "status": "active",
+  "notes": null,
+  "addedAt": "2026-12-02",
+  "lastVerifiedAt": "2026-12-02"
+}

@@ -1,0 +1,32 @@
+{
+  "$schema": "../schema/bot.schema.json",
+  "id": "omgili",
+  "name": "omgili",
+  "operator": {
+    "name": "Webz.io",
+    "url": "https://webz.io"
+  },
+  "purpose": "data-provider",
+  "description": "Webz.io crawler whose data is sold to third parties, including for LLM training. Also matches omgilibot.",
+  "userAgent": {
+    "pattern": "omgili",
+    "examples": []
+  },
+  "robotsTxt": {
+    "token": "omgili",
+    "respects": "yes"
+  },
+  "verification": {
+    "ipRangesUrl": null,
+    "reverseDns": [],
+    "webBotAuth": false
+  },
+  "docsUrl": null,
+  "sources": [
+    "https://github.com/ai-robots-txt/ai.robots.txt"
+  ],
+  "status": "active",
+  "notes": null,
+  "addedAt": "2026-12-02",
+  "lastVerifiedAt": "2026-12-02"
+}

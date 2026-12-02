@@ -1,0 +1,36 @@
+{
+  "$schema": "../schema/bot.schema.json",
+  "id": "amazonbot",
+  "name": "Amazonbot",
+  "operator": {
+    "name": "Amazon",
+    "url": "https://www.amazon.com"
+  },
+  "purpose": "training",
+  "description": "Amazon crawler used to improve Amazon services, such as Alexa answers, and Amazon AI models.",
+  "userAgent": {
+    "pattern": "Amazonbot",
+    "examples": [
+      "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15 (Amazonbot/0.1; +https://developer.amazon.com/support/amazonbot)"
+    ]
+  },
+  "robotsTxt": {
+    "token": "Amazonbot",
+    "respects": "yes"
+  },
+  "verification": {
+    "ipRangesUrl": null,
+    "reverseDns": [
+      "crawl.amazonbot.amazon"
+    ],
+    "webBotAuth": false
+  },
+  "docsUrl": "https://developer.amazon.com/amazonbot",
+  "sources": [
+    "https://developer.amazon.com/amazonbot"
+  ],
+  "status": "active",
+  "notes": null,
+  "addedAt": "2026-12-02",
+  "lastVerifiedAt": "2026-12-02"
+}

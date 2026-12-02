@@ -1,0 +1,29 @@
+[build-system]
+requires = ["hatchling>=1.24"]
+build-backend = "hatchling.build"
+
+[project]
+name = "ai-bots-db"
+version = "0.1.0"
+description = "Detect and verify AI bots (GPTBot, ClaudeBot, PerplexityBot…) by user-agent and official IP ranges."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.9"
+keywords = ["ai-bots", "ai-crawlers", "bot-detection", "user-agent", "robots-txt", "gptbot", "claudebot", "llm"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Topic :: Internet :: WWW/HTTP",
+  "Topic :: Security",
+  "Typing :: Typed",
+]
+
+[project.urls]
+Homepage = "https://github.com/ai-bots-db/ai-bots-db"
+Issues = "https://github.com/ai-bots-db/ai-bots-db/issues"
+Source = "https://github.com/ai-bots-db/ai-bots-db/tree/main/packages/python"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/ai_bots_db"]

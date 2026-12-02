@@ -1,0 +1,59 @@
+{
+  "name": "ai-bots-db",
+  "version": "0.1.0",
+  "description": "Detect and verify AI bots (GPTBot, ClaudeBot, PerplexityBot…) by user-agent and official IP ranges.",
+  "keywords": [
+    "ai-bots",
+    "ai-crawlers",
+    "bot-detection",
+    "user-agent",
+    "crawler",
+    "robots-txt",
+    "gptbot",
+    "claudebot",
+    "perplexitybot",
+    "ip-ranges",
+    "llm",
+    "scraping"
+  ],
+  "homepage": "https://github.com/ai-bots-db/ai-bots-db#readme",
+  "bugs": "https://github.com/ai-bots-db/ai-bots-db/issues",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ai-bots-db/ai-bots-db.git",
+    "directory": "packages/js"
+  },
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.js"
+    },
+    "./bots.json": "./data/bots.json",
+    "./ip-ranges.json": "./data/ip-ranges.json",
+    "./package.json": "./package.json"
+  },
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "bin": {
+    "ai-bots-db": "./src/cli.js"
+  },
+  "files": [
+    "src",
+    "data",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test test/"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  }
+}

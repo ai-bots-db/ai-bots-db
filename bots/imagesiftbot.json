@@ -1,0 +1,32 @@
+{
+  "$schema": "../schema/bot.schema.json",
+  "id": "imagesiftbot",
+  "name": "ImagesiftBot",
+  "operator": {
+    "name": "ImageSift",
+    "url": "https://imagesift.com"
+  },
+  "purpose": "data-provider",
+  "description": "Scrapes publicly available images and text for ImageSift web intelligence products.",
+  "userAgent": {
+    "pattern": "ImagesiftBot",
+    "examples": []
+  },
+  "robotsTxt": {
+    "token": "ImagesiftBot",
+    "respects": "yes"
+  },
+  "verification": {
+    "ipRangesUrl": null,
+    "reverseDns": [],
+    "webBotAuth": false
+  },
+  "docsUrl": null,
+  "sources": [
+    "https://imagesift.com/about"
+  ],
+  "status": "active",
+  "notes": null,
+  "addedAt": "2026-12-02",
+  "lastVerifiedAt": "2026-12-02"
+}

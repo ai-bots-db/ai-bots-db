@@ -1,0 +1,29 @@
+{
+  "$schema": "../schema/bot.schema.json",
+  "id": "google-extended",
+  "name": "Google-Extended",
+  "operator": {
+    "name": "Google",
+    "url": "https://www.google.com"
+  },
+  "purpose": "training",
+  "description": "robots.txt control token that decides whether content crawled by Google may be used to train and ground Gemini models.",
+  "userAgent": null,
+  "robotsTxt": {
+    "token": "Google-Extended",
+    "respects": "yes"
+  },
+  "verification": {
+    "ipRangesUrl": null,
+    "reverseDns": [],
+    "webBotAuth": false
+  },
+  "docsUrl": "https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers",
+  "sources": [
+    "https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers"
+  ],
+  "status": "active",
+  "notes": "No separate user-agent: crawling is done by Googlebot. Blocking this token does not affect Google Search.",
+  "addedAt": "2026-12-02",
+  "lastVerifiedAt": "2026-12-02"
+}

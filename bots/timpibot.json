@@ -1,0 +1,32 @@
+{
+  "$schema": "../schema/bot.schema.json",
+  "id": "timpibot",
+  "name": "Timpibot",
+  "operator": {
+    "name": "Timpi",
+    "url": "https://timpi.io"
+  },
+  "purpose": "data-provider",
+  "description": "Collects data that is made available for training AI models.",
+  "userAgent": {
+    "pattern": "Timpibot",
+    "examples": []
+  },
+  "robotsTxt": {
+    "token": "Timpibot",
+    "respects": "unknown"
+  },
+  "verification": {
+    "ipRangesUrl": null,
+    "reverseDns": [],
+    "webBotAuth": false
+  },
+  "docsUrl": null,
+  "sources": [
+    "https://github.com/ai-robots-txt/ai.robots.txt"
+  ],
+  "status": "active",
+  "notes": null,
+  "addedAt": "2026-12-02",
+  "lastVerifiedAt": "2026-12-02"
+}

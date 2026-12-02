@@ -1,0 +1,81 @@
+# Contributing to ai-bots-db
+
+Thanks for helping! The database is only as good as its contributors. Most contributions are a single small JSON file.
+
+## Ways to help
+
+- **Report a new bot** by [opening a "New bot" issue](https://github.com/ai-bots-db/ai-bots-db/issues/new?template=new-bot.yml). A source link is all we need.
+- **Fix or update a bot** when a user-agent, IP list or purpose changes.
+- **Share log samples** of bots you see in the wild, especially undocumented ones.
+- **Improve the packages, configs or docs.**
+
+## Adding a bot
+
+1. Fork the repo and create a branch.
+2. Copy an existing file in [`bots/`](bots), for example `bots/gptbot.json`, to `bots/<id>.json`.
+   - `id` is the lowercase, kebab-case bot name and must equal the file name.
+3. Fill in the fields (see the reference below and [the schema](schema/bot.schema.json)).
+4. Run:
+
+   ```sh
+   npm run format     # canonical formatting
+   npm run validate   # schema and consistency checks
+   npm run fetch-ips  # only if you added an ipRangesUrl (needs internet)
+   npm run build      # regenerate dist/ and packages/*/data
+   npm test
+   ```
+
+5. Commit **both** your bot file and the generated changes, then open a pull request.
+
+No dependencies need installing; Node.js 20+ is enough.
+
+## Field reference
+
+| Field | Notes |
+|---|---|
+| `id` | Lowercase kebab-case, equals the file name. Never change it once published. |
+| `name` | Official name, e.g. `GPTBot`. |
+| `operator` | `{ name, url }` of the company or organization. |
+| `purpose` | One of `training`, `search`, `user-fetch`, `agent`, `data-provider`, `unknown`. Use what the operator documents; if it isn't documented, use `unknown`. |
+| `description` | One neutral sentence, 10–300 characters. |
+| `userAgent` | `{ pattern, examples }`. `pattern` is a **case-insensitive substring**, not a regex. Pick the shortest string that uniquely identifies the bot. Every example must contain the pattern. `null` if the bot has no distinct user-agent. |
+| `robotsTxt` | `{ token, respects }`. `respects` is `yes`, `no` or `unknown`. Only use `no` with a source. `null` if not applicable. |
+| `verification.ipRangesUrl` | Official machine-readable IP list (`https://` JSON). Never add third-party lists here. |
+| `verification.reverseDns` | Hostname suffixes for forward-confirmed reverse DNS, e.g. `applebot.apple.com`. |
+| `verification.webBotAuth` | `true` if the bot signs requests with HTTP Message Signatures. |
+| `docsUrl` | Official documentation page, or `null`. |
+| `sources` | At least one `https://` link supporting the entry. |
+| `status` | `active` or `deprecated`. Don't delete deprecated bots; old robots.txt rules still reference them. |
+| `notes` | Optional caveats, or `null`. |
+| `addedAt` / `lastVerifiedAt` | `YYYY-MM-DD`. Update `lastVerifiedAt` whenever you re-check an entry. |
+
+## Data quality rules
+
+1. **Sources over opinions.** Every claim must be traceable. Prefer the operator's own documentation.
+2. **Neutral wording.** Describe what a bot does, not whether it is good or bad.
+3. **No guessing.** If you are not sure, use `unknown` and explain in `notes`.
+4. **Only AI-related bots.** Traditional search engines and SEO tools belong in other lists unless they have a documented AI purpose.
+
+## Project layout
+
+```
+bots/            source of truth, one JSON file per bot (edit these)
+schema/          JSON Schema for bot files
+data/ip-ranges/  official IP ranges, synced daily by CI (don't edit by hand)
+dist/            generated outputs for every language and tool (don't edit by hand)
+packages/js/     npm package "ai-bots-db"
+packages/python/ PyPI package "ai-bots-db"
+scripts/         validate, fetch-ip-ranges and build scripts
+site/            the website (GitHub Pages)
+```
+
+## Releasing (maintainers)
+
+1. Update `CHANGELOG.md`.
+2. Bump the version in `packages/js/package.json`, `packages/python/pyproject.toml` and `packages/python/src/ai_bots_db/__init__.py`.
+3. Run `npm run build`, commit, then tag: `git tag v0.2.0 && git push --tags`.
+4. The release workflow publishes to npm and PyPI (trusted publishing) and attaches the data files to a GitHub release.
+
+## Code of conduct
+
+This project follows the [Contributor Covenant](CODE_OF_CONDUCT.md). Be kind.

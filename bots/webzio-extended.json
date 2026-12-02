@@ -1,0 +1,29 @@
+{
+  "$schema": "../schema/bot.schema.json",
+  "id": "webzio-extended",
+  "name": "Webzio-Extended",
+  "operator": {
+    "name": "Webz.io",
+    "url": "https://webz.io"
+  },
+  "purpose": "training",
+  "description": "robots.txt control token for whether Webz.io data may be used for AI training.",
+  "userAgent": null,
+  "robotsTxt": {
+    "token": "Webzio-Extended",
+    "respects": "unknown"
+  },
+  "verification": {
+    "ipRangesUrl": null,
+    "reverseDns": [],
+    "webBotAuth": false
+  },
+  "docsUrl": null,
+  "sources": [
+    "https://github.com/ai-robots-txt/ai.robots.txt"
+  ],
+  "status": "active",
+  "notes": null,
+  "addedAt": "2026-12-02",
+  "lastVerifiedAt": "2026-12-02"
+}

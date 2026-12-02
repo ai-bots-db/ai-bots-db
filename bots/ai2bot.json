@@ -1,0 +1,34 @@
+{
+  "$schema": "../schema/bot.schema.json",
+  "id": "ai2bot",
+  "name": "AI2Bot",
+  "operator": {
+    "name": "Allen Institute for AI (Ai2)",
+    "url": "https://allenai.org"
+  },
+  "purpose": "training",
+  "description": "Collects content used to train open language models at the Allen Institute for AI.",
+  "userAgent": {
+    "pattern": "AI2Bot",
+    "examples": [
+      "AI2Bot (+https://www.allenai.org/crawler)"
+    ]
+  },
+  "robotsTxt": {
+    "token": "AI2Bot",
+    "respects": "yes"
+  },
+  "verification": {
+    "ipRangesUrl": null,
+    "reverseDns": [],
+    "webBotAuth": false
+  },
+  "docsUrl": "https://allenai.org/crawler",
+  "sources": [
+    "https://allenai.org/crawler"
+  ],
+  "status": "active",
+  "notes": null,
+  "addedAt": "2026-12-02",
+  "lastVerifiedAt": "2026-12-02"
+}

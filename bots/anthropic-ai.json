@@ -1,0 +1,32 @@
+{
+  "$schema": "../schema/bot.schema.json",
+  "id": "anthropic-ai",
+  "name": "anthropic-ai",
+  "operator": {
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "purpose": "training",
+  "description": "Legacy Anthropic user-agent token. Superseded by ClaudeBot; kept so existing robots.txt rules remain meaningful.",
+  "userAgent": {
+    "pattern": "anthropic-ai",
+    "examples": []
+  },
+  "robotsTxt": {
+    "token": "anthropic-ai",
+    "respects": "unknown"
+  },
+  "verification": {
+    "ipRangesUrl": null,
+    "reverseDns": [],
+    "webBotAuth": false
+  },
+  "docsUrl": null,
+  "sources": [
+    "https://github.com/ai-robots-txt/ai.robots.txt"
+  ],
+  "status": "deprecated",
+  "notes": null,
+  "addedAt": "2026-12-02",
+  "lastVerifiedAt": "2026-12-02"
+}

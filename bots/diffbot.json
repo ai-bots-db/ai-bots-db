@@ -1,0 +1,32 @@
+{
+  "$schema": "../schema/bot.schema.json",
+  "id": "diffbot",
+  "name": "Diffbot",
+  "operator": {
+    "name": "Diffbot",
+    "url": "https://www.diffbot.com"
+  },
+  "purpose": "data-provider",
+  "description": "Extracts and structures web content into a knowledge graph sold to third parties.",
+  "userAgent": {
+    "pattern": "Diffbot",
+    "examples": []
+  },
+  "robotsTxt": {
+    "token": "Diffbot",
+    "respects": "unknown"
+  },
+  "verification": {
+    "ipRangesUrl": null,
+    "reverseDns": [],
+    "webBotAuth": false
+  },
+  "docsUrl": null,
+  "sources": [
+    "https://github.com/ai-robots-txt/ai.robots.txt"
+  ],
+  "status": "active",
+  "notes": "robots.txt compliance is at the discretion of Diffbot customers.",
+  "addedAt": "2026-12-02",
+  "lastVerifiedAt": "2026-12-02"
+}

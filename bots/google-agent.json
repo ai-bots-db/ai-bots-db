@@ -1,0 +1,34 @@
+{
+  "$schema": "../schema/bot.schema.json",
+  "id": "google-agent",
+  "name": "Google-Agent",
+  "operator": {
+    "name": "Google",
+    "url": "https://www.google.com"
+  },
+  "purpose": "agent",
+  "description": "Used by agents hosted on Google infrastructure to navigate the web and perform actions on user request.",
+  "userAgent": {
+    "pattern": "Google-Agent",
+    "examples": [
+      "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko; compatible; Google-Agent; +https://developers.google.com/crawling/docs/crawlers-fetchers/google-agent) Chrome/120.0.0.0 Safari/537.36"
+    ]
+  },
+  "robotsTxt": {
+    "token": "Google-Agent",
+    "respects": "unknown"
+  },
+  "verification": {
+    "ipRangesUrl": "https://developers.google.com/static/crawling/ipranges/user-triggered-agents.json",
+    "reverseDns": [],
+    "webBotAuth": true
+  },
+  "docsUrl": "https://developers.google.com/crawling/docs/crawlers-fetchers/google-user-triggered-fetchers",
+  "sources": [
+    "https://developers.google.com/crawling/docs/crawlers-fetchers/google-user-triggered-fetchers"
+  ],
+  "status": "active",
+  "notes": null,
+  "addedAt": "2026-12-02",
+  "lastVerifiedAt": "2026-12-02"
+}

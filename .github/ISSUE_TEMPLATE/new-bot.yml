@@ -1,0 +1,65 @@
+name: New AI bot
+description: Report an AI crawler, fetcher or agent that is missing from the database
+title: 'New bot: '
+labels: ['new-bot']
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping keep ai-bots-db complete. A **source link is required**; official operator documentation is best.
+  - type: input
+    id: name
+    attributes:
+      label: Bot name
+      placeholder: ExampleBot
+    validations:
+      required: true
+  - type: input
+    id: operator
+    attributes:
+      label: Operator (company or organization)
+      placeholder: Example AI Inc.
+    validations:
+      required: true
+  - type: dropdown
+    id: purpose
+    attributes:
+      label: Purpose
+      options:
+        - training (collects content to train AI models)
+        - search (indexes content for AI search and answers)
+        - user-fetch (fetches a page live because a user asked)
+        - agent (browses and acts for a user)
+        - data-provider (crawls and resells data)
+        - unknown
+    validations:
+      required: true
+  - type: textarea
+    id: user-agent
+    attributes:
+      label: Full user-agent string(s)
+      description: Copy from your server logs or the operator's docs.
+      render: text
+  - type: input
+    id: robots-token
+    attributes:
+      label: robots.txt token
+      placeholder: ExampleBot
+  - type: input
+    id: ip-ranges
+    attributes:
+      label: Official IP ranges URL (if published)
+      placeholder: https://example.ai/bot-ips.json
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources
+      description: Links that confirm the details above.
+    validations:
+      required: true
+  - type: checkboxes
+    id: pr
+    attributes:
+      label: Contribution
+      options:
+        - label: I'm willing to open a pull request adding this bot

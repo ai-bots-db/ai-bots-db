@@ -1,0 +1,45 @@
+id,name,operator,purpose,user_agent_pattern,robots_txt_token,respects_robots_txt,ip_ranges_url,docs_url,status
+ai2bot,AI2Bot,Allen Institute for AI (Ai2),training,AI2Bot,AI2Bot,yes,,https://allenai.org/crawler,active
+amazonbot,Amazonbot,Amazon,training,Amazonbot,Amazonbot,yes,,https://developer.amazon.com/amazonbot,active
+anthropic-ai,anthropic-ai,Anthropic,training,anthropic-ai,anthropic-ai,unknown,,,deprecated
+applebot-extended,Applebot-Extended,Apple,training,,Applebot-Extended,yes,,https://support.apple.com/en-us/119829,active
+applebot,Applebot,Apple,search,Applebot,Applebot,yes,https://search.developer.apple.com/applebot.json,https://support.apple.com/en-us/119829,active
+bytespider,Bytespider,ByteDance,training,Bytespider,Bytespider,no,,,active
+ccbot,CCBot,Common Crawl Foundation,data-provider,CCBot,CCBot,yes,https://index.commoncrawl.org/ccbot.json,https://commoncrawl.org/ccbot,active
+chatgpt-agent,ChatGPT Agent,OpenAI,agent,,,,,https://platform.openai.com/docs/bots,active
+chatgpt-user,ChatGPT-User,OpenAI,user-fetch,ChatGPT-User,ChatGPT-User,unknown,https://openai.com/chatgpt-user.json,https://platform.openai.com/docs/bots,active
+claude-searchbot,Claude-SearchBot,Anthropic,search,Claude-SearchBot,Claude-SearchBot,yes,https://claude.com/crawling/bots.json,https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler,active
+claude-user,Claude-User,Anthropic,user-fetch,Claude-User,Claude-User,yes,https://claude.com/crawling/bots.json,https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler,active
+claude-web,Claude-Web,Anthropic,user-fetch,Claude-Web,Claude-Web,unknown,,,deprecated
+claudebot,ClaudeBot,Anthropic,training,ClaudeBot,ClaudeBot,yes,https://claude.com/crawling/bots.json,https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler,active
+cohere-ai,cohere-ai,Cohere,user-fetch,cohere-ai,cohere-ai,unknown,,,active
+cohere-training-data-crawler,cohere-training-data-crawler,Cohere,training,cohere-training-data-crawler,cohere-training-data-crawler,unknown,,,active
+deepseekbot,DeepSeekBot,DeepSeek,training,DeepSeekBot,DeepSeekBot,unknown,,,active
+diffbot,Diffbot,Diffbot,data-provider,Diffbot,Diffbot,unknown,,,active
+doubaobot,DoubaoBot,ByteDance,search,DoubaoBot,DoubaoBot,unknown,,,active
+duckassistbot,DuckAssistBot,DuckDuckGo,search,DuckAssistBot,DuckAssistBot,yes,https://duckduckgo.com/duckassistbot.json,https://duckduckgo.com/duckduckgo-help-pages/results/duckassistbot/,active
+firecrawlagent,FirecrawlAgent,Firecrawl,data-provider,FirecrawlAgent,FirecrawlAgent,yes,,,active
+google-agent,Google-Agent,Google,agent,Google-Agent,Google-Agent,unknown,https://developers.google.com/static/crawling/ipranges/user-triggered-agents.json,https://developers.google.com/crawling/docs/crawlers-fetchers/google-user-triggered-fetchers,active
+google-cloudvertexbot,Google-CloudVertexBot,Google,search,Google-CloudVertexBot,Google-CloudVertexBot,yes,https://developers.google.com/static/crawling/ipranges/common-crawlers.json,https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers,active
+google-extended,Google-Extended,Google,training,,Google-Extended,yes,,https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers,active
+gptbot,GPTBot,OpenAI,training,GPTBot,GPTBot,yes,https://openai.com/gptbot.json,https://platform.openai.com/docs/bots,active
+imagesiftbot,ImagesiftBot,ImageSift,data-provider,ImagesiftBot,ImagesiftBot,yes,,,active
+kimi-searchbot,Kimi-SearchBot,Moonshot AI,search,Kimi-SearchBot,Kimi-SearchBot,yes,,https://www.kimi.ai/policies/kimi-crawlers,active
+kimi-user,Kimi-User,Moonshot AI,user-fetch,Kimi-User,Kimi-User,unknown,,,active
+kimibot,KimiBot,Moonshot AI,training,KimiBot,KimiBot,yes,,https://www.kimi.ai/policies/kimi-crawlers,active
+meta-externalagent,Meta-ExternalAgent,Meta,training,Meta-ExternalAgent,meta-externalagent,yes,,https://developers.facebook.com/docs/sharing/webmasters/web-crawlers/,active
+meta-externalfetcher,Meta-ExternalFetcher,Meta,user-fetch,Meta-ExternalFetcher,meta-externalfetcher,no,,https://developers.facebook.com/docs/sharing/webmasters/web-crawlers/,active
+meta-webindexer,Meta-WebIndexer,Meta,search,Meta-WebIndexer,meta-webindexer,yes,,https://developers.facebook.com/docs/sharing/webmasters/web-crawlers/,active
+mistralai-index,MistralAI-Index,Mistral AI,search,MistralAI-Index,MistralAI-Index,yes,https://mistral.ai/mistralai-index-ips.json,https://docs.mistral.ai/robots,active
+mistralai-training,MistralAI-Training,Mistral AI,training,MistralAI-Training,MistralAI-Training,yes,,https://docs.mistral.ai/robots,active
+mistralai-user,MistralAI-User,Mistral AI,user-fetch,MistralAI-User,MistralAI-User,yes,https://mistral.ai/mistralai-user-ips.json,https://docs.mistral.ai/robots,active
+oai-searchbot,OAI-SearchBot,OpenAI,search,OAI-SearchBot,OAI-SearchBot,yes,https://openai.com/searchbot.json,https://platform.openai.com/docs/bots,active
+omgili,omgili,Webz.io,data-provider,omgili,omgili,yes,,,active
+pangubot,PanguBot,Huawei,training,PanguBot,PanguBot,unknown,,,active
+perplexity-user,Perplexity-User,Perplexity,user-fetch,Perplexity-User,Perplexity-User,no,https://www.perplexity.ai/perplexity-user.json,https://docs.perplexity.ai/guides/bots,active
+perplexitybot,PerplexityBot,Perplexity,search,PerplexityBot,PerplexityBot,yes,https://www.perplexity.ai/perplexitybot.json,https://docs.perplexity.ai/guides/bots,active
+petalbot,PetalBot,Huawei,search,PetalBot,PetalBot,yes,,,active
+tiktokspider,TikTokSpider,ByteDance,training,TikTokSpider,TikTokSpider,unknown,,,active
+timpibot,Timpibot,Timpi,data-provider,Timpibot,Timpibot,unknown,,,active
+webzio-extended,Webzio-Extended,Webz.io,training,,Webzio-Extended,unknown,,,active
+youbot,YouBot,You.com,search,YouBot,YouBot,yes,,https://about.you.com/youbot/,active
