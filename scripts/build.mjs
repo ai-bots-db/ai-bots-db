@@ -46,6 +46,9 @@ write('dist/ip-ranges.csv', ipCsv.map((r) => r.map(csvCell).join(',')).join('\n'
 
 write('dist/user-agents.txt', [...new Set(bots.filter((b) => b.userAgent).map((b) => b.userAgent.pattern))].join('\n') + '\n');
 
+// Ready-to-copy robots.txt at the top of dist/: blocks every AI bot.
+write('dist/robots.txt', GENERATORS.robots(bots, ['all']));
+
 for (const [format, gen] of Object.entries(GENERATORS)) {
   write(`dist/${format}/block-training.${EXTENSIONS[format]}`, gen(bots, ['training', 'data-provider']));
   write(`dist/${format}/block-all.${EXTENSIONS[format]}`, gen(bots, ['all']));

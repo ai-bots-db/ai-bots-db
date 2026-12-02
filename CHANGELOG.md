@@ -5,6 +5,16 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-02
+
+### Added
+
+- `dist/robots.txt`: a ready-to-copy robots.txt that blocks every AI bot.
+
+### Changed
+
+- README: the "Get the data" section is now "Download", with the new robots.txt listed first.
+
 ## [1.0.0] - 2026-12-02
 
 ### Added
@@ -17,5 +27,6 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 - JSON Schema, validation, CI, daily IP sync and a searchable website.
 - Contributor credit in the data (`contributors` field), a Bot hunters leaderboard and a generated help-wanted list.
 
-[Unreleased]: https://github.com/ai-bots-db/ai-bots-db/compare/v1.0.0...HEAD
+[Unreleased]: https://github.com/ai-bots-db/ai-bots-db/compare/v1.1.0...HEAD
+[1.1.0]: https://github.com/ai-bots-db/ai-bots-db/compare/v1.0.0...v1.1.0
 [1.0.0]: https://github.com/ai-bots-db/ai-bots-db/releases/tag/v1.0.0

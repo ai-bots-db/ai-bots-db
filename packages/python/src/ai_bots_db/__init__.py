@@ -27,7 +27,7 @@ __all__ = [
     "filter_bots",
 ]
 
-__version__ = "1.0.0"
+__version__ = "1.1.0"
 
 PURPOSES = ("training", "search", "user-fetch", "agent", "data-provider", "unknown")
 

@@ -1,6 +1,6 @@
 {
   "name": "ai-bots-db",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Every AI bot on the web, in one open list. Detect and verify AI crawlers (GPTBot, ClaudeBot, PerplexityBot…) by user-agent and official IP ranges.",
   "keywords": [
     "ai-bots",

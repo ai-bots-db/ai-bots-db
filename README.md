@@ -15,7 +15,7 @@ Block AI training, keep AI search, and catch fake bots.
 
 **<!-- COUNT -->175<!-- /COUNT --> bots** · **<!-- OPERATORS -->95<!-- /OPERATORS --> companies** · **9 server configs** · **4 languages** · **updated daily**
 
-[Browse the bots](#the-bots) · [Download the data](#get-the-data) · [Block AI bots](#block-ai-bots-in-60-seconds) · [Contribute](#-join-the-bot-hunters) · [Sponsor](#-sponsors)
+[Browse the bots](#the-bots) · [Download](#-download) · [Block AI bots](#block-ai-bots-in-60-seconds) · [Contribute](#-join-the-bot-hunters) · [Sponsor](#-sponsors)
 
 ⭐ **Star this repo** to follow new AI bots &nbsp;·&nbsp; 🕵️ **[Spotted a new bot?](https://github.com/ai-bots-db/ai-bots-db/issues/new?template=new-bot.yml)** &nbsp;·&nbsp; 💖 **[Sponsor the project](#-sponsors)**
 
@@ -45,18 +45,19 @@ AI Bots DB gives you:
 | PHP | `composer require ai-bots-db/ai-bots-db` |
 | Web servers and CDNs | [Prebuilt configs](#block-ai-bots-in-60-seconds) for 9 platforms |
 
-## Get the data
+## 📥 Download
 
-The data is the product. Use it from any language or tool, no package required.
+Free files, ready to use in any language or tool. No package or sign-up needed.
 
 | File | What it contains |
 |---|---|
+| [`dist/robots.txt`](dist/robots.txt) | Ready-to-copy robots.txt that blocks every AI bot |
 | [`dist/bots.json`](dist/bots.json) | Every bot with full metadata ([schema](schema/bot.schema.json)) |
 | [`dist/bots.csv`](dist/bots.csv) | The same data as a spreadsheet |
+| [`dist/user-agents.txt`](dist/user-agents.txt) | One user-agent pattern per line |
 | [`dist/ip-ranges.json`](dist/ip-ranges.json) | Official IP ranges keyed by bot id |
 | [`dist/ip-ranges.csv`](dist/ip-ranges.csv) | One `cidr,bot_id,operator` row per range, for firewalls |
-| [`dist/user-agents.txt`](dist/user-agents.txt) | One user-agent pattern per line |
-| [`dist/robots/`](dist/robots) | robots.txt rules |
+| [`dist/robots/`](dist/robots) | robots.txt variants: block training only, or block all |
 | [`dist/nginx/`](dist/nginx) · [`apache/`](dist/apache) · [`caddy/`](dist/caddy) · [`cloudflare/`](dist/cloudflare) · [`haproxy/`](dist/haproxy) · [`lighttpd/`](dist/lighttpd) · [`iis/`](dist/iis) · [`varnish/`](dist/varnish) | Server and CDN configs |
 
 **CDN (always the latest release):**
@@ -111,7 +112,7 @@ Each entry looks like this:
 
 ## Block AI bots in 60 seconds
 
-**robots.txt** (polite bots): copy [`dist/robots/block-training.txt`](dist/robots/block-training.txt) into your `robots.txt`, or generate it:
+**robots.txt** (polite bots): copy [`dist/robots.txt`](dist/robots.txt) to block every AI bot, or [`dist/robots/block-training.txt`](dist/robots/block-training.txt) to block only training and keep AI search. Or generate it:
 
 ```sh
 npx ai-bots-db robots > robots-ai.txt               # training + data-provider bots
