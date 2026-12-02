@@ -35,7 +35,8 @@ jobs:
           node-version: ${{ matrix.node }}
       - run: node --test packages/js/test/
       - name: CLI smoke test
-        run: node packages/js/src/cli.js robots | grep -q "User-agent: GPTBot"
+        run: |
+          node packages/js/src/cli.js robots | grep -q "User-agent: GPTBot"
 
   python:
     name: Python ${{ matrix.python }}
