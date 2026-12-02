@@ -1,0 +1,29 @@
+{
+    "name": "ai-bots-db/ai-bots-db",
+    "description": "Detect and verify AI bots (GPTBot, ClaudeBot, PerplexityBot…) by user-agent and official IP ranges.",
+    "type": "library",
+    "keywords": ["ai-bots", "ai-crawlers", "bot-detection", "user-agent", "robots-txt", "gptbot", "claudebot", "llm"],
+    "homepage": "https://github.com/ai-bots-db/ai-bots-db",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "AI Bots DB contributors",
+            "homepage": "https://github.com/ai-bots-db/ai-bots-db/graphs/contributors"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/ai-bots-db/ai-bots-db/issues",
+        "source": "https://github.com/ai-bots-db/ai-bots-db"
+    },
+    "require": {
+        "php": ">=8.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "AIBotsDB\\": "packages/php/src/"
+        }
+    },
+    "scripts": {
+        "test": "php packages/php/tests/run.php"
+    }
+}

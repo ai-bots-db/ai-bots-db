@@ -1,6 +1,6 @@
 name: Release
 
-# Push a tag like v0.2.0 to publish. Versions in packages/js/package.json,
+# Push a tag like v0.2.0 to publish to npm, PyPI, Go (packages/go/v0.2.0 tag) and Packagist. Versions in packages/js/package.json,
 # packages/python/pyproject.toml and packages/python/src/ai_bots_db/__init__.py must match the tag.
 on:
   push:
@@ -59,8 +59,27 @@ jobs:
         with:
           packages-dir: packages/python/dist
 
+  go-tag:
+    # Go modules in a subdirectory are versioned with prefixed tags: packages/go/v0.2.0
+    needs: verify
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v5
+      - name: Tag the Go module
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git tag "packages/go/$GITHUB_REF_NAME" "$GITHUB_SHA"
+          git push origin "packages/go/$GITHUB_REF_NAME"
+      - name: Ask the Go proxy to index the new version
+        run: curl -sf "https://proxy.golang.org/github.com/ai-bots-db/ai-bots-db/packages/go/@v/$GITHUB_REF_NAME.info" || true
+
+  # Packagist (PHP) updates automatically from the tag through its GitHub webhook.
+
   github-release:
-    needs: [npm, pypi]
+    needs: [npm, go-tag]
     runs-on: ubuntu-latest
     permissions:
       contents: write
