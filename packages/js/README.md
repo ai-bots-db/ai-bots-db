@@ -87,7 +87,7 @@ export default {
 | `findBotsByIP(ip)` | Bots whose official ranges contain the IP |
 | `check({ userAgent, ip })` | `{ bot, isAIBot, verified, spoofed }` |
 | `filterBots({ purpose, operator, status })` | Filtered bots |
-| `robotsTxt(bots, purposes)`, `nginx`, `apache`, `caddy`, `cloudflare` | Config text |
+| `robotsTxt(bots, purposes)`, `nginx`, `apache`, `caddy`, `cloudflare`, `haproxy`, `lighttpd`, `iis`, `varnish` | Config text |
 | `parseIP`, `parseCIDR`, `ipInCIDR`, `createIPMatcher` | IP helpers |
 
 Purposes: `training`, `search`, `user-fetch`, `agent`, `data-provider`, `unknown`. Generators accept `'all'` too.
@@ -99,7 +99,7 @@ Raw data is also exported: `import bots from 'ai-bots-db/bots.json' with { type:
 ```sh
 npx ai-bots-db robots                  # robots.txt blocking training + data-provider bots
 npx ai-bots-db nginx --block all       # nginx map for every AI bot
-npx ai-bots-db apache | caddy | cloudflare
+npx ai-bots-db apache | caddy | cloudflare | haproxy | lighttpd | iis | varnish
 npx ai-bots-db check "<user-agent>" [ip]
 npx ai-bots-db list --purpose search
 ```

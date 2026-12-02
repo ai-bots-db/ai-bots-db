@@ -27,7 +27,7 @@ Thanks for helping! The database is only as good as its contributors. Most contr
 
 5. Commit **both** your bot file and the generated changes, then open a pull request.
 
-No dependencies need installing; Node.js 20+ is enough.
+No dependencies need installing; Node.js 20+ is enough. To run the other package tests: `npm run test:python`, `php packages/php/tests/run.php`, and `go test ./...` in `packages/go`.
 
 ## Field reference
 
@@ -65,6 +65,8 @@ data/ip-ranges/  official IP ranges, synced daily by CI (don't edit by hand)
 dist/            generated outputs for every language and tool (don't edit by hand)
 packages/js/     npm package "ai-bots-db"
 packages/python/ PyPI package "ai-bots-db"
+packages/go/     Go module github.com/ai-bots-db/ai-bots-db/packages/go
+packages/php/    PHP package "ai-bots-db/ai-bots-db" (composer.json is at the repo root)
 scripts/         validate, fetch-ip-ranges and build scripts
 site/            static website (directory of all bots)
 ```
@@ -74,7 +76,7 @@ site/            static website (directory of all bots)
 1. Update `CHANGELOG.md`.
 2. Bump the version in `packages/js/package.json`, `packages/python/pyproject.toml` and `packages/python/src/ai_bots_db/__init__.py`.
 3. Run `npm run build`, commit, then tag: `git tag v0.2.0 && git push --tags`.
-4. The release workflow publishes to npm and PyPI (trusted publishing) and attaches the data files to a GitHub release.
+4. The release workflow publishes to npm and PyPI (trusted publishing), creates the Go tag `packages/go/vX.Y.Z`, and attaches the data files to a GitHub release. Packagist picks up the tag automatically.
 
 ## Code of conduct
 

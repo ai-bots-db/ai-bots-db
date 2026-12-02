@@ -1,6 +1,6 @@
 # Using AI Bots DB from any language
 
-The database is plain JSON, so any language can use it. The algorithm:
+There are ready-made packages for [JavaScript](../packages/js), [Python](../packages/python), [Go](../packages/go) and [PHP](../packages/php). For every other language the database is plain JSON. The algorithm:
 
 1. **Identify:** lowercase the User-Agent header and check whether it contains a bot's `userAgent.pattern` (also lowercased). Check longer patterns first.
 2. **Verify (optional):** if the bot has entries in `ip-ranges.json`, check whether the client IP is inside one of the CIDR prefixes. If it's not, the user-agent is probably spoofed.
@@ -15,7 +15,7 @@ https://raw.githubusercontent.com/ai-bots-db/ai-bots-db/main/dist/bots.json   # 
 
 Cache the files and refresh them daily rather than fetching on every request.
 
-## Go
+## Go (without the package)
 
 ```go
 package aibots
@@ -105,7 +105,7 @@ func getJSON(url string, v any) error {
 }
 ```
 
-## PHP
+## PHP (without the package)
 
 ```php
 <?php
