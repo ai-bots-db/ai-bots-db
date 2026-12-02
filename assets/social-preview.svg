@@ -27,8 +27,8 @@
 
   <g font-family="Figtree, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" fill="#fff">
     <text x="96" y="440" font-size="96" font-weight="800" letter-spacing="-2">AI Bots DB</text>
-    <text x="98" y="500" font-size="40" font-weight="600" opacity=".92">Every AI bot on the web, in one open list.</text>
-    <text x="98" y="566" font-size="28" font-weight="400" opacity=".75">175+ bots · 95 companies · user-agents · official IP ranges · free</text>
+    <text x="98" y="500" font-size="40" font-weight="600" opacity=".92">Open database of AI crawlers &amp; bots</text>
+    <text x="98" y="566" font-size="28" font-weight="400" opacity=".75">GPTBot · ClaudeBot · PerplexityBot · user-agents · IP ranges · free</text>
   </g>
 
   <g font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="26" fill="#fff">
