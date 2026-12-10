@@ -407,6 +407,7 @@ cidr,bot_id,operator
 34.186.252.4/32,claude-searchbot,Anthropic
 136.79.143.251/32,claude-searchbot,Anthropic
 136.83.20.215/32,claude-searchbot,Anthropic
+153.61.208.192/27,claude-searchbot,Anthropic
 216.73.216.0/22,claude-searchbot,Anthropic
 34.152.124.140/32,claude-user,Anthropic
 34.153.21.190/32,claude-user,Anthropic
@@ -421,6 +422,7 @@ cidr,bot_id,operator
 34.186.252.4/32,claude-user,Anthropic
 136.79.143.251/32,claude-user,Anthropic
 136.83.20.215/32,claude-user,Anthropic
+153.61.208.192/27,claude-user,Anthropic
 216.73.216.0/22,claude-user,Anthropic
 34.152.124.140/32,claudebot,Anthropic
 34.153.21.190/32,claudebot,Anthropic
@@ -435,6 +437,7 @@ cidr,bot_id,operator
 34.186.252.4/32,claudebot,Anthropic
 136.79.143.251/32,claudebot,Anthropic
 136.83.20.215/32,claudebot,Anthropic
+153.61.208.192/27,claudebot,Anthropic
 216.73.216.0/22,claudebot,Anthropic
 4.144.148.23/32,duckassistbot,DuckDuckGo
 4.144.182.50/32,duckassistbot,DuckDuckGo
